@@ -265,8 +265,12 @@ def send_discord_alert(alert: dict) -> None:
 # =====================================================================
 # 5. MAIN POLLING LOOP
 # =====================================================================
-def run_polling_loop(max_iterations: int = 90) -> None:
-    """Runs up to max_iterations (90 × 2 min = 3 hours). Set None to run continuously."""
+def run_polling_loop(max_iterations: int | None = None) -> None:
+    """Runs up to max_iterations (90 × 2 min = 3 hours). Set None to use DURATION_MINUTES."""
+    if max_iterations is None:
+        duration_mins = int(os.getenv("DURATION_MINUTES", "180"))
+        max_iterations = max(1, duration_mins // 2)
+
     if os.path.exists(SNAPSHOT_CSV):
         history_df = pd.read_csv(SNAPSHOT_CSV)
     else:
@@ -274,6 +278,7 @@ def run_polling_loop(max_iterations: int = 90) -> None:
 
     alerted_keys = set()
     iteration = 0
+
 
     while max_iterations is None or iteration < max_iterations:
         iteration += 1
@@ -321,4 +326,5 @@ def run_polling_loop(max_iterations: int = 90) -> None:
 
 
 if __name__ == "__main__":
-    run_polling_loop(max_iterations=90)
+    run_polling_loop()
+
