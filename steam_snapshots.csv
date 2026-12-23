@@ -9141,3 +9141,563 @@ timestamp,sport,game_id,commence_time,book,home_team,point,price,opp_price
 2026-12-23T04:57:46Z,basketball_ncaab,Alabama St Hornets @ Hawai'i Rainbow Warriors,2026-12-23T04:59:00Z,betmgm,Hawai'i Rainbow Warriors,-22.5,-110.0,-110.0
 2026-12-23T04:57:46Z,basketball_ncaab,Alabama St Hornets @ Hawai'i Rainbow Warriors,2026-12-23T04:59:00Z,draftkings,Hawai'i Rainbow Warriors,-22.5,-112.0,-108.0
 2026-12-23T04:57:46Z,basketball_ncaab,Alabama St Hornets @ Hawai'i Rainbow Warriors,2026-12-23T04:59:00Z,pinnacle,Hawai'i Rainbow Warriors,-23.0,-101.0,-116.0
+2026-12-23T18:54:10Z,americanfootball_ncaaf,Louisiana Ragin Cajuns @ Jacksonville State Gamecocks,2026-12-23T19:05:00Z,fanduel,Jacksonville State Gamecocks,6.5,-112.0,-108.0
+2026-12-23T18:54:10Z,americanfootball_ncaaf,Louisiana Ragin Cajuns @ Jacksonville State Gamecocks,2026-12-23T19:05:00Z,pinnacle,Jacksonville State Gamecocks,6.5,-106.0,-106.0
+2026-12-23T18:54:10Z,americanfootball_ncaaf,Louisiana Ragin Cajuns @ Jacksonville State Gamecocks,2026-12-23T19:05:00Z,draftkings,Jacksonville State Gamecocks,6.5,-110.0,-110.0
+2026-12-23T18:54:10Z,americanfootball_ncaaf,Louisiana Ragin Cajuns @ Jacksonville State Gamecocks,2026-12-23T19:05:00Z,betmgm,Jacksonville State Gamecocks,6.5,-110.0,-108.0
+2026-12-23T18:54:10Z,basketball_ncaab,Ohio Bobcats @ Robert Morris Colonials,2026-12-23T19:00:00Z,fanduel,Robert Morris Colonials,7.5,-120.0,-102.0
+2026-12-23T18:54:10Z,basketball_ncaab,Ohio Bobcats @ Robert Morris Colonials,2026-12-23T19:00:00Z,draftkings,Robert Morris Colonials,6.5,-111.0,-109.0
+2026-12-23T18:54:10Z,basketball_ncaab,Ohio Bobcats @ Robert Morris Colonials,2026-12-23T19:00:00Z,betmgm,Robert Morris Colonials,6.5,-110.0,-110.0
+2026-12-23T18:54:10Z,basketball_ncaab,Ohio Bobcats @ Robert Morris Colonials,2026-12-23T19:00:00Z,pinnacle,Robert Morris Colonials,6.5,-109.0,-107.0
+2026-12-23T18:54:10Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T18:54:10Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T18:54:10Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T18:54:10Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-116.0,100.0
+2026-12-23T18:54:10Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T18:54:10Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T18:54:10Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T18:54:10Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-105.0,-111.0
+2026-12-23T18:56:11Z,americanfootball_ncaaf,Louisiana Ragin Cajuns @ Jacksonville State Gamecocks,2026-12-23T19:05:00Z,fanduel,Jacksonville State Gamecocks,6.5,-110.0,-110.0
+2026-12-23T18:56:11Z,americanfootball_ncaaf,Louisiana Ragin Cajuns @ Jacksonville State Gamecocks,2026-12-23T19:05:00Z,pinnacle,Jacksonville State Gamecocks,6.5,-106.0,-106.0
+2026-12-23T18:56:11Z,americanfootball_ncaaf,Louisiana Ragin Cajuns @ Jacksonville State Gamecocks,2026-12-23T19:05:00Z,draftkings,Jacksonville State Gamecocks,6.5,-110.0,-110.0
+2026-12-23T18:56:11Z,americanfootball_ncaaf,Louisiana Ragin Cajuns @ Jacksonville State Gamecocks,2026-12-23T19:05:00Z,betmgm,Jacksonville State Gamecocks,6.5,-108.0,-110.0
+2026-12-23T18:56:11Z,basketball_ncaab,Ohio Bobcats @ Robert Morris Colonials,2026-12-23T19:00:00Z,fanduel,Robert Morris Colonials,7.5,-120.0,-102.0
+2026-12-23T18:56:11Z,basketball_ncaab,Ohio Bobcats @ Robert Morris Colonials,2026-12-23T19:00:00Z,draftkings,Robert Morris Colonials,6.5,-111.0,-109.0
+2026-12-23T18:56:11Z,basketball_ncaab,Ohio Bobcats @ Robert Morris Colonials,2026-12-23T19:00:00Z,betmgm,Robert Morris Colonials,6.5,-110.0,-110.0
+2026-12-23T18:56:11Z,basketball_ncaab,Ohio Bobcats @ Robert Morris Colonials,2026-12-23T19:00:00Z,pinnacle,Robert Morris Colonials,6.5,-109.0,-107.0
+2026-12-23T18:56:11Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T18:56:11Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T18:56:11Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T18:56:11Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-116.0,100.0
+2026-12-23T18:56:11Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T18:56:11Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T18:56:11Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T18:56:11Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-105.0,-111.0
+2026-12-23T18:58:11Z,americanfootball_ncaaf,Louisiana Ragin Cajuns @ Jacksonville State Gamecocks,2026-12-23T19:05:00Z,fanduel,Jacksonville State Gamecocks,6.5,-110.0,-110.0
+2026-12-23T18:58:11Z,americanfootball_ncaaf,Louisiana Ragin Cajuns @ Jacksonville State Gamecocks,2026-12-23T19:05:00Z,pinnacle,Jacksonville State Gamecocks,6.5,-106.0,-106.0
+2026-12-23T18:58:11Z,americanfootball_ncaaf,Louisiana Ragin Cajuns @ Jacksonville State Gamecocks,2026-12-23T19:05:00Z,draftkings,Jacksonville State Gamecocks,6.5,-110.0,-110.0
+2026-12-23T18:58:11Z,americanfootball_ncaaf,Louisiana Ragin Cajuns @ Jacksonville State Gamecocks,2026-12-23T19:05:00Z,betmgm,Jacksonville State Gamecocks,6.5,-108.0,-110.0
+2026-12-23T18:58:12Z,basketball_ncaab,Ohio Bobcats @ Robert Morris Colonials,2026-12-23T19:00:00Z,fanduel,Robert Morris Colonials,7.5,-120.0,-102.0
+2026-12-23T18:58:12Z,basketball_ncaab,Ohio Bobcats @ Robert Morris Colonials,2026-12-23T19:00:00Z,draftkings,Robert Morris Colonials,6.5,-111.0,-109.0
+2026-12-23T18:58:12Z,basketball_ncaab,Ohio Bobcats @ Robert Morris Colonials,2026-12-23T19:00:00Z,betmgm,Robert Morris Colonials,6.5,-110.0,-110.0
+2026-12-23T18:58:12Z,basketball_ncaab,Ohio Bobcats @ Robert Morris Colonials,2026-12-23T19:00:00Z,pinnacle,Robert Morris Colonials,6.5,-109.0,-107.0
+2026-12-23T18:58:12Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T18:58:12Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T18:58:12Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T18:58:12Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-116.0,100.0
+2026-12-23T18:58:12Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T18:58:12Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T18:58:12Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T18:58:12Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-105.0,-111.0
+2026-12-23T19:00:12Z,americanfootball_ncaaf,Louisiana Ragin Cajuns @ Jacksonville State Gamecocks,2026-12-23T19:05:00Z,fanduel,Jacksonville State Gamecocks,6.5,-110.0,-110.0
+2026-12-23T19:00:12Z,americanfootball_ncaaf,Louisiana Ragin Cajuns @ Jacksonville State Gamecocks,2026-12-23T19:05:00Z,pinnacle,Jacksonville State Gamecocks,6.5,-106.0,-106.0
+2026-12-23T19:00:12Z,americanfootball_ncaaf,Louisiana Ragin Cajuns @ Jacksonville State Gamecocks,2026-12-23T19:05:00Z,draftkings,Jacksonville State Gamecocks,6.5,-110.0,-110.0
+2026-12-23T19:00:12Z,americanfootball_ncaaf,Louisiana Ragin Cajuns @ Jacksonville State Gamecocks,2026-12-23T19:05:00Z,betmgm,Jacksonville State Gamecocks,6.5,-108.0,-110.0
+2026-12-23T19:00:12Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:00:12Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:00:12Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:00:12Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-116.0,100.0
+2026-12-23T19:00:12Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:00:12Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:00:12Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:00:12Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-105.0,-111.0
+2026-12-23T19:02:13Z,americanfootball_ncaaf,Louisiana Ragin Cajuns @ Jacksonville State Gamecocks,2026-12-23T19:05:00Z,fanduel,Jacksonville State Gamecocks,6.5,-110.0,-110.0
+2026-12-23T19:02:13Z,americanfootball_ncaaf,Louisiana Ragin Cajuns @ Jacksonville State Gamecocks,2026-12-23T19:05:00Z,pinnacle,Jacksonville State Gamecocks,6.5,-106.0,-106.0
+2026-12-23T19:02:13Z,americanfootball_ncaaf,Louisiana Ragin Cajuns @ Jacksonville State Gamecocks,2026-12-23T19:05:00Z,draftkings,Jacksonville State Gamecocks,6.5,-110.0,-110.0
+2026-12-23T19:02:13Z,americanfootball_ncaaf,Louisiana Ragin Cajuns @ Jacksonville State Gamecocks,2026-12-23T19:05:00Z,betmgm,Jacksonville State Gamecocks,6.5,-108.0,-110.0
+2026-12-23T19:02:13Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:02:13Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:02:13Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:02:13Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-116.0,100.0
+2026-12-23T19:02:13Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:02:13Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:02:13Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:02:13Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-105.0,-111.0
+2026-12-23T19:04:14Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:04:14Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:04:14Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:04:14Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-116.0,100.0
+2026-12-23T19:04:14Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:04:14Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:04:14Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:04:14Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-105.0,-111.0
+2026-12-23T19:06:14Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:06:14Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:06:14Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:06:14Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-114.0,-103.0
+2026-12-23T19:06:14Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:06:14Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:06:14Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:06:14Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-105.0,-111.0
+2026-12-23T19:08:15Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:08:15Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:08:15Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:08:15Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-114.0,-103.0
+2026-12-23T19:08:15Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:08:15Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:08:15Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:08:15Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-105.0,-111.0
+2026-12-23T19:10:15Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:10:15Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:10:15Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:10:15Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-114.0,-103.0
+2026-12-23T19:10:15Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:10:15Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:10:15Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:10:15Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-105.0,-111.0
+2026-12-23T19:12:16Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:12:16Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:12:16Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:12:16Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-114.0,-103.0
+2026-12-23T19:12:16Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:12:16Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:12:16Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:12:16Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-105.0,-111.0
+2026-12-23T19:14:16Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:14:16Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:14:16Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:14:16Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-114.0,-103.0
+2026-12-23T19:14:16Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:14:16Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:14:16Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:14:16Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-105.0,-111.0
+2026-12-23T19:16:17Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:16:17Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:16:17Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:16:17Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-114.0,-103.0
+2026-12-23T19:16:17Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:16:17Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:16:17Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:16:17Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-105.0,-111.0
+2026-12-23T19:18:18Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:18:18Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:18:18Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:18:18Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-114.0,-103.0
+2026-12-23T19:18:18Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:18:18Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:18:18Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:18:18Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-105.0,-111.0
+2026-12-23T19:20:18Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:20:18Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:20:18Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:20:18Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-114.0,-103.0
+2026-12-23T19:20:18Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:20:18Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:20:18Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:20:18Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-105.0,-111.0
+2026-12-23T19:22:19Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:22:19Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:22:19Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:22:19Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-114.0,-103.0
+2026-12-23T19:22:19Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:22:19Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:22:19Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:22:19Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T19:24:19Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:24:19Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:24:19Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:24:19Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-114.0,-103.0
+2026-12-23T19:24:19Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:24:19Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:24:19Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:24:19Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T19:26:20Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:26:20Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:26:20Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:26:20Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-114.0,-103.0
+2026-12-23T19:26:20Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:26:20Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:26:20Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:26:20Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T19:28:21Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:28:21Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:28:21Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:28:21Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-114.0,-103.0
+2026-12-23T19:28:21Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:28:21Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:28:21Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:28:21Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T19:30:21Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:30:21Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:30:21Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:30:21Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-114.0,-103.0
+2026-12-23T19:30:21Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:30:21Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:30:21Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:30:21Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T19:32:22Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:32:22Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:32:22Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:32:22Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-114.0,-103.0
+2026-12-23T19:32:22Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:32:22Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:32:22Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:32:22Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T19:34:22Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:34:22Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:34:22Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:34:22Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-114.0,-103.0
+2026-12-23T19:34:22Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:34:22Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:34:22Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:34:22Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T19:36:23Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:36:23Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:36:23Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:36:23Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-111.0,-105.0
+2026-12-23T19:36:23Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:36:23Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:36:23Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:36:23Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T19:38:24Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:38:24Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:38:24Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:38:24Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-111.0,-105.0
+2026-12-23T19:38:24Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:38:24Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:38:24Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:38:24Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T19:40:24Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:40:24Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:40:24Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:40:24Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-111.0,-105.0
+2026-12-23T19:40:24Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:40:24Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:40:24Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:40:24Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T19:42:25Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:42:25Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:42:25Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:42:25Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-111.0,-105.0
+2026-12-23T19:42:25Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:42:25Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:42:25Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:42:25Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T19:44:25Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:44:25Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:44:25Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:44:25Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-111.0,-105.0
+2026-12-23T19:44:25Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:44:25Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:44:25Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:44:25Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T19:46:26Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:46:26Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:46:26Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:46:26Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-111.0,-105.0
+2026-12-23T19:46:26Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:46:26Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:46:26Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:46:26Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T19:48:26Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:48:26Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:48:26Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:48:26Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-111.0,-105.0
+2026-12-23T19:48:26Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:48:26Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:48:26Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:48:26Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T19:50:27Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:50:27Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:50:27Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:50:27Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-111.0,-105.0
+2026-12-23T19:50:27Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:50:27Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:50:27Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:50:27Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T19:52:28Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:52:28Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:52:28Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:52:28Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-111.0,-105.0
+2026-12-23T19:52:28Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:52:28Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:52:28Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:52:28Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T19:54:28Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:54:28Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:54:28Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:54:28Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-111.0,-105.0
+2026-12-23T19:54:28Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:54:28Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:54:28Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:54:28Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T19:56:29Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:56:29Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:56:29Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:56:29Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-111.0,-105.0
+2026-12-23T19:56:29Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:56:29Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:56:29Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:56:29Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T19:58:29Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,fanduel,UConn Huskies,-12.5,-120.0,-102.0
+2026-12-23T19:58:29Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,draftkings,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:58:29Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,betmgm,UConn Huskies,-13.5,-105.0,-115.0
+2026-12-23T19:58:29Z,basketball_ncaab,Georgetown Hoyas @ UConn Huskies,2026-12-23T20:00:00Z,pinnacle,UConn Huskies,-13.0,-111.0,-105.0
+2026-12-23T19:58:29Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:58:29Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T19:58:29Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T19:58:29Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T20:00:30Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:00:30Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-106.0,-106.0
+2026-12-23T20:00:30Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-115.0,-105.0
+2026-12-23T20:00:30Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:00:30Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:00:30Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T20:00:30Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:00:30Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T20:02:30Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:02:30Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-106.0,-106.0
+2026-12-23T20:02:30Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-115.0,-105.0
+2026-12-23T20:02:30Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:02:30Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:02:30Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T20:02:30Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:02:30Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T20:04:31Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:04:31Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-106.0,-106.0
+2026-12-23T20:04:31Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-115.0,-105.0
+2026-12-23T20:04:31Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:04:31Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:04:31Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T20:04:31Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:04:31Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T20:06:31Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:06:31Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-106.0,-106.0
+2026-12-23T20:06:31Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-115.0,-105.0
+2026-12-23T20:06:31Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:06:32Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:06:32Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T20:06:32Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:06:32Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T20:08:32Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:08:32Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-106.0,-106.0
+2026-12-23T20:08:32Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-115.0,-105.0
+2026-12-23T20:08:32Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:08:32Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:08:32Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T20:08:32Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:08:32Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T20:10:33Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:10:33Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-106.0,-106.0
+2026-12-23T20:10:33Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-115.0,-105.0
+2026-12-23T20:10:33Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:10:33Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:10:33Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T20:10:33Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:10:33Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T20:12:33Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:12:33Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-106.0,-106.0
+2026-12-23T20:12:33Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-115.0,-105.0
+2026-12-23T20:12:33Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:12:33Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:12:33Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T20:12:33Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:12:33Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T20:14:34Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:14:34Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-106.0,-106.0
+2026-12-23T20:14:34Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-115.0,-105.0
+2026-12-23T20:14:34Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:14:34Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:14:34Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T20:14:34Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:14:34Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T20:16:34Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:16:34Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-106.0,-106.0
+2026-12-23T20:16:34Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-115.0,-105.0
+2026-12-23T20:16:34Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:16:35Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:16:35Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T20:16:35Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:16:35Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T20:18:35Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:18:35Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-106.0,-106.0
+2026-12-23T20:18:35Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-115.0,-105.0
+2026-12-23T20:18:35Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:18:35Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:18:35Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T20:18:35Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:18:35Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T20:20:35Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:20:35Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-106.0,-106.0
+2026-12-23T20:20:35Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-115.0,-105.0
+2026-12-23T20:20:35Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:20:36Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:20:36Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T20:20:36Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:20:36Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T20:22:36Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:22:36Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-106.0,-106.0
+2026-12-23T20:22:36Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-115.0,-105.0
+2026-12-23T20:22:36Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:22:36Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:22:36Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T20:22:36Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:22:36Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T20:24:37Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:24:37Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-107.0,-105.0
+2026-12-23T20:24:37Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-115.0,-105.0
+2026-12-23T20:24:37Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:24:37Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:24:37Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T20:24:37Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:24:37Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T20:26:37Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:26:37Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-107.0,-105.0
+2026-12-23T20:26:37Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-115.0,-105.0
+2026-12-23T20:26:37Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:26:37Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:26:37Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T20:26:37Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:26:37Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T20:28:38Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:28:38Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-107.0,-105.0
+2026-12-23T20:28:38Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-115.0,-105.0
+2026-12-23T20:28:38Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:28:38Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,fanduel,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:28:38Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,draftkings,New Mexico Lobos,-3.5,-103.0,-118.0
+2026-12-23T20:28:38Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,betmgm,New Mexico Lobos,-3.5,-105.0,-115.0
+2026-12-23T20:28:38Z,basketball_ncaab,Boise State Broncos @ New Mexico Lobos,2026-12-23T20:30:00Z,pinnacle,New Mexico Lobos,-3.0,-106.0,-110.0
+2026-12-23T20:30:38Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:30:38Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-107.0,-105.0
+2026-12-23T20:30:38Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-112.0,-108.0
+2026-12-23T20:30:38Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:30:39Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,fanduel,Butler Bulldogs,8.5,-114.0,-106.0
+2026-12-23T20:30:39Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,draftkings,Butler Bulldogs,8.5,-110.0,-109.0
+2026-12-23T20:30:39Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,betmgm,Butler Bulldogs,8.5,-115.0,-105.0
+2026-12-23T20:30:39Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,pinnacle,Butler Bulldogs,8.5,-113.0,-103.0
+2026-12-23T20:30:39Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,fanduel,Oregon St Beavers,-2.5,-115.0,-105.0
+2026-12-23T20:30:39Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,draftkings,Oregon St Beavers,-2.5,-114.0,-106.0
+2026-12-23T20:30:39Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,betmgm,Oregon St Beavers,-2.5,-118.0,-102.0
+2026-12-23T20:30:39Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,pinnacle,Oregon St Beavers,-3.0,-108.0,-108.0
+2026-12-23T20:32:39Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:32:39Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-107.0,-105.0
+2026-12-23T20:32:39Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-112.0,-108.0
+2026-12-23T20:32:39Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:32:39Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,fanduel,Butler Bulldogs,7.5,-114.0,-106.0
+2026-12-23T20:32:39Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,draftkings,Butler Bulldogs,8.5,-110.0,-109.0
+2026-12-23T20:32:39Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,betmgm,Butler Bulldogs,8.5,-115.0,-105.0
+2026-12-23T20:32:39Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,pinnacle,Butler Bulldogs,8.5,-113.0,-103.0
+2026-12-23T20:32:39Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,fanduel,Oregon St Beavers,-2.5,-115.0,-105.0
+2026-12-23T20:32:39Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,draftkings,Oregon St Beavers,-2.5,-114.0,-106.0
+2026-12-23T20:32:39Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,betmgm,Oregon St Beavers,-2.5,-118.0,-102.0
+2026-12-23T20:32:39Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,pinnacle,Oregon St Beavers,-3.0,-108.0,-108.0
+2026-12-23T20:34:39Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:34:39Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-107.0,-105.0
+2026-12-23T20:34:39Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-112.0,-108.0
+2026-12-23T20:34:39Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:34:40Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,fanduel,Butler Bulldogs,7.5,-114.0,-106.0
+2026-12-23T20:34:40Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,draftkings,Butler Bulldogs,8.5,-110.0,-109.0
+2026-12-23T20:34:40Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,betmgm,Butler Bulldogs,8.5,-118.0,-102.0
+2026-12-23T20:34:40Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,pinnacle,Butler Bulldogs,8.5,-113.0,-103.0
+2026-12-23T20:34:40Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,fanduel,Oregon St Beavers,-2.5,-115.0,-105.0
+2026-12-23T20:34:40Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,draftkings,Oregon St Beavers,-2.5,-114.0,-106.0
+2026-12-23T20:34:40Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,betmgm,Oregon St Beavers,-2.5,-118.0,-102.0
+2026-12-23T20:34:40Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,pinnacle,Oregon St Beavers,-3.0,-108.0,-108.0
+2026-12-23T20:36:40Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:36:40Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-107.0,-105.0
+2026-12-23T20:36:40Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-112.0,-108.0
+2026-12-23T20:36:40Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:36:40Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,fanduel,Butler Bulldogs,7.5,-114.0,-106.0
+2026-12-23T20:36:40Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,draftkings,Butler Bulldogs,8.5,-110.0,-109.0
+2026-12-23T20:36:40Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,betmgm,Butler Bulldogs,8.5,-118.0,-102.0
+2026-12-23T20:36:40Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,pinnacle,Butler Bulldogs,8.5,-116.0,-101.0
+2026-12-23T20:36:40Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,fanduel,Oregon St Beavers,-2.5,-115.0,-105.0
+2026-12-23T20:36:40Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,draftkings,Oregon St Beavers,-2.5,-114.0,-106.0
+2026-12-23T20:36:40Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,betmgm,Oregon St Beavers,-2.5,-118.0,-102.0
+2026-12-23T20:36:40Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,pinnacle,Oregon St Beavers,-3.0,-108.0,-108.0
+2026-12-23T20:38:41Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:38:41Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-108.0,-104.0
+2026-12-23T20:38:41Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-112.0,-108.0
+2026-12-23T20:38:41Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:38:41Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,fanduel,Butler Bulldogs,7.5,-114.0,-106.0
+2026-12-23T20:38:41Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,draftkings,Butler Bulldogs,8.5,-110.0,-109.0
+2026-12-23T20:38:41Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,betmgm,Butler Bulldogs,8.5,-118.0,-102.0
+2026-12-23T20:38:41Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,pinnacle,Butler Bulldogs,8.5,-116.0,-101.0
+2026-12-23T20:38:41Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,fanduel,Oregon St Beavers,-2.5,-115.0,-105.0
+2026-12-23T20:38:41Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,draftkings,Oregon St Beavers,-2.5,-114.0,-106.0
+2026-12-23T20:38:41Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,betmgm,Oregon St Beavers,-2.5,-118.0,-102.0
+2026-12-23T20:38:41Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,pinnacle,Oregon St Beavers,-3.0,-108.0,-108.0
+2026-12-23T20:40:41Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:40:41Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-108.0,-104.0
+2026-12-23T20:40:41Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-112.0,-108.0
+2026-12-23T20:40:41Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:40:41Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,fanduel,Butler Bulldogs,7.5,-114.0,-106.0
+2026-12-23T20:40:41Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,draftkings,Butler Bulldogs,8.5,-115.0,-105.0
+2026-12-23T20:40:41Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,betmgm,Butler Bulldogs,7.5,-105.0,-115.0
+2026-12-23T20:40:41Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,pinnacle,Butler Bulldogs,8.5,-116.0,-101.0
+2026-12-23T20:40:41Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,fanduel,Oregon St Beavers,-2.5,-115.0,-105.0
+2026-12-23T20:40:41Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,draftkings,Oregon St Beavers,-2.5,-114.0,-106.0
+2026-12-23T20:40:41Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,betmgm,Oregon St Beavers,-2.5,-118.0,-102.0
+2026-12-23T20:40:41Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,pinnacle,Oregon St Beavers,-3.0,-108.0,-108.0
+2026-12-23T20:42:42Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:42:42Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-108.0,-104.0
+2026-12-23T20:42:42Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-112.0,-108.0
+2026-12-23T20:42:42Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:42:42Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,fanduel,Butler Bulldogs,7.5,-105.0,-115.0
+2026-12-23T20:42:42Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,draftkings,Butler Bulldogs,8.5,-115.0,-105.0
+2026-12-23T20:42:42Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,betmgm,Butler Bulldogs,8.5,-118.0,-102.0
+2026-12-23T20:42:42Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,pinnacle,Butler Bulldogs,8.5,-116.0,-101.0
+2026-12-23T20:42:42Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,fanduel,Oregon St Beavers,-2.5,-115.0,-105.0
+2026-12-23T20:42:42Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,draftkings,Oregon St Beavers,-2.5,-114.0,-106.0
+2026-12-23T20:42:42Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,betmgm,Oregon St Beavers,-2.5,-118.0,-102.0
+2026-12-23T20:42:42Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,pinnacle,Oregon St Beavers,-3.0,-108.0,-108.0
+2026-12-23T20:44:42Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:44:42Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-108.0,-104.0
+2026-12-23T20:44:42Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-112.0,-108.0
+2026-12-23T20:44:42Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:44:43Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,fanduel,Butler Bulldogs,7.5,-105.0,-115.0
+2026-12-23T20:44:43Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,draftkings,Butler Bulldogs,8.5,-115.0,-105.0
+2026-12-23T20:44:43Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,betmgm,Butler Bulldogs,8.5,-118.0,-102.0
+2026-12-23T20:44:43Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,pinnacle,Butler Bulldogs,8.5,-116.0,-101.0
+2026-12-23T20:44:43Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,fanduel,Oregon St Beavers,-2.5,-115.0,-105.0
+2026-12-23T20:44:43Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,draftkings,Oregon St Beavers,-2.5,-114.0,-106.0
+2026-12-23T20:44:43Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,betmgm,Oregon St Beavers,-2.5,-118.0,-102.0
+2026-12-23T20:44:43Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,pinnacle,Oregon St Beavers,-3.0,-108.0,-108.0
+2026-12-23T20:46:43Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:46:43Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-108.0,-104.0
+2026-12-23T20:46:43Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-112.0,-108.0
+2026-12-23T20:46:43Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:46:43Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,fanduel,Butler Bulldogs,7.5,-105.0,-115.0
+2026-12-23T20:46:43Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,draftkings,Butler Bulldogs,8.5,-115.0,-105.0
+2026-12-23T20:46:43Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,betmgm,Butler Bulldogs,8.5,-118.0,-102.0
+2026-12-23T20:46:43Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,pinnacle,Butler Bulldogs,8.5,-116.0,-101.0
+2026-12-23T20:46:43Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,fanduel,Oregon St Beavers,-2.5,-115.0,-105.0
+2026-12-23T20:46:43Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,draftkings,Oregon St Beavers,-2.5,-114.0,-106.0
+2026-12-23T20:46:43Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,betmgm,Oregon St Beavers,-2.5,-118.0,-102.0
+2026-12-23T20:46:43Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,pinnacle,Oregon St Beavers,-3.0,-108.0,-108.0
+2026-12-23T20:48:44Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:48:44Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-108.0,-104.0
+2026-12-23T20:48:44Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-112.0,-108.0
+2026-12-23T20:48:44Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:48:44Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,fanduel,Butler Bulldogs,7.5,-105.0,-115.0
+2026-12-23T20:48:44Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,draftkings,Butler Bulldogs,8.5,-115.0,-105.0
+2026-12-23T20:48:44Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,betmgm,Butler Bulldogs,8.5,-118.0,-102.0
+2026-12-23T20:48:44Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,pinnacle,Butler Bulldogs,8.5,-116.0,-101.0
+2026-12-23T20:48:44Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,fanduel,Oregon St Beavers,-2.5,-115.0,-105.0
+2026-12-23T20:48:44Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,draftkings,Oregon St Beavers,-2.5,-114.0,-106.0
+2026-12-23T20:48:44Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,betmgm,Oregon St Beavers,-2.5,-118.0,-102.0
+2026-12-23T20:48:44Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,pinnacle,Oregon St Beavers,-3.0,-108.0,-108.0
+2026-12-23T20:50:44Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:50:44Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-108.0,-104.0
+2026-12-23T20:50:44Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-112.0,-108.0
+2026-12-23T20:50:44Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:50:44Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,fanduel,Butler Bulldogs,7.5,-105.0,-115.0
+2026-12-23T20:50:44Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,draftkings,Butler Bulldogs,8.5,-115.0,-105.0
+2026-12-23T20:50:44Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,betmgm,Butler Bulldogs,8.5,-118.0,-102.0
+2026-12-23T20:50:44Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,pinnacle,Butler Bulldogs,8.5,-116.0,-101.0
+2026-12-23T20:50:44Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,fanduel,Oregon St Beavers,-2.5,-115.0,-105.0
+2026-12-23T20:50:44Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,draftkings,Oregon St Beavers,-2.5,-114.0,-106.0
+2026-12-23T20:50:44Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,betmgm,Oregon St Beavers,-2.5,-118.0,-102.0
+2026-12-23T20:50:44Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,pinnacle,Oregon St Beavers,-3.0,-108.0,-108.0
+2026-12-23T20:52:45Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,fanduel,Air Force Falcons,-9.5,-110.0,-110.0
+2026-12-23T20:52:45Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,pinnacle,Air Force Falcons,-9.0,-108.0,-104.0
+2026-12-23T20:52:45Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,draftkings,Air Force Falcons,-9.5,-112.0,-108.0
+2026-12-23T20:52:45Z,americanfootball_ncaaf,UTSA Roadrunners @ Air Force Falcons,2026-12-23T22:30:00Z,betmgm,Air Force Falcons,-9.5,-110.0,-108.0
+2026-12-23T20:52:45Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,fanduel,Butler Bulldogs,8.5,-120.0,-102.0
+2026-12-23T20:52:45Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,draftkings,Butler Bulldogs,8.5,-115.0,-105.0
+2026-12-23T20:52:45Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,betmgm,Butler Bulldogs,8.5,-118.0,-102.0
+2026-12-23T20:52:45Z,basketball_ncaab,Marquette Golden Eagles @ Butler Bulldogs,2026-12-23T23:00:00Z,pinnacle,Butler Bulldogs,8.5,-116.0,-101.0
+2026-12-23T20:52:45Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,fanduel,Oregon St Beavers,-2.5,-115.0,-105.0
+2026-12-23T20:52:45Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,draftkings,Oregon St Beavers,-2.5,-114.0,-106.0
+2026-12-23T20:52:45Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,betmgm,Oregon St Beavers,-2.5,-118.0,-102.0
+2026-12-23T20:52:45Z,basketball_ncaab,Santa Clara Broncos @ Oregon St Beavers,2026-12-23T23:00:00Z,pinnacle,Oregon St Beavers,-3.0,-108.0,-108.0
