@@ -1,0 +1,49 @@
+name: Steam Tracker (Manual 2hr)
+
+on:
+  workflow_dispatch:
+    inputs:
+      duration_minutes:
+        description: 'Run duration in minutes (default 120)'
+        required: false
+        default: '120'
+
+permissions:
+  contents: write
+
+jobs:
+  track-steam-manual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 195
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pandas numpy requests
+
+      - name: Run steam_tracker.py
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DURATION_MINUTES: ${{ github.event.inputs.duration_minutes || '120' }}
+        run: python -u steam_tracker.py
+
+      - name: Commit and push updated steam_snapshots.csv
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -f steam_snapshots.csv ]; then
+            git add steam_snapshots.csv
+            git diff --staged --quiet || (git commit -m "chore: update steam_snapshots.csv (manual run) [skip ci]" && git push)
+          else
+            echo "No steam_snapshots.csv created in this run."
+          fi
