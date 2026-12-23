@@ -46,6 +46,12 @@ def american_to_implied_prob(odds: float) -> float:
     return 100.0 / (odds + 100.0)
 
 
+def american_to_decimal(odds: float) -> float:
+    if odds < 0:
+        return round(1.0 + (100.0 / abs(odds)), 4)
+    return round(1.0 + (odds / 100.0), 4)
+
+
 def compute_effective_line(df: pd.DataFrame, prob_per_half_pt: float = 0.025) -> pd.DataFrame:
     """Combines spread + no-vig probability into one continuous line-equivalent metric."""
     out = df.copy()
@@ -55,6 +61,56 @@ def compute_effective_line(df: pd.DataFrame, prob_per_half_pt: float = 0.025) ->
     vig_point_adj = (no_vig_p - 0.50) / (prob_per_half_pt * 2.0)
     out["effective_line"] = out["point"] - vig_point_adj
     return out
+
+
+def check_soft_book_lag(
+    latest_df: pd.DataFrame,
+    game_id: str,
+    sharp_book: str = "pinnacle",
+    min_ev: float = 0.02,
+) -> list[str]:
+    """Compares retail books against Pinnacle's no-vig fair decimal odds for one game."""
+    g = latest_df[latest_df["game_id"] == game_id]
+    sharp = g[g["book"] == sharp_book]
+    if sharp.empty:
+        return []
+
+    s_row = sharp.iloc[0]
+    p_home_raw = american_to_implied_prob(s_row["price"])
+    p_away_raw = american_to_implied_prob(s_row["opp_price"])
+    total_p = p_home_raw + p_away_raw
+
+    p_home_fair = p_home_raw / total_p
+    p_away_fair = p_away_raw / total_p
+    fair_home_dec = 1.0 / p_home_fair
+    fair_away_dec = 1.0 / p_away_fair
+    sharp_home_pt = s_row["point"]
+    sharp_away_pt = -sharp_home_pt
+
+    hits = []
+    for _, row in g[g["book"] != sharp_book].iterrows():
+        soft_home_pt = row["point"]
+        soft_away_pt = -soft_home_pt
+        home_dec = american_to_decimal(row["price"])
+        away_dec = american_to_decimal(row["opp_price"])
+
+        # Check Home side (+EV and same or better spread than Pinnacle)
+        ev_home = (p_home_fair * home_dec) - 1.0
+        if soft_home_pt >= sharp_home_pt and ev_home >= min_ev:
+            hits.append(
+                f"{row['book']} Home `{soft_home_pt:+.1f}` @ `{home_dec:.2f}` "
+                f"(Fair `{fair_home_dec:.2f}`, `+{ev_home*100:.1f}% EV`)"
+            )
+
+        # Check Away side (+EV and same or better spread than Pinnacle)
+        ev_away = (p_away_fair * away_dec) - 1.0
+        if soft_away_pt >= sharp_away_pt and ev_away >= min_ev:
+            hits.append(
+                f"{row['book']} Away `{soft_away_pt:+.1f}` @ `{away_dec:.2f}` "
+                f"(Fair `{fair_away_dec:.2f}`, `+{ev_away*100:.1f}% EV`)"
+            )
+
+    return hits
 
 
 def fetch_sport_snapshot(sport_key: str) -> tuple[list[dict], int | None]:
@@ -250,12 +306,16 @@ def send_discord_alert(alert: dict) -> None:
     emoji = "🚨" if is_steam else "🪤"
     title = f"{emoji} {alert['signal']} | {alert['game_id']}"
 
+    lag_lines = alert.get("lag_hits", [])
+    lag_block = f"\n> **+EV Lagging Books:** " + " | ".join(lag_lines) if lag_lines else ""
+
     msg = (
         f"**{title}**\n"
         f"> **Sport:** `{alert['sport']}` | **Spike:** `{alert['spike_time_utc']}`\n"
         f"> **Direction:** {alert['side']}\n"
         f"> **Pinnacle Move:** `{alert['pinnacle_move']:+.2f} pts` (Retained: `{alert['pinnacle_retained_pct']}%`)\n"
         f"> **Retail Mean Move:** `{alert['retail_mean_move']:+.2f} pts` across `{alert['retail_books_moved']}` books (Retained: `{alert['retail_retained_pct']}%`)"
+        f"{lag_block}"
     )
 
     resp = requests.post(DISCORD_WEBHOOK_URL, json={"content": msg}, timeout=10)
@@ -278,7 +338,6 @@ def run_polling_loop(max_iterations: int | None = None) -> None:
 
     alerted_keys = set()
     iteration = 0
-
 
     while max_iterations is None or iteration < max_iterations:
         iteration += 1
@@ -315,6 +374,7 @@ def run_polling_loop(max_iterations: int | None = None) -> None:
 
             alerts = detect_alerts(history_df, alerted_keys)
             for alert in alerts:
+                alert["lag_hits"] = check_soft_book_lag(new_df, alert["game_id"], sharp_book=SHARP_BOOK)
                 send_discord_alert(alert)
         else:
             print(f"[{datetime.now(timezone.utc).strftime('%H:%M:%S')}] No games in pregame window (0 credits used).")
@@ -327,4 +387,3 @@ def run_polling_loop(max_iterations: int | None = None) -> None:
 
 if __name__ == "__main__":
     run_polling_loop()
-
