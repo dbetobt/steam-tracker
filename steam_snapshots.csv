@@ -17129,3 +17129,1007 @@ timestamp,sport,game_id,commence_time,book,home_team,point,price,opp_price
 2026-12-26T19:32:43Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
 2026-12-26T19:32:43Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-105.0,-112.0
 2026-12-26T19:32:43Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T20:13:10Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T20:13:10Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:13:10Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:13:10Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T20:13:10Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-8.5,-115.0,-105.0
+2026-12-26T20:13:10Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-8.5,-115.0,100.0
+2026-12-26T20:13:10Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-9.5,-108.0,-112.0
+2026-12-26T20:13:10Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-9.0,-110.0,-108.0
+2026-12-26T20:13:10Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-114.0,-106.0
+2026-12-26T20:13:10Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,-103.0,-110.0
+2026-12-26T20:13:10Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,6.5,-102.0,-118.0
+2026-12-26T20:13:10Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,6.5,-105.0,-112.0
+2026-12-26T20:13:11Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T20:13:11Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T20:13:11Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-108.0,-112.0
+2026-12-26T20:13:11Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T20:13:11Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:13:11Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-101.0,-111.0
+2026-12-26T20:13:11Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-105.0,-115.0
+2026-12-26T20:13:11Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-104.0,-118.0
+2026-12-26T20:15:11Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T20:15:11Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:15:11Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:15:11Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T20:15:11Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-9.5,-106.0,-114.0
+2026-12-26T20:15:11Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-8.5,-115.0,100.0
+2026-12-26T20:15:11Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-9.5,-108.0,-112.0
+2026-12-26T20:15:11Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-9.0,-110.0,-108.0
+2026-12-26T20:15:11Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-114.0,-106.0
+2026-12-26T20:15:11Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,-103.0,-110.0
+2026-12-26T20:15:11Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,6.5,-102.0,-118.0
+2026-12-26T20:15:11Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,6.5,-105.0,-112.0
+2026-12-26T20:15:12Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T20:15:12Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T20:15:12Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-108.0,-110.0
+2026-12-26T20:15:12Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T20:15:12Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:15:12Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-101.0,-111.0
+2026-12-26T20:15:12Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-105.0,-115.0
+2026-12-26T20:15:12Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-104.0,-118.0
+2026-12-26T20:17:12Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T20:17:12Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:17:12Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:17:12Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T20:17:12Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-9.5,-106.0,-114.0
+2026-12-26T20:17:12Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-8.5,-115.0,100.0
+2026-12-26T20:17:12Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-9.5,-108.0,-112.0
+2026-12-26T20:17:12Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-9.5,-108.0,-110.0
+2026-12-26T20:17:12Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-114.0,-106.0
+2026-12-26T20:17:12Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,-103.0,-110.0
+2026-12-26T20:17:12Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,6.5,-102.0,-118.0
+2026-12-26T20:17:12Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,6.5,-105.0,-112.0
+2026-12-26T20:17:13Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T20:17:13Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,-106.0,-104.0
+2026-12-26T20:17:13Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-110.0,-108.0
+2026-12-26T20:17:13Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T20:17:13Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:17:13Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-111.0
+2026-12-26T20:17:13Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-105.0,-115.0
+2026-12-26T20:17:13Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-104.0,-118.0
+2026-12-26T20:19:13Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T20:19:13Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:19:13Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:19:13Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T20:19:13Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-9.5,-106.0,-114.0
+2026-12-26T20:19:13Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-8.5,-110.0,-102.0
+2026-12-26T20:19:13Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-9.5,-108.0,-112.0
+2026-12-26T20:19:13Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-9.5,-108.0,-110.0
+2026-12-26T20:19:13Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-114.0,-106.0
+2026-12-26T20:19:13Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,101.0,-114.0
+2026-12-26T20:19:13Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,6.5,-102.0,-118.0
+2026-12-26T20:19:13Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,6.5,-105.0,-112.0
+2026-12-26T20:19:13Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T20:19:13Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,-106.0,-104.0
+2026-12-26T20:19:13Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-110.0,-108.0
+2026-12-26T20:19:13Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T20:19:13Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:19:13Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-111.0
+2026-12-26T20:19:13Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-105.0,-115.0
+2026-12-26T20:19:13Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-104.0,-118.0
+2026-12-26T20:21:14Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T20:21:14Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:21:14Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:21:14Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T20:21:14Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-9.5,-106.0,-114.0
+2026-12-26T20:21:14Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-8.5,-110.0,-102.0
+2026-12-26T20:21:14Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-9.5,-108.0,-112.0
+2026-12-26T20:21:14Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-9.0,-110.0,-108.0
+2026-12-26T20:21:14Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-114.0,-106.0
+2026-12-26T20:21:14Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,101.0,-114.0
+2026-12-26T20:21:14Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-115.0,-105.0
+2026-12-26T20:21:14Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-115.0,-105.0
+2026-12-26T20:21:14Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,draftkings,Atlanta Hawks,-5.5,-111.0,-109.0
+2026-12-26T20:21:14Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,pinnacle,Atlanta Hawks,-5.5,-106.0,-104.0
+2026-12-26T20:21:14Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,betmgm,Atlanta Hawks,-5.5,-110.0,-108.0
+2026-12-26T20:21:14Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T20:21:14Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:21:14Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-111.0
+2026-12-26T20:21:14Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-105.0,-115.0
+2026-12-26T20:21:14Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-104.0,-118.0
+2026-12-26T20:23:15Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T20:23:15Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:23:15Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:23:15Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T20:23:15Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-9.5,-106.0,-114.0
+2026-12-26T20:23:15Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-8.5,-110.0,-102.0
+2026-12-26T20:23:15Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-9.5,-108.0,-112.0
+2026-12-26T20:23:15Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-9.0,-110.0,-108.0
+2026-12-26T20:23:15Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-114.0,-106.0
+2026-12-26T20:23:15Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,101.0,-114.0
+2026-12-26T20:23:15Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-115.0,-105.0
+2026-12-26T20:23:15Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-115.0,-105.0
+2026-12-26T20:23:15Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,draftkings,Atlanta Hawks,-5.5,-111.0,-109.0
+2026-12-26T20:23:15Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,pinnacle,Atlanta Hawks,-5.5,-106.0,-104.0
+2026-12-26T20:23:15Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,betmgm,Atlanta Hawks,-5.5,-110.0,-108.0
+2026-12-26T20:23:15Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T20:23:15Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:23:15Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-111.0
+2026-12-26T20:23:15Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-105.0,-115.0
+2026-12-26T20:23:15Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-104.0,-118.0
+2026-12-26T20:25:15Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T20:25:15Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:25:15Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:25:15Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T20:25:16Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-9.5,-106.0,-114.0
+2026-12-26T20:25:16Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-8.5,-110.0,-102.0
+2026-12-26T20:25:16Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-8.5,-112.0,-108.0
+2026-12-26T20:25:16Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.5,-110.0,-108.0
+2026-12-26T20:25:16Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-114.0,-106.0
+2026-12-26T20:25:16Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,101.0,-114.0
+2026-12-26T20:25:16Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-115.0,-105.0
+2026-12-26T20:25:16Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-115.0,-105.0
+2026-12-26T20:25:16Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,draftkings,Atlanta Hawks,-5.5,-111.0,-109.0
+2026-12-26T20:25:16Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,pinnacle,Atlanta Hawks,-5.5,-106.0,-104.0
+2026-12-26T20:25:16Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,betmgm,Atlanta Hawks,-5.5,-110.0,-108.0
+2026-12-26T20:25:16Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T20:25:16Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:25:16Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-111.0
+2026-12-26T20:25:16Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-105.0,-115.0
+2026-12-26T20:25:16Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-104.0,-118.0
+2026-12-26T20:27:16Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T20:27:16Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:27:16Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:27:16Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T20:27:16Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-9.5,-106.0,-114.0
+2026-12-26T20:27:16Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-8.5,-110.0,-102.0
+2026-12-26T20:27:16Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-9.5,-108.0,-112.0
+2026-12-26T20:27:16Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-9.0,-110.0,-108.0
+2026-12-26T20:27:16Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-114.0,-106.0
+2026-12-26T20:27:16Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,101.0,-114.0
+2026-12-26T20:27:16Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-115.0,-105.0
+2026-12-26T20:27:16Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-115.0,-105.0
+2026-12-26T20:27:17Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,draftkings,Atlanta Hawks,-5.5,-111.0,-109.0
+2026-12-26T20:27:17Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,pinnacle,Atlanta Hawks,-5.5,-106.0,-104.0
+2026-12-26T20:27:17Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,betmgm,Atlanta Hawks,-5.5,-110.0,-108.0
+2026-12-26T20:27:17Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T20:27:17Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:27:17Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-111.0
+2026-12-26T20:27:17Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-105.0,-115.0
+2026-12-26T20:27:17Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-104.0,-118.0
+2026-12-26T20:29:17Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T20:29:17Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:29:17Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:29:17Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T20:29:18Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:35:00Z,fanduel,North Carolina Tar Heels,-9.5,-106.0,-114.0
+2026-12-26T20:29:18Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:35:00Z,pinnacle,North Carolina Tar Heels,-8.5,-110.0,-102.0
+2026-12-26T20:29:18Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:35:00Z,draftkings,North Carolina Tar Heels,-9.5,-108.0,-112.0
+2026-12-26T20:29:18Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:35:00Z,betmgm,North Carolina Tar Heels,-9.5,-108.0,-110.0
+2026-12-26T20:29:18Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-114.0,-106.0
+2026-12-26T20:29:18Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,101.0,-114.0
+2026-12-26T20:29:18Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-115.0,-105.0
+2026-12-26T20:29:18Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-115.0,-105.0
+2026-12-26T20:29:18Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,draftkings,Atlanta Hawks,-5.5,-111.0,-109.0
+2026-12-26T20:29:18Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,pinnacle,Atlanta Hawks,-5.5,-106.0,-104.0
+2026-12-26T20:29:18Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,betmgm,Atlanta Hawks,-5.5,-112.0,-105.0
+2026-12-26T20:29:18Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T20:29:18Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:29:18Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-111.0
+2026-12-26T20:29:18Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-105.0,-115.0
+2026-12-26T20:29:18Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-104.0,-118.0
+2026-12-26T20:31:18Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T20:31:18Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:31:18Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:31:18Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T20:31:18Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:35:00Z,fanduel,North Carolina Tar Heels,-9.5,-110.0,-110.0
+2026-12-26T20:31:18Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:35:00Z,pinnacle,North Carolina Tar Heels,-8.5,-110.0,-102.0
+2026-12-26T20:31:18Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:35:00Z,draftkings,North Carolina Tar Heels,-9.5,-108.0,-112.0
+2026-12-26T20:31:18Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:35:00Z,betmgm,North Carolina Tar Heels,-9.0,-110.0,-108.0
+2026-12-26T20:31:18Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-114.0,-106.0
+2026-12-26T20:31:18Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,101.0,-114.0
+2026-12-26T20:31:18Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-115.0,-105.0
+2026-12-26T20:31:18Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-115.0,-105.0
+2026-12-26T20:31:19Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,draftkings,Atlanta Hawks,-5.5,-111.0,-109.0
+2026-12-26T20:31:19Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T20:31:19Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,betmgm,Atlanta Hawks,-5.5,-110.0,-108.0
+2026-12-26T20:31:19Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T20:31:19Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:31:19Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-110.0
+2026-12-26T20:31:19Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-105.0,-115.0
+2026-12-26T20:31:19Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-104.0,-118.0
+2026-12-26T20:33:19Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T20:33:19Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:33:19Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:33:19Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T20:33:20Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:35:00Z,fanduel,North Carolina Tar Heels,-9.5,-110.0,-110.0
+2026-12-26T20:33:20Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:35:00Z,pinnacle,North Carolina Tar Heels,-8.5,-110.0,-102.0
+2026-12-26T20:33:20Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:35:00Z,draftkings,North Carolina Tar Heels,-9.5,-108.0,-112.0
+2026-12-26T20:33:20Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:35:00Z,betmgm,North Carolina Tar Heels,-9.5,-110.0,-108.0
+2026-12-26T20:33:20Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-114.0,-106.0
+2026-12-26T20:33:20Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,101.0,-114.0
+2026-12-26T20:33:20Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-115.0,-105.0
+2026-12-26T20:33:20Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-115.0,-105.0
+2026-12-26T20:33:20Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,draftkings,Atlanta Hawks,-5.5,-111.0,-109.0
+2026-12-26T20:33:20Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T20:33:20Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,betmgm,Atlanta Hawks,-5.5,-110.0,-108.0
+2026-12-26T20:33:20Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T20:33:20Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:33:20Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-110.0
+2026-12-26T20:33:20Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-105.0,-115.0
+2026-12-26T20:33:20Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-104.0,-118.0
+2026-12-26T20:35:20Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T20:35:20Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:35:20Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:35:20Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T20:35:21Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-114.0,-106.0
+2026-12-26T20:35:21Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,101.0,-114.0
+2026-12-26T20:35:21Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-115.0,-105.0
+2026-12-26T20:35:21Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-115.0,-105.0
+2026-12-26T20:35:21Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,draftkings,Atlanta Hawks,-5.5,-111.0,-109.0
+2026-12-26T20:35:21Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T20:35:21Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,betmgm,Atlanta Hawks,-5.5,-110.0,-108.0
+2026-12-26T20:35:21Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T20:35:21Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:35:21Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-110.0
+2026-12-26T20:35:21Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,3.5,-118.0,-102.0
+2026-12-26T20:35:21Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-104.0,-118.0
+2026-12-26T20:37:21Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T20:37:21Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:37:21Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:37:21Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T20:37:21Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-114.0,-106.0
+2026-12-26T20:37:21Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,101.0,-114.0
+2026-12-26T20:37:21Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-115.0,-105.0
+2026-12-26T20:37:21Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-115.0,-105.0
+2026-12-26T20:37:22Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,draftkings,Atlanta Hawks,-5.5,-111.0,-109.0
+2026-12-26T20:37:22Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T20:37:22Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,betmgm,Atlanta Hawks,-5.5,-110.0,-108.0
+2026-12-26T20:37:22Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T20:37:22Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:37:22Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-110.0
+2026-12-26T20:37:22Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,3.5,-118.0,-102.0
+2026-12-26T20:37:22Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-104.0,-118.0
+2026-12-26T20:39:22Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T20:39:22Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:39:22Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:39:22Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T20:39:22Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-114.0,-106.0
+2026-12-26T20:39:22Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,101.0,-114.0
+2026-12-26T20:39:22Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-115.0,-105.0
+2026-12-26T20:39:22Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-115.0,-105.0
+2026-12-26T20:39:23Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,draftkings,Atlanta Hawks,-5.5,-111.0,-109.0
+2026-12-26T20:39:23Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T20:39:23Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,betmgm,Atlanta Hawks,-5.5,-110.0,-108.0
+2026-12-26T20:39:23Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:45:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T20:39:23Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:39:23Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-110.0
+2026-12-26T20:39:23Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,3.5,-118.0,-102.0
+2026-12-26T20:39:23Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-104.0,-118.0
+2026-12-26T20:41:23Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T20:41:23Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:41:23Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:41:23Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T20:41:23Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-114.0,-106.0
+2026-12-26T20:41:23Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,101.0,-114.0
+2026-12-26T20:41:23Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-110.0,-110.0
+2026-12-26T20:41:23Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-115.0,-105.0
+2026-12-26T20:41:23Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:41:23Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-110.0
+2026-12-26T20:41:23Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,3.5,-118.0,-102.0
+2026-12-26T20:41:23Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-104.0,-118.0
+2026-12-26T20:41:23Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T20:41:23Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-106.0,-104.0
+2026-12-26T20:41:23Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-115.0,-105.0
+2026-12-26T20:41:23Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T20:43:24Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T20:43:24Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:43:24Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:43:24Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T20:43:24Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T20:43:24Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,101.0,-114.0
+2026-12-26T20:43:24Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-110.0,-110.0
+2026-12-26T20:43:24Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T20:43:24Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:43:24Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-110.0
+2026-12-26T20:43:24Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,3.5,-118.0,-102.0
+2026-12-26T20:43:24Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-104.0,-118.0
+2026-12-26T20:43:24Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T20:43:24Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-106.0,-104.0
+2026-12-26T20:43:24Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-115.0,-105.0
+2026-12-26T20:43:24Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T20:45:25Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T20:45:25Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:45:25Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:45:25Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T20:45:25Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T20:45:25Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,101.0,-114.0
+2026-12-26T20:45:25Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-110.0,-110.0
+2026-12-26T20:45:25Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T20:45:25Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:45:25Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-110.0
+2026-12-26T20:45:25Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,3.5,-118.0,-102.0
+2026-12-26T20:45:25Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-104.0,-118.0
+2026-12-26T20:45:25Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T20:45:25Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-106.0,-104.0
+2026-12-26T20:45:25Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-115.0,-105.0
+2026-12-26T20:45:25Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T20:47:26Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T20:47:26Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:47:26Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:47:26Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T20:47:26Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T20:47:26Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,101.0,-114.0
+2026-12-26T20:47:26Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-110.0,-110.0
+2026-12-26T20:47:26Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T20:47:26Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:47:26Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-110.0
+2026-12-26T20:47:26Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,3.5,-118.0,-102.0
+2026-12-26T20:47:26Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-104.0,-118.0
+2026-12-26T20:47:26Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T20:47:26Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-106.0,-104.0
+2026-12-26T20:47:26Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-115.0,-105.0
+2026-12-26T20:47:26Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T20:49:27Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T20:49:27Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:49:27Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:49:27Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T20:49:27Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T20:49:27Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,101.0,-114.0
+2026-12-26T20:49:27Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-110.0,-110.0
+2026-12-26T20:49:27Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T20:49:27Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:49:27Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-110.0
+2026-12-26T20:49:27Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,3.5,-118.0,-102.0
+2026-12-26T20:49:27Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-104.0,-118.0
+2026-12-26T20:49:27Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T20:49:27Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-106.0,-104.0
+2026-12-26T20:49:27Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-115.0,-105.0
+2026-12-26T20:49:27Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T20:51:28Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T20:51:28Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:51:28Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:51:28Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-116.0,105.0
+2026-12-26T20:51:28Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T20:51:28Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,101.0,-114.0
+2026-12-26T20:51:28Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-110.0,-110.0
+2026-12-26T20:51:28Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T20:51:28Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:51:28Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-110.0
+2026-12-26T20:51:28Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,3.5,-118.0,-102.0
+2026-12-26T20:51:28Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-104.0,-118.0
+2026-12-26T20:51:28Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T20:51:28Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-106.0,-104.0
+2026-12-26T20:51:28Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-115.0,-105.0
+2026-12-26T20:51:28Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T20:53:29Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-111.0,-108.0
+2026-12-26T20:53:29Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:53:29Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:53:29Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-116.0,105.0
+2026-12-26T20:53:29Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T20:53:29Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,101.0,-114.0
+2026-12-26T20:53:29Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-110.0,-110.0
+2026-12-26T20:53:29Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T20:53:29Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:53:29Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-110.0
+2026-12-26T20:53:29Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-105.0,-115.0
+2026-12-26T20:53:29Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-108.0,-112.0
+2026-12-26T20:53:29Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T20:53:29Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-106.0,-104.0
+2026-12-26T20:53:29Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-2.5,-102.0,-118.0
+2026-12-26T20:53:29Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T20:55:30Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T20:55:30Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:55:30Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:55:30Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-116.0,105.0
+2026-12-26T20:55:30Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T20:55:30Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,101.0,-114.0
+2026-12-26T20:55:30Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-110.0,-110.0
+2026-12-26T20:55:30Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T20:55:30Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:55:30Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-110.0
+2026-12-26T20:55:30Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-105.0,-115.0
+2026-12-26T20:55:30Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-108.0,-112.0
+2026-12-26T20:55:30Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T20:55:30Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-106.0,-104.0
+2026-12-26T20:55:30Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-2.5,-102.0,-118.0
+2026-12-26T20:55:30Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T20:57:31Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T20:57:31Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:57:31Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:57:31Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-116.0,105.0
+2026-12-26T20:57:31Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T20:57:31Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,101.0,-114.0
+2026-12-26T20:57:31Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-110.0,-110.0
+2026-12-26T20:57:31Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T20:57:31Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:57:31Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-110.0
+2026-12-26T20:57:31Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-105.0,-115.0
+2026-12-26T20:57:31Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-108.0,-112.0
+2026-12-26T20:57:31Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T20:57:31Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-106.0,-104.0
+2026-12-26T20:57:31Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-2.5,-102.0,-118.0
+2026-12-26T20:57:31Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T20:59:32Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T20:59:32Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T20:59:32Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T20:59:32Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-116.0,105.0
+2026-12-26T20:59:32Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T20:59:32Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,101.0,-114.0
+2026-12-26T20:59:32Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-110.0,-110.0
+2026-12-26T20:59:32Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T20:59:32Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T20:59:32Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-110.0
+2026-12-26T20:59:32Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-105.0,-115.0
+2026-12-26T20:59:32Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-108.0,-112.0
+2026-12-26T20:59:32Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T20:59:32Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-106.0,-104.0
+2026-12-26T20:59:32Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-2.5,-102.0,-118.0
+2026-12-26T20:59:32Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:01:32Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T21:01:32Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T21:01:32Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T21:01:32Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-116.0,105.0
+2026-12-26T21:01:33Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T21:01:33Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,101.0,-114.0
+2026-12-26T21:01:33Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:01:33Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:01:33Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T21:01:33Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-110.0
+2026-12-26T21:01:33Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,3.5,-118.0,-102.0
+2026-12-26T21:01:33Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-108.0,-112.0
+2026-12-26T21:01:33Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:01:33Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-105.0,-105.0
+2026-12-26T21:01:33Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-2.5,-102.0,-118.0
+2026-12-26T21:01:33Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:03:33Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T21:03:33Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T21:03:33Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T21:03:33Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-116.0,105.0
+2026-12-26T21:03:33Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T21:03:33Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,6.5,101.0,-114.0
+2026-12-26T21:03:33Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:03:33Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:03:34Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T21:03:34Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-110.0
+2026-12-26T21:03:34Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,3.5,-118.0,-102.0
+2026-12-26T21:03:34Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-108.0,-112.0
+2026-12-26T21:03:34Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:03:34Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-105.0,-105.0
+2026-12-26T21:03:34Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-2.5,-102.0,-118.0
+2026-12-26T21:03:34Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:05:34Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T21:05:34Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T21:05:34Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T21:05:34Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-116.0,105.0
+2026-12-26T21:05:34Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T21:05:34Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-109.0,-103.0
+2026-12-26T21:05:34Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:05:34Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:05:34Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T21:05:34Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-110.0
+2026-12-26T21:05:34Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-105.0,-112.0
+2026-12-26T21:05:34Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-108.0,-112.0
+2026-12-26T21:05:34Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:05:34Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-105.0,-105.0
+2026-12-26T21:05:34Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-2.5,-102.0,-118.0
+2026-12-26T21:05:34Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:07:35Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T21:07:35Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T21:07:35Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T21:07:35Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-113.0,102.0
+2026-12-26T21:07:35Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T21:07:35Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-109.0,-103.0
+2026-12-26T21:07:35Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:07:35Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:07:35Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-103.0,-118.0
+2026-12-26T21:07:35Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-110.0
+2026-12-26T21:07:35Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-105.0,-112.0
+2026-12-26T21:07:35Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-108.0,-112.0
+2026-12-26T21:07:35Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:07:35Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-105.0,-105.0
+2026-12-26T21:07:35Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-2.5,-102.0,-118.0
+2026-12-26T21:07:35Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:09:36Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T21:09:36Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T21:09:36Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T21:09:36Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-113.0,102.0
+2026-12-26T21:09:36Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T21:09:36Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-109.0,-103.0
+2026-12-26T21:09:36Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:09:36Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:09:36Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-111.0,-109.0
+2026-12-26T21:09:36Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-110.0
+2026-12-26T21:09:36Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-108.0,-112.0
+2026-12-26T21:09:36Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-110.0,-110.0
+2026-12-26T21:09:36Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:09:36Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-105.0,-105.0
+2026-12-26T21:09:36Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-2.5,-102.0,-118.0
+2026-12-26T21:09:36Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:11:37Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T21:11:37Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T21:11:37Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T21:11:37Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-113.0,102.0
+2026-12-26T21:11:37Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T21:11:37Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-109.0,-103.0
+2026-12-26T21:11:37Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:11:37Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:11:37Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-111.0,-109.0
+2026-12-26T21:11:37Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-110.0
+2026-12-26T21:11:37Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-115.0,-102.0
+2026-12-26T21:11:37Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-110.0,-110.0
+2026-12-26T21:11:37Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:11:37Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-105.0,-105.0
+2026-12-26T21:11:37Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-2.5,-102.0,-118.0
+2026-12-26T21:11:37Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:13:37Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T21:13:37Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T21:13:37Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T21:13:37Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-113.0,102.0
+2026-12-26T21:13:38Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T21:13:38Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-109.0,-103.0
+2026-12-26T21:13:38Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:13:38Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:13:38Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-111.0,-109.0
+2026-12-26T21:13:38Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-102.0,-110.0
+2026-12-26T21:13:38Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-115.0,-102.0
+2026-12-26T21:13:38Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,1.5,-105.0,-115.0
+2026-12-26T21:13:38Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:13:38Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-105.0,-105.0
+2026-12-26T21:13:38Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-2.5,-102.0,-118.0
+2026-12-26T21:13:38Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:15:38Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T21:15:38Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T21:15:38Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T21:15:38Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,pinnacle,Indianapolis Colts,10.0,-113.0,102.0
+2026-12-26T21:15:39Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T21:15:39Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-109.0,-103.0
+2026-12-26T21:15:39Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:15:39Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:15:39Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-111.0,-109.0
+2026-12-26T21:15:39Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-110.0,100.0
+2026-12-26T21:15:39Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-118.0,-102.0
+2026-12-26T21:15:39Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,1.5,-105.0,-115.0
+2026-12-26T21:15:39Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:15:39Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-109.0,-101.0
+2026-12-26T21:15:39Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:15:39Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:17:39Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T21:17:39Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T21:17:39Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T21:17:39Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,pinnacle,Indianapolis Colts,10.0,-113.0,102.0
+2026-12-26T21:17:40Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T21:17:40Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-109.0,-103.0
+2026-12-26T21:17:40Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:17:40Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:17:40Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:17:40Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-110.0,100.0
+2026-12-26T21:17:40Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-118.0,-102.0
+2026-12-26T21:17:40Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,1.5,-105.0,-115.0
+2026-12-26T21:17:40Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:17:40Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-109.0,-101.0
+2026-12-26T21:17:40Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-2.5,-105.0,-112.0
+2026-12-26T21:17:40Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:19:40Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T21:19:40Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T21:19:40Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T21:19:40Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,pinnacle,Indianapolis Colts,10.0,-113.0,102.0
+2026-12-26T21:19:41Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T21:19:41Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-109.0,-103.0
+2026-12-26T21:19:41Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:19:41Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:19:41Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:19:41Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-110.0,100.0
+2026-12-26T21:19:41Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-118.0,-102.0
+2026-12-26T21:19:41Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-114.0,-106.0
+2026-12-26T21:19:41Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:19:41Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-109.0,-101.0
+2026-12-26T21:19:41Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-118.0,-102.0
+2026-12-26T21:19:41Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:21:41Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T21:21:41Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T21:21:41Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T21:21:41Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,pinnacle,Indianapolis Colts,10.0,-113.0,103.0
+2026-12-26T21:21:41Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T21:21:41Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-109.0,-103.0
+2026-12-26T21:21:41Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:21:41Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:21:42Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:21:42Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-110.0,100.0
+2026-12-26T21:21:42Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-118.0,-102.0
+2026-12-26T21:21:42Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-114.0,-106.0
+2026-12-26T21:21:42Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:21:42Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-109.0,-101.0
+2026-12-26T21:21:42Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-118.0,-102.0
+2026-12-26T21:21:42Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:23:42Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T21:23:42Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T21:23:42Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T21:23:42Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,pinnacle,Indianapolis Colts,10.0,-113.0,103.0
+2026-12-26T21:23:42Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T21:23:42Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-109.0,-103.0
+2026-12-26T21:23:42Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:23:42Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:23:42Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:23:42Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-110.0,100.0
+2026-12-26T21:23:42Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-118.0,-102.0
+2026-12-26T21:23:42Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-114.0,-106.0
+2026-12-26T21:23:42Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:23:42Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-109.0,-101.0
+2026-12-26T21:23:42Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-118.0,-102.0
+2026-12-26T21:23:42Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:25:43Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T21:25:43Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T21:25:43Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T21:25:43Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,pinnacle,Indianapolis Colts,10.0,-113.0,103.0
+2026-12-26T21:25:43Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T21:25:43Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-109.0,-103.0
+2026-12-26T21:25:43Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:25:43Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:25:43Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:25:43Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-110.0,100.0
+2026-12-26T21:25:43Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:25:43Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-114.0,-106.0
+2026-12-26T21:25:43Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:25:43Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-109.0,-101.0
+2026-12-26T21:25:43Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-118.0,-102.0
+2026-12-26T21:25:43Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:27:44Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T21:27:44Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T21:27:44Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T21:27:44Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,pinnacle,Indianapolis Colts,10.0,-113.0,103.0
+2026-12-26T21:27:44Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T21:27:44Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-109.0,-103.0
+2026-12-26T21:27:44Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:27:44Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:27:44Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:27:44Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-110.0,100.0
+2026-12-26T21:27:44Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-115.0,-102.0
+2026-12-26T21:27:44Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-114.0,-106.0
+2026-12-26T21:27:44Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:27:44Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-109.0,-101.0
+2026-12-26T21:27:44Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-118.0,-102.0
+2026-12-26T21:27:44Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:29:45Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T21:29:45Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T21:29:45Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T21:29:45Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,pinnacle,Indianapolis Colts,10.0,-113.0,103.0
+2026-12-26T21:29:45Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T21:29:45Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-109.0,-103.0
+2026-12-26T21:29:45Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:29:45Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:29:45Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:29:45Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-110.0,100.0
+2026-12-26T21:29:45Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-115.0,-102.0
+2026-12-26T21:29:45Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:29:45Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:29:45Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-109.0,-101.0
+2026-12-26T21:29:45Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-118.0,-102.0
+2026-12-26T21:29:45Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:31:46Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T21:31:46Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T21:31:46Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,betmgm,Indianapolis Colts,10.0,-110.0,-108.0
+2026-12-26T21:31:46Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:35:00Z,pinnacle,Indianapolis Colts,10.0,-113.0,103.0
+2026-12-26T21:31:46Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T21:31:46Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-109.0,-103.0
+2026-12-26T21:31:46Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:31:46Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:31:46Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:31:46Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-109.0,-101.0
+2026-12-26T21:31:46Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-110.0,-108.0
+2026-12-26T21:31:46Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:31:46Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:31:46Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-105.0,-105.0
+2026-12-26T21:31:46Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-118.0,-102.0
+2026-12-26T21:31:46Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:33:47Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T21:33:47Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-109.0,-103.0
+2026-12-26T21:33:47Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:33:47Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:33:47Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:33:47Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-109.0,-101.0
+2026-12-26T21:33:47Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-110.0,-108.0
+2026-12-26T21:33:47Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:33:47Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:33:47Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-105.0,-105.0
+2026-12-26T21:33:47Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-118.0,-102.0
+2026-12-26T21:33:47Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:35:48Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T21:35:48Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-109.0,-103.0
+2026-12-26T21:35:48Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:35:48Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:35:48Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:35:48Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-109.0,-101.0
+2026-12-26T21:35:48Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:35:48Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:35:48Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:35:48Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-105.0,-105.0
+2026-12-26T21:35:48Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-118.0,-102.0
+2026-12-26T21:35:48Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:37:49Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T21:37:49Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-109.0,-103.0
+2026-12-26T21:37:49Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:37:49Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:37:49Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:37:49Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-109.0,-101.0
+2026-12-26T21:37:49Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:37:49Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:37:49Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:37:49Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-105.0,-105.0
+2026-12-26T21:37:49Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-118.0,-102.0
+2026-12-26T21:37:49Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:39:50Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T21:39:50Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-109.0,-103.0
+2026-12-26T21:39:50Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:39:50Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:39:50Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:39:50Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-109.0,-101.0
+2026-12-26T21:39:50Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:39:50Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:39:50Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:39:50Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-105.0,-105.0
+2026-12-26T21:39:50Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-118.0,-102.0
+2026-12-26T21:39:50Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:41:50Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,-105.0,-115.0
+2026-12-26T21:41:50Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-109.0,-103.0
+2026-12-26T21:41:50Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:41:50Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:41:51Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:41:51Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-109.0,-101.0
+2026-12-26T21:41:51Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:41:51Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:41:51Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:41:51Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-105.0,-105.0
+2026-12-26T21:41:51Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-2.5,-102.0,-115.0
+2026-12-26T21:41:51Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:41:51Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,draftkings,Orlando Magic,-3.5,-115.0,-105.0
+2026-12-26T21:41:51Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,pinnacle,Orlando Magic,-3.5,-111.0,101.0
+2026-12-26T21:41:51Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,betmgm,Orlando Magic,-3.5,-110.0,-108.0
+2026-12-26T21:41:51Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,fanduel,Orlando Magic,-3.5,-110.0,-110.0
+2026-12-26T21:43:51Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,100.0,-120.0
+2026-12-26T21:43:51Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-109.0,-103.0
+2026-12-26T21:43:51Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:43:51Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:43:52Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:43:52Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.5,-109.0,-101.0
+2026-12-26T21:43:52Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:43:52Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:43:52Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:43:52Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-105.0,-105.0
+2026-12-26T21:43:52Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-2.5,-102.0,-115.0
+2026-12-26T21:43:52Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:43:52Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,draftkings,Orlando Magic,-3.5,-115.0,-105.0
+2026-12-26T21:43:52Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,pinnacle,Orlando Magic,-3.5,-111.0,101.0
+2026-12-26T21:43:52Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,betmgm,Orlando Magic,-3.5,-110.0,-108.0
+2026-12-26T21:43:52Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,fanduel,Orlando Magic,-3.5,-110.0,-110.0
+2026-12-26T21:45:52Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,100.0,-120.0
+2026-12-26T21:45:52Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-109.0,-103.0
+2026-12-26T21:45:52Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:45:52Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:45:52Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:45:52Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.0,-103.0,-107.0
+2026-12-26T21:45:52Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:45:52Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:45:52Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:45:52Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-104.0,-106.0
+2026-12-26T21:45:52Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-2.5,-102.0,-115.0
+2026-12-26T21:45:52Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:45:52Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,draftkings,Orlando Magic,-3.5,-115.0,-105.0
+2026-12-26T21:45:52Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,pinnacle,Orlando Magic,-3.5,-111.0,101.0
+2026-12-26T21:45:52Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,betmgm,Orlando Magic,-3.5,-110.0,-108.0
+2026-12-26T21:45:52Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,fanduel,Orlando Magic,-3.5,-110.0,-110.0
+2026-12-26T21:47:53Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,100.0,-120.0
+2026-12-26T21:47:53Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-109.0,-103.0
+2026-12-26T21:47:53Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:47:53Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:47:53Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:47:53Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.0,-103.0,-107.0
+2026-12-26T21:47:53Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-118.0,-102.0
+2026-12-26T21:47:53Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:47:53Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:47:53Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-104.0,-106.0
+2026-12-26T21:47:53Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-2.5,-102.0,-115.0
+2026-12-26T21:47:53Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:47:53Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,draftkings,Orlando Magic,-3.5,-115.0,-105.0
+2026-12-26T21:47:53Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,pinnacle,Orlando Magic,-3.5,-111.0,101.0
+2026-12-26T21:47:53Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,betmgm,Orlando Magic,-3.5,-110.0,-108.0
+2026-12-26T21:47:53Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,fanduel,Orlando Magic,-3.5,-110.0,-110.0
+2026-12-26T21:49:54Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,100.0,-120.0
+2026-12-26T21:49:54Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-112.0,100.0
+2026-12-26T21:49:54Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:49:54Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:49:54Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:49:54Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.0,-103.0,-107.0
+2026-12-26T21:49:54Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-118.0,-102.0
+2026-12-26T21:49:54Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:49:54Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:49:54Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-104.0,-106.0
+2026-12-26T21:49:54Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-2.5,-102.0,-115.0
+2026-12-26T21:49:54Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:49:54Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,draftkings,Orlando Magic,-3.5,-115.0,-105.0
+2026-12-26T21:49:54Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,pinnacle,Orlando Magic,-3.5,-111.0,101.0
+2026-12-26T21:49:54Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,betmgm,Orlando Magic,-3.5,-110.0,-108.0
+2026-12-26T21:49:54Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,fanduel,Orlando Magic,-3.5,-110.0,-110.0
+2026-12-26T21:51:55Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,100.0,-120.0
+2026-12-26T21:51:55Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-112.0,100.0
+2026-12-26T21:51:55Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:51:55Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:51:55Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:51:55Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.0,-103.0,-107.0
+2026-12-26T21:51:55Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-115.0,-102.0
+2026-12-26T21:51:55Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:51:55Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:51:55Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-104.0,-106.0
+2026-12-26T21:51:55Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-118.0,-102.0
+2026-12-26T21:51:55Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:51:55Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,draftkings,Orlando Magic,-3.5,-115.0,-105.0
+2026-12-26T21:51:55Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,pinnacle,Orlando Magic,-3.5,-111.0,101.0
+2026-12-26T21:51:55Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,betmgm,Orlando Magic,-3.5,-110.0,-108.0
+2026-12-26T21:51:55Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,fanduel,Orlando Magic,-3.5,-110.0,-110.0
+2026-12-26T21:53:56Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,100.0,-120.0
+2026-12-26T21:53:56Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-112.0,100.0
+2026-12-26T21:53:56Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:53:56Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:53:56Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:53:56Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.0,-103.0,-107.0
+2026-12-26T21:53:56Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-115.0,-102.0
+2026-12-26T21:53:56Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:53:56Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:53:56Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-104.0,-106.0
+2026-12-26T21:53:56Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-118.0,-102.0
+2026-12-26T21:53:56Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:53:56Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,draftkings,Orlando Magic,-3.5,-115.0,-105.0
+2026-12-26T21:53:56Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,pinnacle,Orlando Magic,-3.5,-111.0,101.0
+2026-12-26T21:53:56Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,betmgm,Orlando Magic,-3.5,-110.0,-108.0
+2026-12-26T21:53:56Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,fanduel,Orlando Magic,-3.5,-110.0,-110.0
+2026-12-26T21:55:57Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,100.0,-120.0
+2026-12-26T21:55:57Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-112.0,100.0
+2026-12-26T21:55:57Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:55:57Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:55:57Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:55:57Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.0,-103.0,-107.0
+2026-12-26T21:55:57Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-115.0,-102.0
+2026-12-26T21:55:57Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:55:57Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:55:57Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-104.0,-106.0
+2026-12-26T21:55:57Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-115.0,-105.0
+2026-12-26T21:55:57Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:55:57Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,draftkings,Orlando Magic,-3.5,-115.0,-105.0
+2026-12-26T21:55:57Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,pinnacle,Orlando Magic,-3.5,-111.0,101.0
+2026-12-26T21:55:57Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,betmgm,Orlando Magic,-3.5,-110.0,-108.0
+2026-12-26T21:55:57Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,fanduel,Orlando Magic,-3.5,-110.0,-110.0
+2026-12-26T21:57:57Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,100.0,-120.0
+2026-12-26T21:57:57Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-112.0,100.0
+2026-12-26T21:57:57Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:57:57Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:57:58Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:57:58Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.0,-103.0,-107.0
+2026-12-26T21:57:58Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:57:58Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:57:58Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:57:58Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-104.0,-106.0
+2026-12-26T21:57:58Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-115.0,-105.0
+2026-12-26T21:57:58Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-2.5,-105.0,-115.0
+2026-12-26T21:57:58Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,draftkings,Orlando Magic,-3.5,-115.0,-105.0
+2026-12-26T21:57:58Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,pinnacle,Orlando Magic,-3.5,-111.0,101.0
+2026-12-26T21:57:58Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,betmgm,Orlando Magic,-3.5,-110.0,-108.0
+2026-12-26T21:57:58Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,fanduel,Orlando Magic,-3.5,-110.0,-110.0
+2026-12-26T21:59:58Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,100.0,-120.0
+2026-12-26T21:59:58Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-112.0,100.0
+2026-12-26T21:59:58Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T21:59:58Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T21:59:58Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:59:58Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.0,-103.0,-107.0
+2026-12-26T21:59:58Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:59:58Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T21:59:58Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T21:59:58Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-104.0,-106.0
+2026-12-26T21:59:58Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-112.0,-105.0
+2026-12-26T21:59:58Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-1.5,-112.0,-108.0
+2026-12-26T21:59:58Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,draftkings,Orlando Magic,-3.5,-115.0,-105.0
+2026-12-26T21:59:58Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,pinnacle,Orlando Magic,-3.5,-111.0,101.0
+2026-12-26T21:59:58Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,betmgm,Orlando Magic,-3.5,-112.0,-105.0
+2026-12-26T21:59:58Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,fanduel,Orlando Magic,-3.5,-110.0,-110.0
+2026-12-26T22:01:59Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,100.0,-120.0
+2026-12-26T22:01:59Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-112.0,100.0
+2026-12-26T22:01:59Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T22:01:59Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T22:01:59Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,fanduel,UCF Knights,-3.5,100.0,-120.0
+2026-12-26T22:01:59Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,pinnacle,UCF Knights,-3.0,-113.0,100.0
+2026-12-26T22:01:59Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,draftkings,UCF Knights,-3.0,-115.0,-105.0
+2026-12-26T22:01:59Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,betmgm,UCF Knights,-3.0,-118.0,-102.0
+2026-12-26T22:01:59Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T22:01:59Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.0,-106.0,-104.0
+2026-12-26T22:01:59Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T22:01:59Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T22:01:59Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T22:01:59Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-104.0,-106.0
+2026-12-26T22:01:59Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-112.0,-105.0
+2026-12-26T22:01:59Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-1.5,-112.0,-108.0
+2026-12-26T22:01:59Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,draftkings,Orlando Magic,-3.5,-115.0,-105.0
+2026-12-26T22:01:59Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,pinnacle,Orlando Magic,-3.5,-110.0,100.0
+2026-12-26T22:01:59Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,betmgm,Orlando Magic,-3.5,-112.0,-105.0
+2026-12-26T22:01:59Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,fanduel,Orlando Magic,-3.5,-110.0,-110.0
+2026-12-26T22:04:00Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,100.0,-120.0
+2026-12-26T22:04:00Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-112.0,100.0
+2026-12-26T22:04:00Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T22:04:00Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T22:04:00Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,fanduel,UCF Knights,-3.5,100.0,-120.0
+2026-12-26T22:04:00Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,pinnacle,UCF Knights,-3.0,-113.0,100.0
+2026-12-26T22:04:00Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,draftkings,UCF Knights,-3.0,-115.0,-105.0
+2026-12-26T22:04:00Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,betmgm,UCF Knights,-3.0,-118.0,-102.0
+2026-12-26T22:04:00Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T22:04:00Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.0,-106.0,-104.0
+2026-12-26T22:04:00Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T22:04:00Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T22:04:00Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T22:04:00Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-104.0,-106.0
+2026-12-26T22:04:00Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-112.0,-105.0
+2026-12-26T22:04:00Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-1.5,-108.0,-112.0
+2026-12-26T22:04:00Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,draftkings,Orlando Magic,-3.5,-115.0,-105.0
+2026-12-26T22:04:00Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,pinnacle,Orlando Magic,-3.5,-110.0,100.0
+2026-12-26T22:04:00Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,betmgm,Orlando Magic,-3.5,-112.0,-105.0
+2026-12-26T22:04:00Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,fanduel,Orlando Magic,-3.5,-110.0,-110.0
+2026-12-26T22:06:01Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,100.0,-120.0
+2026-12-26T22:06:01Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-112.0,100.0
+2026-12-26T22:06:01Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T22:06:01Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T22:06:01Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,fanduel,UCF Knights,-3.5,100.0,-120.0
+2026-12-26T22:06:01Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,pinnacle,UCF Knights,-3.0,-111.0,-101.0
+2026-12-26T22:06:01Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,draftkings,UCF Knights,-3.0,-115.0,-105.0
+2026-12-26T22:06:01Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,betmgm,UCF Knights,-3.0,-118.0,-102.0
+2026-12-26T22:06:01Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T22:06:01Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.0,-106.0,-104.0
+2026-12-26T22:06:01Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,1.5,-102.0,-115.0
+2026-12-26T22:06:01Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T22:06:01Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T22:06:01Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-104.0,-106.0
+2026-12-26T22:06:01Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-112.0,-105.0
+2026-12-26T22:06:01Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-1.5,-110.0,-110.0
+2026-12-26T22:06:01Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,draftkings,Orlando Magic,-3.5,-115.0,-105.0
+2026-12-26T22:06:01Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,pinnacle,Orlando Magic,-3.5,-110.0,100.0
+2026-12-26T22:06:01Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,betmgm,Orlando Magic,-3.5,-112.0,-105.0
+2026-12-26T22:06:01Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,fanduel,Orlando Magic,-3.5,-110.0,-110.0
+2026-12-26T22:08:02Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,100.0,-120.0
+2026-12-26T22:08:02Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-112.0,100.0
+2026-12-26T22:08:02Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T22:08:02Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T22:08:02Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,fanduel,UCF Knights,-3.5,100.0,-120.0
+2026-12-26T22:08:02Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,pinnacle,UCF Knights,-3.0,-111.0,-101.0
+2026-12-26T22:08:02Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,draftkings,UCF Knights,-3.0,-115.0,-105.0
+2026-12-26T22:08:02Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,betmgm,UCF Knights,-3.0,-118.0,-102.0
+2026-12-26T22:08:02Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,draftkings,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T22:08:02Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,pinnacle,Utah Jazz,2.0,-106.0,-104.0
+2026-12-26T22:08:02Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,betmgm,Utah Jazz,2.5,-118.0,100.0
+2026-12-26T22:08:02Z,basketball_nba,Indiana Pacers @ Utah Jazz,2026-12-26T22:10:00Z,fanduel,Utah Jazz,2.5,-115.0,-105.0
+2026-12-26T22:08:02Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T22:08:02Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-104.0,-106.0
+2026-12-26T22:08:02Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-115.0,-105.0
+2026-12-26T22:08:02Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-1.5,-115.0,-105.0
+2026-12-26T22:08:02Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,draftkings,Orlando Magic,-3.5,-115.0,-105.0
+2026-12-26T22:08:02Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,pinnacle,Orlando Magic,-3.5,-110.0,100.0
+2026-12-26T22:08:02Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,betmgm,Orlando Magic,-3.5,-112.0,-105.0
+2026-12-26T22:08:02Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,fanduel,Orlando Magic,-3.5,-110.0,-110.0
+2026-12-26T22:10:02Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,100.0,-120.0
+2026-12-26T22:10:02Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-112.0,100.0
+2026-12-26T22:10:02Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T22:10:02Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T22:10:02Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,fanduel,UCF Knights,-3.5,100.0,-120.0
+2026-12-26T22:10:02Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,pinnacle,UCF Knights,-3.0,-111.0,-101.0
+2026-12-26T22:10:02Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,draftkings,UCF Knights,-3.0,-115.0,-105.0
+2026-12-26T22:10:02Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,betmgm,UCF Knights,-3.0,-118.0,-102.0
+2026-12-26T22:10:03Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-1.5,-113.0,-107.0
+2026-12-26T22:10:03Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-104.0,-106.0
+2026-12-26T22:10:03Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-2.5,-102.0,-118.0
+2026-12-26T22:10:03Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-1.5,-115.0,-105.0
+2026-12-26T22:10:03Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,draftkings,Orlando Magic,-3.5,-115.0,-105.0
+2026-12-26T22:10:03Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,pinnacle,Orlando Magic,-3.5,-110.0,100.0
+2026-12-26T22:10:03Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,betmgm,Orlando Magic,-3.5,-112.0,-105.0
+2026-12-26T22:10:03Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,fanduel,Orlando Magic,-3.5,-110.0,-110.0
+2026-12-26T22:12:03Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,fanduel,Central Michigan Chippewas,6.5,100.0,-120.0
+2026-12-26T22:12:03Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,pinnacle,Central Michigan Chippewas,7.0,-112.0,100.0
+2026-12-26T22:12:03Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,draftkings,Central Michigan Chippewas,7.0,-112.0,-108.0
+2026-12-26T22:12:03Z,americanfootball_ncaaf,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,betmgm,Central Michigan Chippewas,7.0,-110.0,-108.0
+2026-12-26T22:12:03Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,fanduel,UCF Knights,-3.5,100.0,-120.0
+2026-12-26T22:12:03Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,pinnacle,UCF Knights,-3.0,-111.0,-101.0
+2026-12-26T22:12:03Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,draftkings,UCF Knights,-3.0,-115.0,-105.0
+2026-12-26T22:12:03Z,americanfootball_ncaaf,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,betmgm,UCF Knights,-3.0,-118.0,-102.0
+2026-12-26T22:12:03Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,draftkings,Brooklyn Nets,-2.5,-108.0,-112.0
+2026-12-26T22:12:03Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,pinnacle,Brooklyn Nets,-2.0,-104.0,-106.0
+2026-12-26T22:12:03Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,betmgm,Brooklyn Nets,-1.5,-115.0,-105.0
+2026-12-26T22:12:03Z,basketball_nba,New Orleans Pelicans @ Brooklyn Nets,2026-12-26T23:10:00Z,fanduel,Brooklyn Nets,-1.5,-115.0,-105.0
+2026-12-26T22:12:03Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,draftkings,Orlando Magic,-3.5,-115.0,-105.0
+2026-12-26T22:12:03Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,pinnacle,Orlando Magic,-3.5,-110.0,100.0
+2026-12-26T22:12:03Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,betmgm,Orlando Magic,-3.5,-112.0,-105.0
+2026-12-26T22:12:03Z,basketball_nba,Toronto Raptors @ Orlando Magic,2026-12-27T00:10:00Z,fanduel,Orlando Magic,-3.5,-110.0,-110.0
