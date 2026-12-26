@@ -16141,3 +16141,991 @@ timestamp,sport,game_id,commence_time,book,home_team,point,price,opp_price
 2026-12-26T01:27:42Z,basketball_nba,Denver Nuggets @ Golden State Warriors,2026-12-26T03:40:00Z,draftkings,Golden State Warriors,4.5,-110.0,-110.0
 2026-12-26T01:27:42Z,basketball_nba,Denver Nuggets @ Golden State Warriors,2026-12-26T03:40:00Z,betmgm,Golden State Warriors,4.5,-102.0,-108.0
 2026-12-26T01:27:42Z,basketball_nba,Denver Nuggets @ Golden State Warriors,2026-12-26T03:40:00Z,pinnacle,Golden State Warriors,4.5,-105.0,-107.0
+2026-12-26T16:33:46Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,fanduel,Northwestern Wildcats,1.5,-114.0,-106.0
+2026-12-26T16:33:46Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,pinnacle,Northwestern Wildcats,-1.0,103.0,-113.0
+2026-12-26T16:33:46Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,draftkings,Northwestern Wildcats,1.5,-122.0,102.0
+2026-12-26T16:33:46Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,betmgm,Northwestern Wildcats,-1.0,-105.0,-112.0
+2026-12-26T16:33:46Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T16:33:46Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,-108.0,-104.0
+2026-12-26T16:33:46Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,9.5,-110.0,-110.0
+2026-12-26T16:33:46Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,9.5,-108.0,-110.0
+2026-12-26T16:33:46Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,5.5,-103.0,-117.0
+2026-12-26T16:33:46Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,6.0,-107.0,-105.0
+2026-12-26T16:33:46Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,5.5,-104.0,-118.0
+2026-12-26T16:33:46Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,5.5,-102.0,-115.0
+2026-12-26T16:35:46Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,fanduel,Northwestern Wildcats,1.5,-114.0,-106.0
+2026-12-26T16:35:46Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,pinnacle,Northwestern Wildcats,-1.0,103.0,-113.0
+2026-12-26T16:35:46Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,draftkings,Northwestern Wildcats,1.5,-122.0,102.0
+2026-12-26T16:35:46Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,betmgm,Northwestern Wildcats,1.0,-110.0,-108.0
+2026-12-26T16:35:46Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T16:35:46Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,-108.0,-104.0
+2026-12-26T16:35:46Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,9.5,-110.0,-110.0
+2026-12-26T16:35:46Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,9.5,-108.0,-110.0
+2026-12-26T16:35:46Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,5.5,-103.0,-117.0
+2026-12-26T16:35:46Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,6.0,-107.0,-105.0
+2026-12-26T16:35:46Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,5.5,-104.0,-118.0
+2026-12-26T16:35:46Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,5.5,-102.0,-118.0
+2026-12-26T16:37:47Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,fanduel,Northwestern Wildcats,1.5,-115.0,-105.0
+2026-12-26T16:37:47Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,pinnacle,Northwestern Wildcats,-1.0,103.0,-113.0
+2026-12-26T16:37:47Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,draftkings,Northwestern Wildcats,1.5,-122.0,102.0
+2026-12-26T16:37:47Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,betmgm,Northwestern Wildcats,1.0,-112.0,-105.0
+2026-12-26T16:37:47Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T16:37:47Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,-108.0,-104.0
+2026-12-26T16:37:47Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,9.5,-110.0,-110.0
+2026-12-26T16:37:47Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,9.5,-108.0,-112.0
+2026-12-26T16:37:47Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,5.5,-103.0,-117.0
+2026-12-26T16:37:47Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,6.0,-107.0,-105.0
+2026-12-26T16:37:47Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,5.5,-104.0,-118.0
+2026-12-26T16:37:47Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,5.5,-102.0,-118.0
+2026-12-26T16:39:47Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,fanduel,Northwestern Wildcats,1.5,-115.0,-105.0
+2026-12-26T16:39:47Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,pinnacle,Northwestern Wildcats,-1.0,103.0,-113.0
+2026-12-26T16:39:47Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,draftkings,Northwestern Wildcats,1.5,-122.0,102.0
+2026-12-26T16:39:47Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,betmgm,Northwestern Wildcats,1.0,-112.0,-108.0
+2026-12-26T16:39:47Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T16:39:47Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,-108.0,-104.0
+2026-12-26T16:39:47Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,9.5,-105.0,-115.0
+2026-12-26T16:39:47Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-112.0,-105.0
+2026-12-26T16:39:47Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,5.5,-103.0,-117.0
+2026-12-26T16:39:47Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,6.0,-107.0,-105.0
+2026-12-26T16:39:47Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,5.5,-104.0,-118.0
+2026-12-26T16:39:47Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,5.5,-102.0,-118.0
+2026-12-26T16:41:48Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,fanduel,Northwestern Wildcats,1.5,-115.0,-105.0
+2026-12-26T16:41:48Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,pinnacle,Northwestern Wildcats,-1.0,103.0,-113.0
+2026-12-26T16:41:48Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,draftkings,Northwestern Wildcats,1.5,-115.0,-105.0
+2026-12-26T16:41:48Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,betmgm,Northwestern Wildcats,1.0,-110.0,-108.0
+2026-12-26T16:41:48Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T16:41:48Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,-108.0,-104.0
+2026-12-26T16:41:48Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,9.5,-105.0,-115.0
+2026-12-26T16:41:48Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-112.0,-105.0
+2026-12-26T16:41:48Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,5.5,-103.0,-117.0
+2026-12-26T16:41:48Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,6.0,-107.0,-105.0
+2026-12-26T16:41:48Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,5.5,-104.0,-118.0
+2026-12-26T16:41:48Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,5.5,-102.0,-118.0
+2026-12-26T16:43:48Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,fanduel,Northwestern Wildcats,1.5,-115.0,-105.0
+2026-12-26T16:43:48Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,pinnacle,Northwestern Wildcats,-1.0,103.0,-113.0
+2026-12-26T16:43:48Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,draftkings,Northwestern Wildcats,1.5,-115.0,-105.0
+2026-12-26T16:43:48Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,betmgm,Northwestern Wildcats,1.0,-110.0,-108.0
+2026-12-26T16:43:48Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T16:43:48Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,-108.0,-104.0
+2026-12-26T16:43:48Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,9.5,-105.0,-115.0
+2026-12-26T16:43:48Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-110.0,-108.0
+2026-12-26T16:43:48Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,5.5,-103.0,-117.0
+2026-12-26T16:43:48Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,6.0,-107.0,-105.0
+2026-12-26T16:43:48Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,5.5,-104.0,-118.0
+2026-12-26T16:43:48Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,5.5,-102.0,-118.0
+2026-12-26T16:45:49Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,fanduel,Northwestern Wildcats,1.5,-115.0,-105.0
+2026-12-26T16:45:49Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,pinnacle,Northwestern Wildcats,-1.0,103.0,-113.0
+2026-12-26T16:45:49Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,draftkings,Northwestern Wildcats,1.5,-115.0,-105.0
+2026-12-26T16:45:49Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,betmgm,Northwestern Wildcats,1.0,-110.0,-108.0
+2026-12-26T16:45:49Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T16:45:49Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,-108.0,-104.0
+2026-12-26T16:45:49Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,9.5,-105.0,-115.0
+2026-12-26T16:45:49Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-110.0,-108.0
+2026-12-26T16:45:49Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,6.5,-117.0,-103.0
+2026-12-26T16:45:49Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,6.0,-107.0,-105.0
+2026-12-26T16:45:49Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,5.5,-104.0,-118.0
+2026-12-26T16:45:49Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,5.5,-102.0,-118.0
+2026-12-26T16:47:50Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,fanduel,Northwestern Wildcats,1.5,-114.0,-106.0
+2026-12-26T16:47:50Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,pinnacle,Northwestern Wildcats,1.0,-109.0,-101.0
+2026-12-26T16:47:50Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,draftkings,Northwestern Wildcats,1.5,-115.0,-105.0
+2026-12-26T16:47:50Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,betmgm,Northwestern Wildcats,1.0,-110.0,-108.0
+2026-12-26T16:47:50Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T16:47:50Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,101.0,-114.0
+2026-12-26T16:47:50Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,9.5,-105.0,-115.0
+2026-12-26T16:47:50Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-110.0,-108.0
+2026-12-26T16:47:50Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,6.5,-117.0,-103.0
+2026-12-26T16:47:50Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,6.0,-107.0,-105.0
+2026-12-26T16:47:50Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,5.5,-104.0,-118.0
+2026-12-26T16:47:50Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,5.5,-105.0,-115.0
+2026-12-26T16:49:50Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,fanduel,Northwestern Wildcats,1.5,-110.0,-110.0
+2026-12-26T16:49:50Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,pinnacle,Northwestern Wildcats,1.0,-109.0,-101.0
+2026-12-26T16:49:50Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,draftkings,Northwestern Wildcats,1.5,-115.0,-105.0
+2026-12-26T16:49:50Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,betmgm,Northwestern Wildcats,1.0,-108.0,-110.0
+2026-12-26T16:49:50Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T16:49:50Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,101.0,-114.0
+2026-12-26T16:49:50Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,9.5,-105.0,-115.0
+2026-12-26T16:49:50Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-110.0,-108.0
+2026-12-26T16:49:50Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,5.5,-103.0,-118.0
+2026-12-26T16:49:50Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,6.0,-107.0,-105.0
+2026-12-26T16:49:50Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,5.5,-104.0,-118.0
+2026-12-26T16:49:50Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,6.5,-118.0,-102.0
+2026-12-26T16:51:51Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,fanduel,Northwestern Wildcats,1.5,-108.0,-112.0
+2026-12-26T16:51:51Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,pinnacle,Northwestern Wildcats,1.0,-109.0,-101.0
+2026-12-26T16:51:51Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,draftkings,Northwestern Wildcats,1.5,-115.0,-105.0
+2026-12-26T16:51:51Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,betmgm,Northwestern Wildcats,1.5,-110.0,-108.0
+2026-12-26T16:51:51Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T16:51:51Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,101.0,-114.0
+2026-12-26T16:51:51Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-112.0,-108.0
+2026-12-26T16:51:51Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-110.0,-108.0
+2026-12-26T16:51:51Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,5.5,-103.0,-118.0
+2026-12-26T16:51:51Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,6.0,-107.0,-105.0
+2026-12-26T16:51:51Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,5.5,-104.0,-118.0
+2026-12-26T16:51:51Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,5.5,-102.0,-115.0
+2026-12-26T16:53:52Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,fanduel,Northwestern Wildcats,1.5,-108.0,-112.0
+2026-12-26T16:53:52Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,pinnacle,Northwestern Wildcats,1.0,-109.0,-101.0
+2026-12-26T16:53:52Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,draftkings,Northwestern Wildcats,1.5,-115.0,-105.0
+2026-12-26T16:53:52Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:00:00Z,betmgm,Northwestern Wildcats,1.5,-110.0,-108.0
+2026-12-26T16:53:52Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T16:53:52Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,101.0,-114.0
+2026-12-26T16:53:52Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-112.0,-108.0
+2026-12-26T16:53:52Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-110.0,-108.0
+2026-12-26T16:53:52Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,5.5,-103.0,-118.0
+2026-12-26T16:53:52Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,6.0,-107.0,-105.0
+2026-12-26T16:53:52Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,5.5,-104.0,-118.0
+2026-12-26T16:53:52Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,5.5,-102.0,-115.0
+2026-12-26T16:55:52Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:05:00Z,fanduel,Northwestern Wildcats,1.5,-108.0,-112.0
+2026-12-26T16:55:52Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:05:00Z,pinnacle,Northwestern Wildcats,1.0,-109.0,-101.0
+2026-12-26T16:55:52Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:05:00Z,draftkings,Northwestern Wildcats,1.5,-115.0,-105.0
+2026-12-26T16:55:52Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:05:00Z,betmgm,Northwestern Wildcats,1.5,-110.0,-108.0
+2026-12-26T16:55:52Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T16:55:52Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,101.0,-114.0
+2026-12-26T16:55:52Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-112.0,-108.0
+2026-12-26T16:55:52Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-108.0,-110.0
+2026-12-26T16:55:52Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,5.5,-103.0,-118.0
+2026-12-26T16:55:52Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,6.0,-107.0,-105.0
+2026-12-26T16:55:52Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,6.5,-118.0,-104.0
+2026-12-26T16:55:52Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,5.5,100.0,-118.0
+2026-12-26T16:57:53Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:05:00Z,fanduel,Northwestern Wildcats,1.5,-108.0,-112.0
+2026-12-26T16:57:53Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:05:00Z,pinnacle,Northwestern Wildcats,1.0,-109.0,-101.0
+2026-12-26T16:57:53Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:05:00Z,draftkings,Northwestern Wildcats,1.5,-115.0,-105.0
+2026-12-26T16:57:53Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:05:00Z,betmgm,Northwestern Wildcats,1.5,-110.0,-108.0
+2026-12-26T16:57:53Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T16:57:53Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,101.0,-114.0
+2026-12-26T16:57:53Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-112.0,-108.0
+2026-12-26T16:57:53Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-110.0,-108.0
+2026-12-26T16:57:53Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,5.5,-103.0,-118.0
+2026-12-26T16:57:53Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,6.0,-107.0,-105.0
+2026-12-26T16:57:53Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,6.5,-118.0,-104.0
+2026-12-26T16:57:53Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,6.5,-118.0,-102.0
+2026-12-26T16:59:54Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:05:00Z,fanduel,Northwestern Wildcats,1.5,-108.0,-112.0
+2026-12-26T16:59:54Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:05:00Z,pinnacle,Northwestern Wildcats,1.0,-109.0,-101.0
+2026-12-26T16:59:54Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:05:00Z,draftkings,Northwestern Wildcats,1.5,-110.0,-110.0
+2026-12-26T16:59:54Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:05:00Z,betmgm,Northwestern Wildcats,1.5,-110.0,-108.0
+2026-12-26T16:59:54Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T16:59:54Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,101.0,-114.0
+2026-12-26T16:59:54Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-112.0,-108.0
+2026-12-26T16:59:54Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-110.0,-108.0
+2026-12-26T16:59:54Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,5.5,-103.0,-118.0
+2026-12-26T16:59:54Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,6.0,-106.0,-106.0
+2026-12-26T16:59:54Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,6.5,-118.0,-104.0
+2026-12-26T16:59:54Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,5.5,-102.0,-118.0
+2026-12-26T17:01:54Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:05:00Z,fanduel,Northwestern Wildcats,1.5,-106.0,-114.0
+2026-12-26T17:01:54Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:05:00Z,pinnacle,Northwestern Wildcats,1.0,-109.0,-101.0
+2026-12-26T17:01:54Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:05:00Z,draftkings,Northwestern Wildcats,1.5,-110.0,-110.0
+2026-12-26T17:01:54Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:05:00Z,betmgm,Northwestern Wildcats,1.5,-108.0,-110.0
+2026-12-26T17:01:54Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:01:54Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,101.0,-114.0
+2026-12-26T17:01:54Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-112.0,-108.0
+2026-12-26T17:01:54Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-110.0,-108.0
+2026-12-26T17:01:55Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,5.5,-103.0,-118.0
+2026-12-26T17:01:55Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,6.0,-106.0,-106.0
+2026-12-26T17:01:55Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-112.0,-108.0
+2026-12-26T17:01:55Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,5.5,-102.0,-118.0
+2026-12-26T17:03:55Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:05:00Z,fanduel,Northwestern Wildcats,1.5,-106.0,-114.0
+2026-12-26T17:03:55Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:05:00Z,pinnacle,Northwestern Wildcats,1.0,-104.0,-106.0
+2026-12-26T17:03:55Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:05:00Z,draftkings,Northwestern Wildcats,1.5,-110.0,-110.0
+2026-12-26T17:03:55Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:05:00Z,betmgm,Northwestern Wildcats,1.5,-108.0,-110.0
+2026-12-26T17:03:55Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:03:55Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,101.0,-114.0
+2026-12-26T17:03:55Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-112.0,-108.0
+2026-12-26T17:03:55Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-110.0,-108.0
+2026-12-26T17:03:55Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-108.0,-112.0
+2026-12-26T17:03:55Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,6.0,-106.0,-106.0
+2026-12-26T17:03:55Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-112.0,-108.0
+2026-12-26T17:03:55Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-108.0,-110.0
+2026-12-26T17:05:56Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:07:00Z,fanduel,Northwestern Wildcats,1.5,-106.0,-114.0
+2026-12-26T17:05:56Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:07:00Z,pinnacle,Northwestern Wildcats,1.0,-104.0,-106.0
+2026-12-26T17:05:56Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:07:00Z,draftkings,Northwestern Wildcats,1.5,-110.0,-110.0
+2026-12-26T17:05:56Z,americanfootball_ncaaf,Virginia Cavaliers @ Northwestern Wildcats,2026-12-26T17:07:00Z,betmgm,Northwestern Wildcats,1.5,-108.0,-110.0
+2026-12-26T17:05:56Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:05:56Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,101.0,-114.0
+2026-12-26T17:05:56Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-112.0,-108.0
+2026-12-26T17:05:56Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-110.0,-108.0
+2026-12-26T17:05:56Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-108.0,-112.0
+2026-12-26T17:05:56Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,6.0,-106.0,-106.0
+2026-12-26T17:05:56Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-112.0,-108.0
+2026-12-26T17:05:56Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-105.0,-112.0
+2026-12-26T17:07:56Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:07:56Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,101.0,-114.0
+2026-12-26T17:07:56Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-112.0,-108.0
+2026-12-26T17:07:56Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-110.0,-108.0
+2026-12-26T17:07:57Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,8.5,-117.0,-103.0
+2026-12-26T17:07:57Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,6.0,-106.0,-106.0
+2026-12-26T17:07:57Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-115.0,-105.0
+2026-12-26T17:07:57Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-105.0,-112.0
+2026-12-26T17:09:57Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:09:57Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,101.0,-114.0
+2026-12-26T17:09:57Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-112.0,-108.0
+2026-12-26T17:09:57Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-110.0,-108.0
+2026-12-26T17:09:57Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-103.0,-117.0
+2026-12-26T17:09:57Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,6.0,-106.0,-106.0
+2026-12-26T17:09:57Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-104.0,-118.0
+2026-12-26T17:09:57Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-105.0,-112.0
+2026-12-26T17:11:58Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:11:58Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,101.0,-114.0
+2026-12-26T17:11:58Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-112.0,-108.0
+2026-12-26T17:11:58Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-110.0,-108.0
+2026-12-26T17:11:58Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-103.0,-117.0
+2026-12-26T17:11:58Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,6.0,-106.0,-106.0
+2026-12-26T17:11:58Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-104.0,-118.0
+2026-12-26T17:11:58Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-102.0,-118.0
+2026-12-26T17:13:59Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:13:59Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,101.0,-114.0
+2026-12-26T17:13:59Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-112.0,-108.0
+2026-12-26T17:13:59Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-110.0,-108.0
+2026-12-26T17:13:59Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-103.0,-117.0
+2026-12-26T17:13:59Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,6.0,-106.0,-106.0
+2026-12-26T17:13:59Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-104.0,-118.0
+2026-12-26T17:13:59Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-102.0,-118.0
+2026-12-26T17:15:59Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:15:59Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,101.0,-114.0
+2026-12-26T17:15:59Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-112.0,-108.0
+2026-12-26T17:15:59Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-110.0,-108.0
+2026-12-26T17:16:00Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-103.0,-117.0
+2026-12-26T17:16:00Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-109.0,-101.0
+2026-12-26T17:16:00Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-104.0,-118.0
+2026-12-26T17:16:00Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-105.0,-115.0
+2026-12-26T17:18:00Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:18:00Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,103.0,-116.0
+2026-12-26T17:18:00Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-112.0,-108.0
+2026-12-26T17:18:00Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-110.0,-108.0
+2026-12-26T17:18:00Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-103.0,-117.0
+2026-12-26T17:18:00Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-109.0,-101.0
+2026-12-26T17:18:00Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-104.0,-118.0
+2026-12-26T17:18:00Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-105.0,-115.0
+2026-12-26T17:20:01Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:20:01Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,103.0,-116.0
+2026-12-26T17:20:01Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-112.0,-108.0
+2026-12-26T17:20:01Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-110.0,-108.0
+2026-12-26T17:20:01Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-103.0,-117.0
+2026-12-26T17:20:01Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-109.0,-101.0
+2026-12-26T17:20:01Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-104.0,-118.0
+2026-12-26T17:20:01Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-102.0,-118.0
+2026-12-26T17:22:01Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:22:01Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,103.0,-116.0
+2026-12-26T17:22:01Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-112.0,-108.0
+2026-12-26T17:22:01Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-110.0,-108.0
+2026-12-26T17:22:01Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,8.5,-117.0,-103.0
+2026-12-26T17:22:01Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-109.0,-101.0
+2026-12-26T17:22:01Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-104.0,-118.0
+2026-12-26T17:22:01Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-102.0,-118.0
+2026-12-26T17:24:02Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:24:02Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,103.0,-116.0
+2026-12-26T17:24:02Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T17:24:02Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-108.0,-110.0
+2026-12-26T17:24:02Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-104.0,-117.0
+2026-12-26T17:24:02Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-109.0,-101.0
+2026-12-26T17:24:02Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-104.0,-118.0
+2026-12-26T17:24:02Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-102.0,-118.0
+2026-12-26T17:26:02Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:26:02Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,103.0,-116.0
+2026-12-26T17:26:02Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T17:26:02Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-108.0,-110.0
+2026-12-26T17:26:03Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-104.0,-117.0
+2026-12-26T17:26:03Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-109.0,-101.0
+2026-12-26T17:26:03Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-104.0,-118.0
+2026-12-26T17:26:03Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-102.0,-118.0
+2026-12-26T17:28:03Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:28:03Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,103.0,-116.0
+2026-12-26T17:28:03Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T17:28:03Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-108.0,-110.0
+2026-12-26T17:28:03Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-104.0,-117.0
+2026-12-26T17:28:03Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-109.0,-101.0
+2026-12-26T17:28:03Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-104.0,-118.0
+2026-12-26T17:28:03Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-102.0,-118.0
+2026-12-26T17:30:04Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:30:04Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,103.0,-116.0
+2026-12-26T17:30:04Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T17:30:04Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-108.0,-110.0
+2026-12-26T17:30:04Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-104.0,-117.0
+2026-12-26T17:30:04Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-108.0,-103.0
+2026-12-26T17:30:04Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-104.0,-118.0
+2026-12-26T17:30:04Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-102.0,-118.0
+2026-12-26T17:32:04Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:32:04Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,9.5,103.0,-116.0
+2026-12-26T17:32:04Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T17:32:04Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-108.0,-110.0
+2026-12-26T17:32:04Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-104.0,-117.0
+2026-12-26T17:32:04Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-108.0,-103.0
+2026-12-26T17:32:04Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-104.0,-118.0
+2026-12-26T17:32:04Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-102.0,-118.0
+2026-12-26T17:34:05Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:34:05Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,-106.0,-106.0
+2026-12-26T17:34:05Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T17:34:05Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-108.0,-110.0
+2026-12-26T17:34:05Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-106.0,-115.0
+2026-12-26T17:34:05Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-108.0,-103.0
+2026-12-26T17:34:05Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-104.0,-118.0
+2026-12-26T17:34:05Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-102.0,-118.0
+2026-12-26T17:36:05Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:36:05Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,-106.0,-106.0
+2026-12-26T17:36:05Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T17:36:05Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-108.0,-110.0
+2026-12-26T17:36:06Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-106.0,-115.0
+2026-12-26T17:36:06Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-108.0,-103.0
+2026-12-26T17:36:06Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-104.0,-118.0
+2026-12-26T17:36:06Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-102.0,-118.0
+2026-12-26T17:38:06Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:38:06Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,-106.0,-106.0
+2026-12-26T17:38:06Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T17:38:06Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-108.0,-110.0
+2026-12-26T17:38:06Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-106.0,-115.0
+2026-12-26T17:38:06Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-108.0,-103.0
+2026-12-26T17:38:06Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-104.0,-118.0
+2026-12-26T17:38:06Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-102.0,-118.0
+2026-12-26T17:40:06Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:40:06Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,-106.0,-106.0
+2026-12-26T17:40:06Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T17:40:06Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-108.0,-110.0
+2026-12-26T17:40:07Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-106.0,-115.0
+2026-12-26T17:40:07Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-108.0,-103.0
+2026-12-26T17:40:07Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-104.0,-118.0
+2026-12-26T17:40:07Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-102.0,-118.0
+2026-12-26T17:42:07Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:42:07Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,-106.0,-106.0
+2026-12-26T17:42:07Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T17:42:07Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-108.0,-110.0
+2026-12-26T17:42:07Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-106.0,-115.0
+2026-12-26T17:42:07Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-108.0,-103.0
+2026-12-26T17:42:07Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-104.0,-118.0
+2026-12-26T17:42:07Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-102.0,-115.0
+2026-12-26T17:44:08Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:44:08Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,-106.0,-106.0
+2026-12-26T17:44:08Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T17:44:08Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-108.0,-110.0
+2026-12-26T17:44:08Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-106.0,-115.0
+2026-12-26T17:44:08Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-108.0,-103.0
+2026-12-26T17:44:08Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-104.0,-118.0
+2026-12-26T17:44:08Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-102.0,-115.0
+2026-12-26T17:46:09Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:46:09Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,-106.0,-106.0
+2026-12-26T17:46:09Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T17:46:09Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-108.0,-110.0
+2026-12-26T17:46:09Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-106.0,-115.0
+2026-12-26T17:46:09Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-106.0,-104.0
+2026-12-26T17:46:09Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-104.0,-118.0
+2026-12-26T17:46:09Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-105.0,-115.0
+2026-12-26T17:48:09Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:48:09Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,-105.0,-107.0
+2026-12-26T17:48:09Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T17:48:09Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-108.0,-110.0
+2026-12-26T17:48:09Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-106.0,-115.0
+2026-12-26T17:48:09Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-106.0,-104.0
+2026-12-26T17:48:09Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-104.0,-118.0
+2026-12-26T17:48:09Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-105.0,-115.0
+2026-12-26T17:50:10Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:50:10Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,-105.0,-107.0
+2026-12-26T17:50:10Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T17:50:10Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-108.0,-110.0
+2026-12-26T17:50:10Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-106.0,-115.0
+2026-12-26T17:50:10Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-106.0,-104.0
+2026-12-26T17:50:10Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,-104.0,-118.0
+2026-12-26T17:50:10Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-102.0,-115.0
+2026-12-26T17:52:10Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:52:10Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,-105.0,-107.0
+2026-12-26T17:52:10Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T17:52:10Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-108.0,-110.0
+2026-12-26T17:52:10Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-106.0,-115.0
+2026-12-26T17:52:10Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-106.0,-104.0
+2026-12-26T17:52:10Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,100.0,-122.0
+2026-12-26T17:52:10Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-102.0,-115.0
+2026-12-26T17:54:11Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,100.0,-120.0
+2026-12-26T17:54:11Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,-105.0,-107.0
+2026-12-26T17:54:11Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T17:54:11Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.5,-112.0,-105.0
+2026-12-26T17:54:11Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-106.0,-115.0
+2026-12-26T17:54:11Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-106.0,-104.0
+2026-12-26T17:54:11Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,100.0,-122.0
+2026-12-26T17:54:11Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-102.0,-118.0
+2026-12-26T17:56:12Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,102.0,-122.0
+2026-12-26T17:56:12Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,-105.0,-107.0
+2026-12-26T17:56:12Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T17:56:12Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-108.0,-110.0
+2026-12-26T17:56:12Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-106.0,-115.0
+2026-12-26T17:56:12Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-106.0,-104.0
+2026-12-26T17:56:12Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,100.0,-122.0
+2026-12-26T17:56:12Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-102.0,-118.0
+2026-12-26T17:58:12Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,102.0,-122.0
+2026-12-26T17:58:12Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,-105.0,-107.0
+2026-12-26T17:58:12Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T17:58:12Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-108.0,-110.0
+2026-12-26T17:58:13Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-106.0,-115.0
+2026-12-26T17:58:13Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-106.0,-104.0
+2026-12-26T17:58:13Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,100.0,-122.0
+2026-12-26T17:58:13Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-102.0,-118.0
+2026-12-26T18:00:13Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,102.0,-122.0
+2026-12-26T18:00:13Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,-105.0,-107.0
+2026-12-26T18:00:13Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T18:00:13Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-108.0,-110.0
+2026-12-26T18:00:13Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:00:13Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-109.0,-103.0
+2026-12-26T18:00:13Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:00:13Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-7.5,-110.0,-108.0
+2026-12-26T18:00:13Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-106.0,-115.0
+2026-12-26T18:00:13Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-104.0,-106.0
+2026-12-26T18:00:13Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,100.0,-122.0
+2026-12-26T18:00:13Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-102.0,-115.0
+2026-12-26T18:02:14Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,102.0,-122.0
+2026-12-26T18:02:14Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,-105.0,-107.0
+2026-12-26T18:02:14Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T18:02:14Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.5,-112.0,-105.0
+2026-12-26T18:02:14Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:02:14Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-109.0,-103.0
+2026-12-26T18:02:14Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:02:14Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-7.5,-110.0,-108.0
+2026-12-26T18:02:14Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-107.0,-113.0
+2026-12-26T18:02:14Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-104.0,-106.0
+2026-12-26T18:02:14Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,100.0,-122.0
+2026-12-26T18:02:14Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,100.0,-118.0
+2026-12-26T18:04:14Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,102.0,-122.0
+2026-12-26T18:04:14Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,-101.0,-111.0
+2026-12-26T18:04:14Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T18:04:14Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.5,-112.0,-105.0
+2026-12-26T18:04:14Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:04:14Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-109.0,-103.0
+2026-12-26T18:04:14Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:04:14Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-7.5,-110.0,-108.0
+2026-12-26T18:04:14Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-107.0,-113.0
+2026-12-26T18:04:14Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-104.0,-106.0
+2026-12-26T18:04:14Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,100.0,-122.0
+2026-12-26T18:04:14Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-102.0,-118.0
+2026-12-26T18:06:15Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,102.0,-122.0
+2026-12-26T18:06:15Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,-101.0,-111.0
+2026-12-26T18:06:15Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T18:06:15Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.5,-112.0,-105.0
+2026-12-26T18:06:15Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:06:15Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-109.0,-103.0
+2026-12-26T18:06:15Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:06:15Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-7.5,-110.0,-108.0
+2026-12-26T18:06:15Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,draftkings,Washington Wizards,7.5,-107.0,-113.0
+2026-12-26T18:06:15Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,pinnacle,Washington Wizards,8.0,-104.0,-106.0
+2026-12-26T18:06:15Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,fanduel,Washington Wizards,7.5,100.0,-122.0
+2026-12-26T18:06:15Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:10:00Z,betmgm,Washington Wizards,7.5,-102.0,-118.0
+2026-12-26T18:08:15Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,102.0,-122.0
+2026-12-26T18:08:15Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,-101.0,-111.0
+2026-12-26T18:08:15Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T18:08:15Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-108.0,-110.0
+2026-12-26T18:08:15Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:08:15Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-109.0,-103.0
+2026-12-26T18:08:15Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:08:15Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-7.5,-110.0,-108.0
+2026-12-26T18:08:16Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:15:00Z,draftkings,Washington Wizards,7.5,-107.0,-113.0
+2026-12-26T18:08:16Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:15:00Z,pinnacle,Washington Wizards,8.0,-104.0,-106.0
+2026-12-26T18:08:16Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:15:00Z,fanduel,Washington Wizards,7.5,100.0,-122.0
+2026-12-26T18:08:16Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:15:00Z,betmgm,Washington Wizards,7.5,-102.0,-118.0
+2026-12-26T18:10:16Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,102.0,-122.0
+2026-12-26T18:10:16Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,-101.0,-111.0
+2026-12-26T18:10:16Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T18:10:16Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.5,-112.0,-105.0
+2026-12-26T18:10:16Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:10:16Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-109.0,-103.0
+2026-12-26T18:10:16Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:10:16Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-7.5,-110.0,-108.0
+2026-12-26T18:10:16Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:15:00Z,draftkings,Washington Wizards,7.5,-107.0,-113.0
+2026-12-26T18:10:16Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:15:00Z,pinnacle,Washington Wizards,8.0,-104.0,-106.0
+2026-12-26T18:10:16Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:15:00Z,fanduel,Washington Wizards,7.5,100.0,-122.0
+2026-12-26T18:10:16Z,basketball_nba,Portland Trail Blazers @ Washington Wizards,2026-12-26T18:15:00Z,betmgm,Washington Wizards,7.5,-102.0,-118.0
+2026-12-26T18:10:16Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:10:16Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:10:16Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:10:16Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:12:17Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,102.0,-122.0
+2026-12-26T18:12:17Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,-101.0,-111.0
+2026-12-26T18:12:17Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T18:12:17Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.5,-112.0,-105.0
+2026-12-26T18:12:17Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:12:17Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-109.0,-103.0
+2026-12-26T18:12:17Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:12:17Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-7.5,-110.0,-108.0
+2026-12-26T18:12:17Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:12:17Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:12:17Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:12:17Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:14:18Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,102.0,-122.0
+2026-12-26T18:14:18Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,-101.0,-111.0
+2026-12-26T18:14:18Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T18:14:18Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.5,-112.0,-105.0
+2026-12-26T18:14:18Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:14:18Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-109.0,-103.0
+2026-12-26T18:14:18Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:14:18Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-7.5,-110.0,-108.0
+2026-12-26T18:14:18Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:14:18Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:14:18Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:14:18Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:16:18Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,102.0,-122.0
+2026-12-26T18:16:18Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,-101.0,-111.0
+2026-12-26T18:16:18Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T18:16:18Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.5,-112.0,-105.0
+2026-12-26T18:16:18Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:16:18Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-109.0,-103.0
+2026-12-26T18:16:18Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:16:18Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-7.5,-110.0,-108.0
+2026-12-26T18:16:18Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:16:18Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:16:18Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:16:18Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:18:19Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,102.0,-122.0
+2026-12-26T18:18:19Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,102.0,-115.0
+2026-12-26T18:18:19Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.0,-108.0,-112.0
+2026-12-26T18:18:19Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.5,-112.0,-105.0
+2026-12-26T18:18:19Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:18:19Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-112.0,-102.0
+2026-12-26T18:18:19Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:18:19Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-7.5,-110.0,-108.0
+2026-12-26T18:18:19Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:18:19Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:18:19Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:18:19Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:20:19Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,102.0,-122.0
+2026-12-26T18:20:19Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,102.0,-115.0
+2026-12-26T18:20:19Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.5,-115.0,-105.0
+2026-12-26T18:20:19Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.5,-112.0,-105.0
+2026-12-26T18:20:19Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:20:19Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-112.0,-102.0
+2026-12-26T18:20:19Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:20:19Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-7.5,-110.0,-108.0
+2026-12-26T18:20:19Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:20:19Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:20:19Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:20:19Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:22:20Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,102.0,-122.0
+2026-12-26T18:22:20Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,102.0,-115.0
+2026-12-26T18:22:20Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.5,-115.0,-105.0
+2026-12-26T18:22:20Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-105.0,-112.0
+2026-12-26T18:22:20Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:22:20Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-112.0,-102.0
+2026-12-26T18:22:20Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:22:20Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-7.5,-110.0,-108.0
+2026-12-26T18:22:20Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:22:20Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:22:20Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:22:20Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:24:21Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,102.0,-122.0
+2026-12-26T18:24:21Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,102.0,-115.0
+2026-12-26T18:24:21Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.5,-115.0,-105.0
+2026-12-26T18:24:21Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-105.0,-112.0
+2026-12-26T18:24:21Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:24:21Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-112.0,-102.0
+2026-12-26T18:24:21Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:24:21Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-7.5,-110.0,-108.0
+2026-12-26T18:24:21Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:24:21Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:24:21Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-118.0
+2026-12-26T18:24:21Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:26:21Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,102.0,-122.0
+2026-12-26T18:26:21Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,102.0,-115.0
+2026-12-26T18:26:21Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.5,-115.0,-105.0
+2026-12-26T18:26:21Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-105.0,-112.0
+2026-12-26T18:26:21Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:26:21Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-112.0,-102.0
+2026-12-26T18:26:21Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:26:21Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-7.5,-110.0,-108.0
+2026-12-26T18:26:21Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:26:21Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:26:21Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:26:21Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:28:22Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,9.5,102.0,-122.0
+2026-12-26T18:28:22Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,102.0,-115.0
+2026-12-26T18:28:22Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.5,-115.0,-105.0
+2026-12-26T18:28:22Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-105.0,-112.0
+2026-12-26T18:28:22Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:28:22Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-112.0,-102.0
+2026-12-26T18:28:22Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:28:22Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-7.5,-110.0,-108.0
+2026-12-26T18:28:22Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:28:22Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:28:22Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:28:22Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:30:22Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,10.5,-112.0,-108.0
+2026-12-26T18:30:22Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,102.0,-115.0
+2026-12-26T18:30:22Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.5,-115.0,-105.0
+2026-12-26T18:30:22Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.0,-105.0,-112.0
+2026-12-26T18:30:22Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:30:22Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-112.0,-102.0
+2026-12-26T18:30:22Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:30:22Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-7.5,-110.0,-108.0
+2026-12-26T18:30:22Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:30:22Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:30:22Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:30:22Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:32:23Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,10.5,-112.0,-108.0
+2026-12-26T18:32:23Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.0,102.0,-115.0
+2026-12-26T18:32:23Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.5,-115.0,-105.0
+2026-12-26T18:32:23Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.5,-110.0,-110.0
+2026-12-26T18:32:23Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:32:23Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-112.0,-102.0
+2026-12-26T18:32:23Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:32:23Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-7.5,-110.0,-108.0
+2026-12-26T18:32:23Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:32:23Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:32:23Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:32:23Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:34:23Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,10.5,-112.0,-108.0
+2026-12-26T18:34:23Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.5,-103.0,-109.0
+2026-12-26T18:34:23Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.5,-108.0,-112.0
+2026-12-26T18:34:23Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,10.5,-110.0,-108.0
+2026-12-26T18:34:23Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:34:23Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-112.0,-102.0
+2026-12-26T18:34:23Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:34:23Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-7.5,-110.0,-108.0
+2026-12-26T18:34:24Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:34:24Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:34:24Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:34:24Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:36:24Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,10.5,-104.0,-116.0
+2026-12-26T18:36:24Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.5,-103.0,-109.0
+2026-12-26T18:36:24Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.5,-108.0,-112.0
+2026-12-26T18:36:24Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,11.0,-110.0,-108.0
+2026-12-26T18:36:24Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:36:24Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-112.0,-102.0
+2026-12-26T18:36:24Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:36:24Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-7.5,-110.0,-108.0
+2026-12-26T18:36:24Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:36:24Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:36:24Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:36:24Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:38:25Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,10.5,-104.0,-116.0
+2026-12-26T18:38:25Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.5,-103.0,-109.0
+2026-12-26T18:38:25Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.5,-108.0,-112.0
+2026-12-26T18:38:25Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,11.0,-110.0,-108.0
+2026-12-26T18:38:25Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:38:25Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-112.0,-102.0
+2026-12-26T18:38:25Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:38:25Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-7.5,-110.0,-108.0
+2026-12-26T18:38:25Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:38:25Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:38:25Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:38:25Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:40:25Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,10.5,-104.0,-116.0
+2026-12-26T18:40:25Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.5,-103.0,-109.0
+2026-12-26T18:40:25Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.5,-108.0,-112.0
+2026-12-26T18:40:25Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,11.0,-110.0,-108.0
+2026-12-26T18:40:25Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:40:25Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-112.0,-102.0
+2026-12-26T18:40:25Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:40:25Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-7.5,-110.0,-108.0
+2026-12-26T18:40:25Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:40:25Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:40:25Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:40:25Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:42:26Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,10.5,-104.0,-116.0
+2026-12-26T18:42:26Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.5,-103.0,-109.0
+2026-12-26T18:42:26Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.5,-108.0,-112.0
+2026-12-26T18:42:26Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,11.0,-110.0,-108.0
+2026-12-26T18:42:26Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:42:26Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-112.0,-102.0
+2026-12-26T18:42:26Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:42:26Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-7.5,-110.0,-108.0
+2026-12-26T18:42:26Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:42:26Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:42:26Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:42:26Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:44:27Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,10.5,-104.0,-116.0
+2026-12-26T18:44:27Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.5,-103.0,-109.0
+2026-12-26T18:44:27Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.5,-108.0,-112.0
+2026-12-26T18:44:27Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,11.0,-110.0,-108.0
+2026-12-26T18:44:27Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:44:27Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-112.0,-102.0
+2026-12-26T18:44:27Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:44:27Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.0,-108.0,-110.0
+2026-12-26T18:44:27Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:44:27Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:44:27Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:44:27Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:46:28Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,10.5,-104.0,-116.0
+2026-12-26T18:46:28Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.5,-103.0,-109.0
+2026-12-26T18:46:28Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,10.5,-108.0,-112.0
+2026-12-26T18:46:28Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,11.0,-110.0,-108.0
+2026-12-26T18:46:28Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:46:28Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-112.0,-102.0
+2026-12-26T18:46:28Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:46:28Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.0,-108.0,-110.0
+2026-12-26T18:46:28Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:46:28Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:46:28Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:46:28Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:48:28Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,10.5,-104.0,-116.0
+2026-12-26T18:48:28Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.5,100.0,-112.0
+2026-12-26T18:48:28Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,11.5,-115.0,-105.0
+2026-12-26T18:48:28Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,11.0,-108.0,-110.0
+2026-12-26T18:48:28Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:48:28Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-112.0,-102.0
+2026-12-26T18:48:28Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:48:28Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.0,-108.0,-110.0
+2026-12-26T18:48:28Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:48:28Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:48:28Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:48:28Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:50:29Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,10.5,-104.0,-116.0
+2026-12-26T18:50:29Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.5,100.0,-112.0
+2026-12-26T18:50:29Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,11.5,-115.0,-105.0
+2026-12-26T18:50:29Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,11.0,-108.0,-110.0
+2026-12-26T18:50:29Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:50:29Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-112.0,-102.0
+2026-12-26T18:50:29Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:50:29Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.0,-108.0,-110.0
+2026-12-26T18:50:29Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:50:29Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:50:29Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:50:29Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:52:30Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,10.5,-104.0,-116.0
+2026-12-26T18:52:30Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.5,100.0,-112.0
+2026-12-26T18:52:30Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,11.5,-108.0,-112.0
+2026-12-26T18:52:30Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,11.0,-108.0,-110.0
+2026-12-26T18:52:30Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:52:30Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-112.0,-102.0
+2026-12-26T18:52:30Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:52:30Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.0,-108.0,-110.0
+2026-12-26T18:52:30Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:52:30Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:52:30Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:52:30Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:54:30Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,fanduel,Pittsburgh Panthers,10.5,100.0,-120.0
+2026-12-26T18:54:30Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,pinnacle,Pittsburgh Panthers,10.5,100.0,-112.0
+2026-12-26T18:54:30Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,draftkings,Pittsburgh Panthers,11.5,-108.0,-112.0
+2026-12-26T18:54:30Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:00:00Z,betmgm,Pittsburgh Panthers,11.5,-110.0,-108.0
+2026-12-26T18:54:30Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:54:30Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-112.0,-102.0
+2026-12-26T18:54:30Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:54:30Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.0,-108.0,-110.0
+2026-12-26T18:54:30Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:54:30Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:54:30Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:54:30Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:56:31Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:10:00Z,fanduel,Pittsburgh Panthers,10.5,100.0,-120.0
+2026-12-26T18:56:31Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:10:00Z,pinnacle,Pittsburgh Panthers,10.5,100.0,-112.0
+2026-12-26T18:56:31Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:10:00Z,draftkings,Pittsburgh Panthers,11.5,-108.0,-112.0
+2026-12-26T18:56:31Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:10:00Z,betmgm,Pittsburgh Panthers,12.0,-110.0,-108.0
+2026-12-26T18:56:31Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:56:31Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-112.0,-102.0
+2026-12-26T18:56:31Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:56:31Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.0,-108.0,-110.0
+2026-12-26T18:56:31Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:56:31Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:56:31Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:56:31Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T18:58:32Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:10:00Z,fanduel,Pittsburgh Panthers,10.5,100.0,-120.0
+2026-12-26T18:58:32Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:10:00Z,pinnacle,Pittsburgh Panthers,10.5,100.0,-112.0
+2026-12-26T18:58:32Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:10:00Z,draftkings,Pittsburgh Panthers,11.5,-108.0,-112.0
+2026-12-26T18:58:32Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:10:00Z,betmgm,Pittsburgh Panthers,11.5,-108.0,-110.0
+2026-12-26T18:58:32Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-110.0,-110.0
+2026-12-26T18:58:32Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-112.0,-102.0
+2026-12-26T18:58:32Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-7.5,-112.0,-108.0
+2026-12-26T18:58:32Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.0,-108.0,-110.0
+2026-12-26T18:58:32Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T18:58:32Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,100.0,-111.0
+2026-12-26T18:58:32Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-102.0,-115.0
+2026-12-26T18:58:32Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-106.0,-114.0
+2026-12-26T19:00:32Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T19:00:32Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T19:00:32Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T19:00:32Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T19:00:32Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:10:00Z,fanduel,Pittsburgh Panthers,10.5,100.0,-120.0
+2026-12-26T19:00:32Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:10:00Z,pinnacle,Pittsburgh Panthers,10.5,100.0,-112.0
+2026-12-26T19:00:32Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:10:00Z,draftkings,Pittsburgh Panthers,11.5,-108.0,-112.0
+2026-12-26T19:00:32Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:10:00Z,betmgm,Pittsburgh Panthers,11.0,-108.0,-110.0
+2026-12-26T19:00:32Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-116.0,-104.0
+2026-12-26T19:00:32Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-112.0,-102.0
+2026-12-26T19:00:32Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-8.5,-108.0,-112.0
+2026-12-26T19:00:32Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.0,-110.0,-108.0
+2026-12-26T19:00:32Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T19:00:32Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T19:00:32Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-108.0,-110.0
+2026-12-26T19:00:32Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-114.0,-106.0
+2026-12-26T19:02:33Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T19:02:33Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T19:02:33Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T19:02:33Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T19:02:33Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:10:00Z,fanduel,Pittsburgh Panthers,10.5,100.0,-120.0
+2026-12-26T19:02:33Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:10:00Z,pinnacle,Pittsburgh Panthers,10.5,100.0,-112.0
+2026-12-26T19:02:33Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:10:00Z,draftkings,Pittsburgh Panthers,11.5,-108.0,-112.0
+2026-12-26T19:02:33Z,americanfootball_ncaaf,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:10:00Z,betmgm,Pittsburgh Panthers,11.0,-108.0,-110.0
+2026-12-26T19:02:33Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-116.0,-104.0
+2026-12-26T19:02:33Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-112.0,-102.0
+2026-12-26T19:02:33Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-8.5,-108.0,-112.0
+2026-12-26T19:02:33Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.0,-110.0,-108.0
+2026-12-26T19:02:33Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T19:02:33Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T19:02:33Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-108.0,-110.0
+2026-12-26T19:02:33Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T19:04:34Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T19:04:34Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T19:04:34Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T19:04:34Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T19:04:34Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-116.0,-104.0
+2026-12-26T19:04:34Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-116.0,101.0
+2026-12-26T19:04:34Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-8.5,-108.0,-112.0
+2026-12-26T19:04:34Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.0,-110.0,-108.0
+2026-12-26T19:04:34Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T19:04:34Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T19:04:34Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-108.0,-110.0
+2026-12-26T19:04:34Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T19:06:34Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T19:06:34Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T19:06:34Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T19:06:34Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T19:06:34Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-7.5,-116.0,-104.0
+2026-12-26T19:06:34Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-116.0,101.0
+2026-12-26T19:06:34Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-8.5,-108.0,-112.0
+2026-12-26T19:06:34Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.0,-110.0,-108.0
+2026-12-26T19:06:35Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T19:06:35Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T19:06:35Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-108.0,-110.0
+2026-12-26T19:06:35Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T19:08:35Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T19:08:35Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T19:08:35Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T19:08:35Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T19:08:35Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-8.5,-104.0,-116.0
+2026-12-26T19:08:35Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-116.0,101.0
+2026-12-26T19:08:35Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-8.5,-108.0,-112.0
+2026-12-26T19:08:35Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.0,-110.0,-108.0
+2026-12-26T19:08:35Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T19:08:35Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T19:08:35Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-108.0,-110.0
+2026-12-26T19:08:35Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T19:10:35Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T19:10:35Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T19:10:35Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T19:10:35Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T19:10:36Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-8.5,-104.0,-116.0
+2026-12-26T19:10:36Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-116.0,101.0
+2026-12-26T19:10:36Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-8.5,-108.0,-112.0
+2026-12-26T19:10:36Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.0,-110.0,-108.0
+2026-12-26T19:10:36Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T19:10:36Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T19:10:36Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-108.0,-110.0
+2026-12-26T19:10:36Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T19:12:36Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T19:12:36Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T19:12:36Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T19:12:36Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T19:12:36Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-8.5,-104.0,-116.0
+2026-12-26T19:12:36Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-116.0,101.0
+2026-12-26T19:12:36Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-8.5,-108.0,-112.0
+2026-12-26T19:12:36Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.0,-110.0,-108.0
+2026-12-26T19:12:36Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T19:12:36Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T19:12:36Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-108.0,-110.0
+2026-12-26T19:12:36Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T19:14:37Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T19:14:37Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T19:14:37Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T19:14:37Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T19:14:37Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-8.5,-104.0,-116.0
+2026-12-26T19:14:37Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-116.0,101.0
+2026-12-26T19:14:37Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-8.5,-108.0,-112.0
+2026-12-26T19:14:37Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.0,-110.0,-108.0
+2026-12-26T19:14:37Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T19:14:37Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T19:14:37Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-108.0,-110.0
+2026-12-26T19:14:37Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T19:16:37Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T19:16:37Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T19:16:37Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T19:16:37Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T19:16:38Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-8.5,-104.0,-116.0
+2026-12-26T19:16:38Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-116.0,101.0
+2026-12-26T19:16:38Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-8.5,-108.0,-112.0
+2026-12-26T19:16:38Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.5,-108.0,-110.0
+2026-12-26T19:16:38Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T19:16:38Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T19:16:38Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-108.0,-110.0
+2026-12-26T19:16:38Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T19:18:38Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T19:18:38Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T19:18:38Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T19:18:38Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-115.0,104.0
+2026-12-26T19:18:38Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-8.5,-104.0,-116.0
+2026-12-26T19:18:38Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-116.0,101.0
+2026-12-26T19:18:38Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-8.5,-108.0,-112.0
+2026-12-26T19:18:38Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.5,-108.0,-110.0
+2026-12-26T19:18:38Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T19:18:38Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T19:18:38Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-105.0,-112.0
+2026-12-26T19:18:38Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T19:20:39Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T19:20:39Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T19:20:39Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T19:20:39Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-113.0,102.0
+2026-12-26T19:20:39Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-8.5,-104.0,-116.0
+2026-12-26T19:20:39Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-116.0,101.0
+2026-12-26T19:20:39Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-8.5,-108.0,-112.0
+2026-12-26T19:20:39Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.0,-110.0,-108.0
+2026-12-26T19:20:39Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T19:20:39Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T19:20:39Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-105.0,-112.0
+2026-12-26T19:20:39Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T19:22:39Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T19:22:39Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T19:22:39Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T19:22:39Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-113.0,102.0
+2026-12-26T19:22:40Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-8.5,-104.0,-116.0
+2026-12-26T19:22:40Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-116.0,101.0
+2026-12-26T19:22:40Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-8.5,-108.0,-112.0
+2026-12-26T19:22:40Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.0,-110.0,-108.0
+2026-12-26T19:22:40Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T19:22:40Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T19:22:40Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-105.0,-112.0
+2026-12-26T19:22:40Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T19:24:40Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T19:24:40Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T19:24:40Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T19:24:40Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-113.0,102.0
+2026-12-26T19:24:40Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-8.5,-104.0,-116.0
+2026-12-26T19:24:40Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-116.0,101.0
+2026-12-26T19:24:40Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-8.5,-108.0,-112.0
+2026-12-26T19:24:40Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.0,-110.0,-108.0
+2026-12-26T19:24:40Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T19:24:40Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T19:24:40Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-105.0,-112.0
+2026-12-26T19:24:40Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T19:26:41Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T19:26:41Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T19:26:41Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T19:26:41Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-113.0,102.0
+2026-12-26T19:26:41Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-8.5,-104.0,-116.0
+2026-12-26T19:26:41Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-116.0,101.0
+2026-12-26T19:26:41Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-8.5,-108.0,-112.0
+2026-12-26T19:26:41Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.0,-110.0,-108.0
+2026-12-26T19:26:41Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T19:26:41Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T19:26:41Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-105.0,-112.0
+2026-12-26T19:26:41Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T19:28:42Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T19:28:42Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T19:28:42Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T19:28:42Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-113.0,102.0
+2026-12-26T19:28:42Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-8.5,-104.0,-116.0
+2026-12-26T19:28:42Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-116.0,101.0
+2026-12-26T19:28:42Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-8.5,-108.0,-112.0
+2026-12-26T19:28:42Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.0,-110.0,-108.0
+2026-12-26T19:28:42Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T19:28:42Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T19:28:42Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-105.0,-112.0
+2026-12-26T19:28:42Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T19:30:42Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T19:30:42Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T19:30:42Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T19:30:42Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-113.0,102.0
+2026-12-26T19:30:42Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-8.5,-104.0,-116.0
+2026-12-26T19:30:42Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-116.0,101.0
+2026-12-26T19:30:42Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-8.5,-108.0,-112.0
+2026-12-26T19:30:42Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.0,-112.0,-108.0
+2026-12-26T19:30:43Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T19:30:43Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T19:30:43Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-105.0,-112.0
+2026-12-26T19:30:43Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
+2026-12-26T19:32:43Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,draftkings,Indianapolis Colts,9.5,-108.0,-111.0
+2026-12-26T19:32:43Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,fanduel,Indianapolis Colts,9.5,-105.0,-115.0
+2026-12-26T19:32:43Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,betmgm,Indianapolis Colts,9.5,-105.0,-105.0
+2026-12-26T19:32:43Z,americanfootball_nfl,Cincinnati Bengals @ Indianapolis Colts,2026-12-26T21:30:00Z,pinnacle,Indianapolis Colts,10.0,-113.0,102.0
+2026-12-26T19:32:43Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,fanduel,North Carolina Tar Heels,-8.5,-104.0,-116.0
+2026-12-26T19:32:43Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,pinnacle,North Carolina Tar Heels,-7.5,-116.0,101.0
+2026-12-26T19:32:43Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,draftkings,North Carolina Tar Heels,-8.5,-108.0,-112.0
+2026-12-26T19:32:43Z,americanfootball_ncaaf,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,betmgm,North Carolina Tar Heels,-8.0,-112.0,-108.0
+2026-12-26T19:32:43Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,draftkings,Atlanta Hawks,-5.5,-106.0,-115.0
+2026-12-26T19:32:43Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,pinnacle,Atlanta Hawks,-5.5,-105.0,-105.0
+2026-12-26T19:32:43Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,betmgm,Atlanta Hawks,-5.5,-105.0,-112.0
+2026-12-26T19:32:43Z,basketball_nba,Charlotte Hornets @ Atlanta Hawks,2026-12-26T20:40:00Z,fanduel,Atlanta Hawks,-5.5,-112.0,-108.0
