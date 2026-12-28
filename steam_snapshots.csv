@@ -23189,3 +23189,275 @@ timestamp,sport,game_id,commence_time,book,home_team,point,price,opp_price
 2026-12-28T20:49:38Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,betmgm,Old Dominion Monarchs,-11.5,-105.0,-115.0
 2026-12-28T20:49:38Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,fanduel,Old Dominion Monarchs,-11.5,-110.0,-110.0
 2026-12-28T20:49:38Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,pinnacle,Old Dominion Monarchs,-11.5,100.0,-116.0
+2026-12-28T21:36:52Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,fanduel,Arizona Wildcats,-12.5,-110.0,-110.0
+2026-12-28T21:36:52Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,pinnacle,Arizona Wildcats,-13.5,101.0,-115.0
+2026-12-28T21:36:52Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,draftkings,Arizona Wildcats,-12.5,-112.0,-108.0
+2026-12-28T21:36:52Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,betmgm,Arizona Wildcats,-13.0,-108.0,-110.0
+2026-12-28T21:36:52Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,draftkings,Old Dominion Monarchs,-11.5,-104.0,-116.0
+2026-12-28T21:36:52Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,betmgm,Old Dominion Monarchs,-11.5,-105.0,-115.0
+2026-12-28T21:36:52Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,fanduel,Old Dominion Monarchs,-11.5,-110.0,-110.0
+2026-12-28T21:36:52Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,pinnacle,Old Dominion Monarchs,-11.0,-106.0,-110.0
+2026-12-28T21:36:52Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,draftkings,Kentucky Wildcats,-30.5,-109.0,-111.0
+2026-12-28T21:36:52Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,betmgm,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:36:52Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,fanduel,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:36:52Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,pinnacle,Kentucky Wildcats,-29.5,-116.0,-101.0
+2026-12-28T21:36:52Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,draftkings,Ole Miss Rebels,-33.5,-107.0,-113.0
+2026-12-28T21:36:52Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,betmgm,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:36:52Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,fanduel,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:36:52Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,pinnacle,Ole Miss Rebels,-33.5,-106.0,-110.0
+2026-12-28T21:38:52Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,fanduel,Arizona Wildcats,-12.5,-110.0,-110.0
+2026-12-28T21:38:52Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,pinnacle,Arizona Wildcats,-13.5,101.0,-115.0
+2026-12-28T21:38:52Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,draftkings,Arizona Wildcats,-12.5,-112.0,-108.0
+2026-12-28T21:38:52Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,betmgm,Arizona Wildcats,-13.0,-108.0,-110.0
+2026-12-28T21:38:53Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,draftkings,Old Dominion Monarchs,-11.5,-104.0,-116.0
+2026-12-28T21:38:53Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,betmgm,Old Dominion Monarchs,-11.5,-105.0,-115.0
+2026-12-28T21:38:53Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,fanduel,Old Dominion Monarchs,-11.5,-110.0,-110.0
+2026-12-28T21:38:53Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,pinnacle,Old Dominion Monarchs,-11.0,-106.0,-110.0
+2026-12-28T21:38:53Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,draftkings,Kentucky Wildcats,-30.5,-109.0,-111.0
+2026-12-28T21:38:53Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,betmgm,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:38:53Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,fanduel,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:38:53Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,pinnacle,Kentucky Wildcats,-29.5,-116.0,-101.0
+2026-12-28T21:38:53Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,draftkings,Ole Miss Rebels,-33.5,-107.0,-113.0
+2026-12-28T21:38:53Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,betmgm,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:38:53Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,fanduel,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:38:53Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,pinnacle,Ole Miss Rebels,-33.5,-106.0,-110.0
+2026-12-28T21:40:53Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,fanduel,Arizona Wildcats,-12.5,-110.0,-110.0
+2026-12-28T21:40:53Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,pinnacle,Arizona Wildcats,-13.5,101.0,-115.0
+2026-12-28T21:40:53Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,draftkings,Arizona Wildcats,-12.5,-112.0,-108.0
+2026-12-28T21:40:53Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,betmgm,Arizona Wildcats,-13.0,-108.0,-110.0
+2026-12-28T21:40:53Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,draftkings,Old Dominion Monarchs,-11.5,-104.0,-116.0
+2026-12-28T21:40:53Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,betmgm,Old Dominion Monarchs,-11.5,-105.0,-115.0
+2026-12-28T21:40:53Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,fanduel,Old Dominion Monarchs,-11.5,-110.0,-110.0
+2026-12-28T21:40:53Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,pinnacle,Old Dominion Monarchs,-11.0,-106.0,-110.0
+2026-12-28T21:40:53Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,draftkings,Kentucky Wildcats,-30.5,-109.0,-111.0
+2026-12-28T21:40:53Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,betmgm,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:40:53Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,fanduel,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:40:53Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,pinnacle,Kentucky Wildcats,-29.5,-116.0,-101.0
+2026-12-28T21:40:53Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,draftkings,Ole Miss Rebels,-33.5,-107.0,-113.0
+2026-12-28T21:40:53Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,betmgm,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:40:53Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,fanduel,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:40:53Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,pinnacle,Ole Miss Rebels,-33.5,-106.0,-110.0
+2026-12-28T21:42:54Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,fanduel,Arizona Wildcats,-12.5,-110.0,-110.0
+2026-12-28T21:42:54Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,pinnacle,Arizona Wildcats,-13.5,101.0,-115.0
+2026-12-28T21:42:54Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,draftkings,Arizona Wildcats,-12.5,-112.0,-108.0
+2026-12-28T21:42:54Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,betmgm,Arizona Wildcats,-13.0,-108.0,-110.0
+2026-12-28T21:42:54Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,draftkings,Old Dominion Monarchs,-11.5,-104.0,-116.0
+2026-12-28T21:42:54Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,betmgm,Old Dominion Monarchs,-11.5,-105.0,-115.0
+2026-12-28T21:42:54Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,fanduel,Old Dominion Monarchs,-11.5,-110.0,-110.0
+2026-12-28T21:42:54Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,pinnacle,Old Dominion Monarchs,-11.0,-106.0,-110.0
+2026-12-28T21:42:54Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,draftkings,Kentucky Wildcats,-30.5,-109.0,-111.0
+2026-12-28T21:42:54Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,betmgm,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:42:54Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,fanduel,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:42:54Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,pinnacle,Kentucky Wildcats,-29.5,-116.0,-101.0
+2026-12-28T21:42:54Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,draftkings,Ole Miss Rebels,-33.5,-107.0,-113.0
+2026-12-28T21:42:54Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,betmgm,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:42:54Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,fanduel,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:42:54Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,pinnacle,Ole Miss Rebels,-33.5,-106.0,-110.0
+2026-12-28T21:44:54Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,fanduel,Arizona Wildcats,-12.5,-110.0,-110.0
+2026-12-28T21:44:54Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,pinnacle,Arizona Wildcats,-13.5,101.0,-115.0
+2026-12-28T21:44:54Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,draftkings,Arizona Wildcats,-12.5,-112.0,-108.0
+2026-12-28T21:44:54Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,betmgm,Arizona Wildcats,-12.5,-110.0,-108.0
+2026-12-28T21:44:54Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,draftkings,Old Dominion Monarchs,-11.5,-104.0,-116.0
+2026-12-28T21:44:54Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,betmgm,Old Dominion Monarchs,-11.5,-102.0,-118.0
+2026-12-28T21:44:54Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,fanduel,Old Dominion Monarchs,-11.5,-110.0,-110.0
+2026-12-28T21:44:54Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,pinnacle,Old Dominion Monarchs,-11.0,-106.0,-110.0
+2026-12-28T21:44:54Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,draftkings,Kentucky Wildcats,-30.5,-109.0,-111.0
+2026-12-28T21:44:54Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,betmgm,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:44:54Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,fanduel,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:44:54Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,pinnacle,Kentucky Wildcats,-29.5,-116.0,-101.0
+2026-12-28T21:44:54Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,draftkings,Ole Miss Rebels,-33.5,-107.0,-113.0
+2026-12-28T21:44:54Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,betmgm,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:44:54Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,fanduel,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:44:54Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,pinnacle,Ole Miss Rebels,-33.5,-106.0,-110.0
+2026-12-28T21:46:55Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,fanduel,Arizona Wildcats,-12.5,-110.0,-110.0
+2026-12-28T21:46:55Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,pinnacle,Arizona Wildcats,-13.5,101.0,-115.0
+2026-12-28T21:46:55Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,draftkings,Arizona Wildcats,-12.5,-112.0,-108.0
+2026-12-28T21:46:55Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,betmgm,Arizona Wildcats,-12.5,-110.0,-108.0
+2026-12-28T21:46:55Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,draftkings,Old Dominion Monarchs,-11.5,-104.0,-116.0
+2026-12-28T21:46:55Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,betmgm,Old Dominion Monarchs,-11.5,-105.0,-115.0
+2026-12-28T21:46:55Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,fanduel,Old Dominion Monarchs,-11.5,-110.0,-110.0
+2026-12-28T21:46:55Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,pinnacle,Old Dominion Monarchs,-11.0,-106.0,-110.0
+2026-12-28T21:46:55Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,draftkings,Kentucky Wildcats,-30.5,-109.0,-111.0
+2026-12-28T21:46:55Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,betmgm,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:46:55Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,fanduel,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:46:55Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,pinnacle,Kentucky Wildcats,-29.5,-116.0,-101.0
+2026-12-28T21:46:55Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,draftkings,Ole Miss Rebels,-33.5,-107.0,-113.0
+2026-12-28T21:46:55Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,betmgm,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:46:55Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,fanduel,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:46:55Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,pinnacle,Ole Miss Rebels,-33.5,-106.0,-110.0
+2026-12-28T21:48:55Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,fanduel,Arizona Wildcats,-12.5,-110.0,-110.0
+2026-12-28T21:48:55Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,pinnacle,Arizona Wildcats,-13.5,101.0,-115.0
+2026-12-28T21:48:55Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,draftkings,Arizona Wildcats,-12.5,-112.0,-108.0
+2026-12-28T21:48:55Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,betmgm,Arizona Wildcats,-13.0,-108.0,-110.0
+2026-12-28T21:48:56Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,draftkings,Old Dominion Monarchs,-11.5,-104.0,-116.0
+2026-12-28T21:48:56Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,betmgm,Old Dominion Monarchs,-11.5,-105.0,-115.0
+2026-12-28T21:48:56Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,fanduel,Old Dominion Monarchs,-11.5,-110.0,-110.0
+2026-12-28T21:48:56Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,pinnacle,Old Dominion Monarchs,-11.0,-106.0,-110.0
+2026-12-28T21:48:56Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,draftkings,Kentucky Wildcats,-30.5,-109.0,-111.0
+2026-12-28T21:48:56Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,betmgm,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:48:56Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,fanduel,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:48:56Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,pinnacle,Kentucky Wildcats,-29.5,-116.0,-101.0
+2026-12-28T21:48:56Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,draftkings,Ole Miss Rebels,-33.5,-107.0,-113.0
+2026-12-28T21:48:56Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,betmgm,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:48:56Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,fanduel,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:48:56Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,pinnacle,Ole Miss Rebels,-33.5,-106.0,-110.0
+2026-12-28T21:50:56Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,fanduel,Arizona Wildcats,-12.5,-110.0,-110.0
+2026-12-28T21:50:56Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,pinnacle,Arizona Wildcats,-13.5,101.0,-115.0
+2026-12-28T21:50:56Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,draftkings,Arizona Wildcats,-12.5,-108.0,-112.0
+2026-12-28T21:50:56Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,betmgm,Arizona Wildcats,-12.5,-108.0,-110.0
+2026-12-28T21:50:56Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,draftkings,Old Dominion Monarchs,-11.5,-104.0,-116.0
+2026-12-28T21:50:56Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,betmgm,Old Dominion Monarchs,-11.5,-105.0,-115.0
+2026-12-28T21:50:56Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,fanduel,Old Dominion Monarchs,-11.5,-110.0,-110.0
+2026-12-28T21:50:56Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,pinnacle,Old Dominion Monarchs,-11.0,-108.0,-108.0
+2026-12-28T21:50:56Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,draftkings,Kentucky Wildcats,-30.5,-109.0,-111.0
+2026-12-28T21:50:56Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,betmgm,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:50:56Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,fanduel,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:50:56Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,pinnacle,Kentucky Wildcats,-29.5,-116.0,-101.0
+2026-12-28T21:50:56Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,draftkings,Ole Miss Rebels,-33.5,-107.0,-113.0
+2026-12-28T21:50:56Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,betmgm,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:50:56Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,fanduel,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:50:56Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,pinnacle,Ole Miss Rebels,-33.5,-106.0,-110.0
+2026-12-28T21:52:56Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,fanduel,Arizona Wildcats,-12.5,-110.0,-110.0
+2026-12-28T21:52:56Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,pinnacle,Arizona Wildcats,-12.0,-110.0,-104.0
+2026-12-28T21:52:56Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,draftkings,Arizona Wildcats,-12.5,-112.0,-108.0
+2026-12-28T21:52:56Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,betmgm,Arizona Wildcats,-12.0,-110.0,-108.0
+2026-12-28T21:52:57Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,draftkings,Old Dominion Monarchs,-11.5,-104.0,-116.0
+2026-12-28T21:52:57Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,betmgm,Old Dominion Monarchs,-11.5,-105.0,-115.0
+2026-12-28T21:52:57Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,fanduel,Old Dominion Monarchs,-11.5,-110.0,-110.0
+2026-12-28T21:52:57Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:00:00Z,pinnacle,Old Dominion Monarchs,-11.0,-108.0,-108.0
+2026-12-28T21:52:57Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,draftkings,Kentucky Wildcats,-30.5,-109.0,-111.0
+2026-12-28T21:52:57Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,betmgm,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:52:57Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,fanduel,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:52:57Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,pinnacle,Kentucky Wildcats,-29.5,-116.0,-101.0
+2026-12-28T21:52:57Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,draftkings,Ole Miss Rebels,-33.5,-107.0,-113.0
+2026-12-28T21:52:57Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,betmgm,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:52:57Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,fanduel,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:52:57Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,pinnacle,Ole Miss Rebels,-33.5,-106.0,-110.0
+2026-12-28T21:54:57Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,fanduel,Arizona Wildcats,-12.5,-110.0,-110.0
+2026-12-28T21:54:57Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,pinnacle,Arizona Wildcats,-12.0,-110.0,-104.0
+2026-12-28T21:54:57Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,draftkings,Arizona Wildcats,-12.5,-112.0,-108.0
+2026-12-28T21:54:57Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,betmgm,Arizona Wildcats,-12.5,-108.0,-110.0
+2026-12-28T21:54:57Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:05:00Z,draftkings,Old Dominion Monarchs,-11.5,-104.0,-116.0
+2026-12-28T21:54:57Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:05:00Z,betmgm,Old Dominion Monarchs,-11.5,-105.0,-115.0
+2026-12-28T21:54:57Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:05:00Z,fanduel,Old Dominion Monarchs,-11.5,-110.0,-110.0
+2026-12-28T21:54:57Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:05:00Z,pinnacle,Old Dominion Monarchs,-11.0,-108.0,-108.0
+2026-12-28T21:54:57Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,draftkings,Kentucky Wildcats,-30.5,-109.0,-111.0
+2026-12-28T21:54:57Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,betmgm,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:54:57Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,fanduel,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:54:57Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,pinnacle,Kentucky Wildcats,-29.5,-116.0,-101.0
+2026-12-28T21:54:57Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,draftkings,Ole Miss Rebels,-33.5,-107.0,-113.0
+2026-12-28T21:54:57Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,betmgm,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:54:57Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,fanduel,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:54:57Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,pinnacle,Ole Miss Rebels,-33.5,-106.0,-110.0
+2026-12-28T21:56:58Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,fanduel,Arizona Wildcats,-12.5,-110.0,-110.0
+2026-12-28T21:56:58Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,pinnacle,Arizona Wildcats,-12.0,-110.0,-104.0
+2026-12-28T21:56:58Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,draftkings,Arizona Wildcats,-12.5,-112.0,-108.0
+2026-12-28T21:56:58Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:00:00Z,betmgm,Arizona Wildcats,-12.5,-108.0,-110.0
+2026-12-28T21:56:58Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:05:00Z,draftkings,Old Dominion Monarchs,-11.5,-104.0,-116.0
+2026-12-28T21:56:58Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:05:00Z,betmgm,Old Dominion Monarchs,-11.5,-105.0,-115.0
+2026-12-28T21:56:58Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:05:00Z,fanduel,Old Dominion Monarchs,-11.5,-110.0,-110.0
+2026-12-28T21:56:58Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:05:00Z,pinnacle,Old Dominion Monarchs,-11.0,-108.0,-108.0
+2026-12-28T21:56:58Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,draftkings,Kentucky Wildcats,-30.5,-109.0,-111.0
+2026-12-28T21:56:58Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,betmgm,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:56:58Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,fanduel,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:56:58Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,pinnacle,Kentucky Wildcats,-29.5,-116.0,-101.0
+2026-12-28T21:56:58Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,draftkings,Ole Miss Rebels,-33.5,-107.0,-113.0
+2026-12-28T21:56:58Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,betmgm,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:56:58Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,fanduel,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:56:58Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,pinnacle,Ole Miss Rebels,-33.5,-106.0,-110.0
+2026-12-28T21:58:58Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:05:00Z,fanduel,Arizona Wildcats,-12.5,-110.0,-110.0
+2026-12-28T21:58:58Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:05:00Z,pinnacle,Arizona Wildcats,-12.0,-110.0,-104.0
+2026-12-28T21:58:58Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:05:00Z,draftkings,Arizona Wildcats,-12.5,-112.0,-108.0
+2026-12-28T21:58:58Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:05:00Z,betmgm,Arizona Wildcats,-12.5,-108.0,-110.0
+2026-12-28T21:58:59Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:05:00Z,draftkings,Old Dominion Monarchs,-11.5,-104.0,-116.0
+2026-12-28T21:58:59Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:05:00Z,betmgm,Old Dominion Monarchs,-11.5,-105.0,-115.0
+2026-12-28T21:58:59Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:05:00Z,fanduel,Old Dominion Monarchs,-11.5,-110.0,-110.0
+2026-12-28T21:58:59Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:05:00Z,pinnacle,Old Dominion Monarchs,-11.0,-108.0,-108.0
+2026-12-28T21:58:59Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,draftkings,Kentucky Wildcats,-30.5,-109.0,-111.0
+2026-12-28T21:58:59Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,betmgm,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:58:59Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,fanduel,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T21:58:59Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,pinnacle,Kentucky Wildcats,-29.5,-116.0,-101.0
+2026-12-28T21:58:59Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,draftkings,Ole Miss Rebels,-33.5,-107.0,-113.0
+2026-12-28T21:58:59Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,betmgm,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:58:59Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,fanduel,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T21:58:59Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,pinnacle,Ole Miss Rebels,-33.5,-106.0,-110.0
+2026-12-28T22:00:59Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:05:00Z,fanduel,Arizona Wildcats,-12.5,-110.0,-110.0
+2026-12-28T22:00:59Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:05:00Z,pinnacle,Arizona Wildcats,-12.0,-110.0,-104.0
+2026-12-28T22:00:59Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:05:00Z,draftkings,Arizona Wildcats,-12.5,-112.0,-108.0
+2026-12-28T22:00:59Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:05:00Z,betmgm,Arizona Wildcats,-12.5,-108.0,-110.0
+2026-12-28T22:00:59Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:05:00Z,draftkings,Old Dominion Monarchs,-11.5,-104.0,-116.0
+2026-12-28T22:00:59Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:05:00Z,betmgm,Old Dominion Monarchs,-11.5,-105.0,-115.0
+2026-12-28T22:00:59Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:05:00Z,fanduel,Old Dominion Monarchs,-11.5,-110.0,-110.0
+2026-12-28T22:00:59Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:05:00Z,pinnacle,Old Dominion Monarchs,-11.0,-108.0,-108.0
+2026-12-28T22:00:59Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,draftkings,Kentucky Wildcats,-30.5,-105.0,-115.0
+2026-12-28T22:00:59Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,betmgm,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T22:00:59Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,fanduel,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T22:00:59Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,pinnacle,Kentucky Wildcats,-29.5,-116.0,-101.0
+2026-12-28T22:00:59Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,draftkings,Ole Miss Rebels,-33.5,-107.0,-113.0
+2026-12-28T22:00:59Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,betmgm,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T22:00:59Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,fanduel,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T22:00:59Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,pinnacle,Ole Miss Rebels,-33.5,-106.0,-110.0
+2026-12-28T22:00:59Z,basketball_ncaab,Campbell Fighting Camels @ Mississippi St Bulldogs,2026-12-29T00:30:00Z,draftkings,Mississippi St Bulldogs,-18.5,-109.0,-111.0
+2026-12-28T22:00:59Z,basketball_ncaab,Campbell Fighting Camels @ Mississippi St Bulldogs,2026-12-29T00:30:00Z,betmgm,Mississippi St Bulldogs,-18.5,-110.0,-110.0
+2026-12-28T22:00:59Z,basketball_ncaab,Campbell Fighting Camels @ Mississippi St Bulldogs,2026-12-29T00:30:00Z,fanduel,Mississippi St Bulldogs,-18.5,-106.0,-114.0
+2026-12-28T22:00:59Z,basketball_ncaab,Campbell Fighting Camels @ Mississippi St Bulldogs,2026-12-29T00:30:00Z,pinnacle,Mississippi St Bulldogs,-18.5,-105.0,-111.0
+2026-12-28T22:00:59Z,basketball_ncaab,Stetson Hatters @ Central Arkansas Bears,2026-12-29T00:30:00Z,draftkings,Central Arkansas Bears,-13.5,-115.0,-105.0
+2026-12-28T22:00:59Z,basketball_ncaab,Stetson Hatters @ Central Arkansas Bears,2026-12-29T00:30:00Z,betmgm,Central Arkansas Bears,-14.5,-102.0,-118.0
+2026-12-28T22:00:59Z,basketball_ncaab,Stetson Hatters @ Central Arkansas Bears,2026-12-29T00:30:00Z,fanduel,Central Arkansas Bears,-13.5,-114.0,-106.0
+2026-12-28T22:00:59Z,basketball_ncaab,Stetson Hatters @ Central Arkansas Bears,2026-12-29T00:30:00Z,pinnacle,Central Arkansas Bears,-14.0,-110.0,-106.0
+2026-12-28T22:00:59Z,basketball_ncaab,Miss Valley St Delta Devils @ Texas Tech Red Raiders,2026-12-29T00:30:00Z,draftkings,Texas Tech Red Raiders,-37.5,-113.0,-107.0
+2026-12-28T22:00:59Z,basketball_ncaab,Miss Valley St Delta Devils @ Texas Tech Red Raiders,2026-12-29T00:30:00Z,betmgm,Texas Tech Red Raiders,-37.5,-115.0,-105.0
+2026-12-28T22:00:59Z,basketball_ncaab,Miss Valley St Delta Devils @ Texas Tech Red Raiders,2026-12-29T00:30:00Z,fanduel,Texas Tech Red Raiders,-37.5,-110.0,-110.0
+2026-12-28T22:00:59Z,basketball_ncaab,Miss Valley St Delta Devils @ Texas Tech Red Raiders,2026-12-29T00:30:00Z,pinnacle,Texas Tech Red Raiders,-38.0,-105.0,-111.0
+2026-12-28T22:02:59Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:05:00Z,fanduel,Arizona Wildcats,-12.5,-110.0,-110.0
+2026-12-28T22:02:59Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:05:00Z,pinnacle,Arizona Wildcats,-12.0,-110.0,-104.0
+2026-12-28T22:02:59Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:05:00Z,draftkings,Arizona Wildcats,-12.5,-112.0,-108.0
+2026-12-28T22:02:59Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:05:00Z,betmgm,Arizona Wildcats,-12.5,-108.0,-108.0
+2026-12-28T22:03:00Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:05:00Z,draftkings,Old Dominion Monarchs,-11.5,-104.0,-116.0
+2026-12-28T22:03:00Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:05:00Z,betmgm,Old Dominion Monarchs,-11.5,-105.0,-115.0
+2026-12-28T22:03:00Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:05:00Z,fanduel,Old Dominion Monarchs,-11.5,-110.0,-110.0
+2026-12-28T22:03:00Z,basketball_ncaab,Charleston Southern Buccaneers @ Old Dominion Monarchs,2026-12-28T22:05:00Z,pinnacle,Old Dominion Monarchs,-11.0,-108.0,-108.0
+2026-12-28T22:03:00Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,draftkings,Kentucky Wildcats,-30.5,-105.0,-115.0
+2026-12-28T22:03:00Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,betmgm,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T22:03:00Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,fanduel,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T22:03:00Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,pinnacle,Kentucky Wildcats,-29.5,-116.0,-101.0
+2026-12-28T22:03:00Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,draftkings,Ole Miss Rebels,-33.5,-107.0,-113.0
+2026-12-28T22:03:00Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,betmgm,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T22:03:00Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,fanduel,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T22:03:00Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,pinnacle,Ole Miss Rebels,-33.5,-106.0,-110.0
+2026-12-28T22:03:00Z,basketball_ncaab,Campbell Fighting Camels @ Mississippi St Bulldogs,2026-12-29T00:30:00Z,draftkings,Mississippi St Bulldogs,-18.5,-109.0,-111.0
+2026-12-28T22:03:00Z,basketball_ncaab,Campbell Fighting Camels @ Mississippi St Bulldogs,2026-12-29T00:30:00Z,betmgm,Mississippi St Bulldogs,-18.5,-110.0,-110.0
+2026-12-28T22:03:00Z,basketball_ncaab,Campbell Fighting Camels @ Mississippi St Bulldogs,2026-12-29T00:30:00Z,fanduel,Mississippi St Bulldogs,-18.5,-106.0,-114.0
+2026-12-28T22:03:00Z,basketball_ncaab,Campbell Fighting Camels @ Mississippi St Bulldogs,2026-12-29T00:30:00Z,pinnacle,Mississippi St Bulldogs,-18.5,-105.0,-111.0
+2026-12-28T22:03:00Z,basketball_ncaab,Stetson Hatters @ Central Arkansas Bears,2026-12-29T00:30:00Z,draftkings,Central Arkansas Bears,-13.5,-115.0,-105.0
+2026-12-28T22:03:00Z,basketball_ncaab,Stetson Hatters @ Central Arkansas Bears,2026-12-29T00:30:00Z,betmgm,Central Arkansas Bears,-13.5,-115.0,-105.0
+2026-12-28T22:03:00Z,basketball_ncaab,Stetson Hatters @ Central Arkansas Bears,2026-12-29T00:30:00Z,fanduel,Central Arkansas Bears,-13.5,-114.0,-106.0
+2026-12-28T22:03:00Z,basketball_ncaab,Stetson Hatters @ Central Arkansas Bears,2026-12-29T00:30:00Z,pinnacle,Central Arkansas Bears,-14.0,-110.0,-106.0
+2026-12-28T22:03:00Z,basketball_ncaab,Miss Valley St Delta Devils @ Texas Tech Red Raiders,2026-12-29T00:30:00Z,draftkings,Texas Tech Red Raiders,-37.5,-113.0,-107.0
+2026-12-28T22:03:00Z,basketball_ncaab,Miss Valley St Delta Devils @ Texas Tech Red Raiders,2026-12-29T00:30:00Z,betmgm,Texas Tech Red Raiders,-37.5,-115.0,-105.0
+2026-12-28T22:03:00Z,basketball_ncaab,Miss Valley St Delta Devils @ Texas Tech Red Raiders,2026-12-29T00:30:00Z,fanduel,Texas Tech Red Raiders,-37.5,-110.0,-110.0
+2026-12-28T22:03:00Z,basketball_ncaab,Miss Valley St Delta Devils @ Texas Tech Red Raiders,2026-12-29T00:30:00Z,pinnacle,Texas Tech Red Raiders,-38.0,-105.0,-111.0
+2026-12-28T22:05:00Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:05:00Z,fanduel,Arizona Wildcats,-12.5,-110.0,-110.0
+2026-12-28T22:05:00Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:05:00Z,pinnacle,Arizona Wildcats,-12.0,-110.0,-104.0
+2026-12-28T22:05:00Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:05:00Z,draftkings,Arizona Wildcats,-12.5,-112.0,-108.0
+2026-12-28T22:05:00Z,americanfootball_ncaaf,Duke Blue Devils @ Arizona Wildcats,2026-12-28T22:05:00Z,betmgm,Arizona Wildcats,-12.5,-108.0,-110.0
+2026-12-28T22:05:00Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,draftkings,Kentucky Wildcats,-30.5,-105.0,-115.0
+2026-12-28T22:05:00Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,betmgm,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T22:05:00Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,fanduel,Kentucky Wildcats,-30.5,-110.0,-110.0
+2026-12-28T22:05:00Z,basketball_ncaab,Gardner-Webb Bulldogs @ Kentucky Wildcats,2026-12-29T00:00:00Z,pinnacle,Kentucky Wildcats,-29.5,-116.0,-101.0
+2026-12-28T22:05:00Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,draftkings,Ole Miss Rebels,-33.5,-107.0,-113.0
+2026-12-28T22:05:00Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,betmgm,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T22:05:00Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,fanduel,Ole Miss Rebels,-33.5,-110.0,-110.0
+2026-12-28T22:05:00Z,basketball_ncaab,Jackson St Tigers @ Ole Miss Rebels,2026-12-29T00:00:00Z,pinnacle,Ole Miss Rebels,-33.5,-106.0,-110.0
+2026-12-28T22:05:00Z,basketball_ncaab,Campbell Fighting Camels @ Mississippi St Bulldogs,2026-12-29T00:30:00Z,draftkings,Mississippi St Bulldogs,-18.5,-109.0,-111.0
+2026-12-28T22:05:00Z,basketball_ncaab,Campbell Fighting Camels @ Mississippi St Bulldogs,2026-12-29T00:30:00Z,betmgm,Mississippi St Bulldogs,-18.5,-110.0,-110.0
+2026-12-28T22:05:00Z,basketball_ncaab,Campbell Fighting Camels @ Mississippi St Bulldogs,2026-12-29T00:30:00Z,fanduel,Mississippi St Bulldogs,-18.5,-106.0,-114.0
+2026-12-28T22:05:00Z,basketball_ncaab,Campbell Fighting Camels @ Mississippi St Bulldogs,2026-12-29T00:30:00Z,pinnacle,Mississippi St Bulldogs,-18.5,-105.0,-111.0
+2026-12-28T22:05:00Z,basketball_ncaab,Stetson Hatters @ Central Arkansas Bears,2026-12-29T00:30:00Z,draftkings,Central Arkansas Bears,-13.5,-115.0,-105.0
+2026-12-28T22:05:00Z,basketball_ncaab,Stetson Hatters @ Central Arkansas Bears,2026-12-29T00:30:00Z,betmgm,Central Arkansas Bears,-13.5,-115.0,-105.0
+2026-12-28T22:05:00Z,basketball_ncaab,Stetson Hatters @ Central Arkansas Bears,2026-12-29T00:30:00Z,fanduel,Central Arkansas Bears,-13.5,-114.0,-106.0
+2026-12-28T22:05:00Z,basketball_ncaab,Stetson Hatters @ Central Arkansas Bears,2026-12-29T00:30:00Z,pinnacle,Central Arkansas Bears,-14.0,-110.0,-106.0
+2026-12-28T22:05:00Z,basketball_ncaab,Miss Valley St Delta Devils @ Texas Tech Red Raiders,2026-12-29T00:30:00Z,draftkings,Texas Tech Red Raiders,-37.5,-113.0,-107.0
+2026-12-28T22:05:00Z,basketball_ncaab,Miss Valley St Delta Devils @ Texas Tech Red Raiders,2026-12-29T00:30:00Z,betmgm,Texas Tech Red Raiders,-37.5,-115.0,-105.0
+2026-12-28T22:05:00Z,basketball_ncaab,Miss Valley St Delta Devils @ Texas Tech Red Raiders,2026-12-29T00:30:00Z,fanduel,Texas Tech Red Raiders,-37.5,-110.0,-110.0
+2026-12-28T22:05:00Z,basketball_ncaab,Miss Valley St Delta Devils @ Texas Tech Red Raiders,2026-12-29T00:30:00Z,pinnacle,Texas Tech Red Raiders,-38.0,-105.0,-111.0
