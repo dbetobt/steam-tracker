@@ -48766,3 +48766,1119 @@ timestamp,sport,game_id,commence_time,book,home_team,point,price,opp_price
 2026-12-31T19:54:28Z,basketball_ncaab,Middle Tennessee Blue Raiders @ Jacksonville St Gamecocks,2026-12-31T22:00:00Z,draftkings,Jacksonville St Gamecocks,-2.5,-107.0,-113.0
 2026-12-31T19:54:28Z,basketball_ncaab,Middle Tennessee Blue Raiders @ Jacksonville St Gamecocks,2026-12-31T22:00:00Z,betmgm,Jacksonville St Gamecocks,-2.5,-105.0,-115.0
 2026-12-31T19:54:28Z,basketball_ncaab,Middle Tennessee Blue Raiders @ Jacksonville St Gamecocks,2026-12-31T22:00:00Z,pinnacle,Jacksonville St Gamecocks,-2.0,-108.0,-108.0
+2026-12-31T22:12:19Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T22:12:19Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-110.0
+2026-12-31T22:12:19Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:12:19Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:12:19Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:12:19Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:12:19Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-110.0,-108.0
+2026-12-31T22:12:19Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-102.0,-110.0
+2026-12-31T22:12:19Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,2.5,-106.0,-114.0
+2026-12-31T22:12:19Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:12:19Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-110.0,-110.0
+2026-12-31T22:12:19Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-112.0,-104.0
+2026-12-31T22:12:19Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:12:19Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:12:19Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:12:19Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-105.0,-111.0
+2026-12-31T22:12:19Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:12:19Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:12:19Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-105.0,-115.0
+2026-12-31T22:12:19Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-110.0,-106.0
+2026-12-31T22:12:19Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:12:19Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-108.0,-112.0
+2026-12-31T22:12:19Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:12:19Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-109.0,-107.0
+2026-12-31T22:12:19Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,9.5,-109.0,-111.0
+2026-12-31T22:12:19Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,8.5,-105.0,-115.0
+2026-12-31T22:12:19Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-115.0,-105.0
+2026-12-31T22:12:19Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-113.0,-103.0
+2026-12-31T22:14:19Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T22:14:19Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-110.0
+2026-12-31T22:14:19Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:14:19Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:14:19Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:14:19Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:14:19Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-110.0,-108.0
+2026-12-31T22:14:19Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-103.0,-110.0
+2026-12-31T22:14:19Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,2.5,-106.0,-114.0
+2026-12-31T22:14:19Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:14:19Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-110.0,-110.0
+2026-12-31T22:14:19Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-112.0,-104.0
+2026-12-31T22:14:19Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:14:19Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:14:19Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:14:19Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-105.0,-111.0
+2026-12-31T22:14:19Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:14:19Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:14:19Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-105.0,-115.0
+2026-12-31T22:14:19Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-110.0,-106.0
+2026-12-31T22:14:19Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:14:19Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-108.0,-112.0
+2026-12-31T22:14:19Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:14:19Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-109.0,-107.0
+2026-12-31T22:14:19Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,9.5,-109.0,-111.0
+2026-12-31T22:14:19Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-114.0,-106.0
+2026-12-31T22:14:19Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:14:19Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-113.0,-103.0
+2026-12-31T22:16:20Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T22:16:20Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-110.0
+2026-12-31T22:16:20Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:16:20Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:16:20Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:16:20Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:16:20Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-110.0,-108.0
+2026-12-31T22:16:20Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-103.0,-110.0
+2026-12-31T22:16:20Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,2.5,-106.0,-114.0
+2026-12-31T22:16:20Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:16:20Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-110.0,-110.0
+2026-12-31T22:16:20Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-112.0,-104.0
+2026-12-31T22:16:20Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:16:20Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:16:20Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:16:20Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-105.0,-111.0
+2026-12-31T22:16:20Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:16:20Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:16:20Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-105.0,-115.0
+2026-12-31T22:16:20Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-110.0,-106.0
+2026-12-31T22:16:20Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:16:20Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-108.0,-112.0
+2026-12-31T22:16:20Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:16:20Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-109.0,-107.0
+2026-12-31T22:16:20Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,9.5,-109.0,-111.0
+2026-12-31T22:16:20Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:16:20Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:16:20Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-113.0,-103.0
+2026-12-31T22:18:20Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T22:18:20Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-110.0
+2026-12-31T22:18:20Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:18:20Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:18:20Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:18:20Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:18:20Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-110.0,-108.0
+2026-12-31T22:18:20Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-103.0,-110.0
+2026-12-31T22:18:20Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,2.5,-106.0,-114.0
+2026-12-31T22:18:20Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:18:20Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-110.0,-110.0
+2026-12-31T22:18:20Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-113.0,-103.0
+2026-12-31T22:18:20Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:18:20Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:18:20Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:18:20Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-105.0,-111.0
+2026-12-31T22:18:20Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:18:20Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:18:20Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-105.0,-115.0
+2026-12-31T22:18:20Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-112.0,-105.0
+2026-12-31T22:18:20Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:18:20Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-108.0,-112.0
+2026-12-31T22:18:20Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:18:20Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-110.0,-106.0
+2026-12-31T22:18:20Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,9.5,-109.0,-111.0
+2026-12-31T22:18:20Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:18:20Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:18:20Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-108.0,-108.0
+2026-12-31T22:20:20Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T22:20:20Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-110.0
+2026-12-31T22:20:20Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:20:20Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:20:20Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:20:20Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:20:20Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-110.0,-108.0
+2026-12-31T22:20:20Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-103.0,-110.0
+2026-12-31T22:20:20Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,2.5,-106.0,-114.0
+2026-12-31T22:20:20Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:20:20Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-110.0,-110.0
+2026-12-31T22:20:20Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-113.0,-103.0
+2026-12-31T22:20:20Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:20:20Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:20:20Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:20:20Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-105.0,-111.0
+2026-12-31T22:20:20Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:20:20Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:20:20Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-105.0,-115.0
+2026-12-31T22:20:20Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-112.0,-105.0
+2026-12-31T22:20:20Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:20:20Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-108.0,-112.0
+2026-12-31T22:20:20Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:20:20Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-110.0,-106.0
+2026-12-31T22:20:20Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,9.5,-109.0,-111.0
+2026-12-31T22:20:20Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:20:20Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:20:20Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-108.0,-108.0
+2026-12-31T22:22:21Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T22:22:21Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-110.0
+2026-12-31T22:22:21Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:22:21Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:22:21Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:22:21Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:22:21Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-110.0,-108.0
+2026-12-31T22:22:21Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-103.0,-110.0
+2026-12-31T22:22:21Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,2.5,-106.0,-114.0
+2026-12-31T22:22:21Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:22:21Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-110.0,-110.0
+2026-12-31T22:22:21Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-113.0,-103.0
+2026-12-31T22:22:21Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:22:21Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:22:21Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:22:21Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-105.0,-111.0
+2026-12-31T22:22:21Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:22:21Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:22:21Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-105.0,-115.0
+2026-12-31T22:22:21Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-112.0,-105.0
+2026-12-31T22:22:21Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:22:21Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-108.0,-112.0
+2026-12-31T22:22:21Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:22:21Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-110.0,-106.0
+2026-12-31T22:22:21Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,9.5,-109.0,-111.0
+2026-12-31T22:22:21Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:22:21Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T22:22:21Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-108.0,-108.0
+2026-12-31T22:24:21Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T22:24:21Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-110.0
+2026-12-31T22:24:21Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:24:21Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:24:21Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:24:21Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:24:21Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:24:21Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-103.0,-110.0
+2026-12-31T22:24:21Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,2.5,-106.0,-114.0
+2026-12-31T22:24:21Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:24:21Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-110.0,-110.0
+2026-12-31T22:24:21Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-113.0,-103.0
+2026-12-31T22:24:21Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:24:21Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:24:21Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:24:21Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-105.0,-111.0
+2026-12-31T22:24:21Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:24:21Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:24:21Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-105.0,-115.0
+2026-12-31T22:24:21Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-112.0,-105.0
+2026-12-31T22:24:21Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:24:21Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-108.0,-112.0
+2026-12-31T22:24:21Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:24:21Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-110.0,-106.0
+2026-12-31T22:24:21Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,9.5,-102.0,-118.0
+2026-12-31T22:24:21Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:24:21Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T22:24:21Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-108.0,-108.0
+2026-12-31T22:26:21Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T22:26:21Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-110.0
+2026-12-31T22:26:21Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:26:21Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:26:21Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:26:21Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:26:21Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:26:21Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-103.0,-110.0
+2026-12-31T22:26:21Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,2.5,-106.0,-114.0
+2026-12-31T22:26:21Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:26:21Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-110.0,-110.0
+2026-12-31T22:26:21Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-113.0,-103.0
+2026-12-31T22:26:21Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:26:21Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:26:21Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:26:21Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-105.0,-111.0
+2026-12-31T22:26:21Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:26:21Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:26:21Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-105.0,-115.0
+2026-12-31T22:26:21Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-112.0,-105.0
+2026-12-31T22:26:21Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:26:21Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-108.0,-112.0
+2026-12-31T22:26:21Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:26:21Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-110.0,-106.0
+2026-12-31T22:26:21Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,9.5,-102.0,-118.0
+2026-12-31T22:26:21Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:26:21Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T22:26:21Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-108.0,-108.0
+2026-12-31T22:28:21Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T22:28:21Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-110.0
+2026-12-31T22:28:21Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:28:21Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:28:21Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:28:21Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:28:21Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:28:21Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-103.0,-110.0
+2026-12-31T22:28:22Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,2.5,-106.0,-114.0
+2026-12-31T22:28:22Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:28:22Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-110.0,-110.0
+2026-12-31T22:28:22Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-113.0,-103.0
+2026-12-31T22:28:22Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:28:22Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:28:22Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:28:22Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-105.0,-111.0
+2026-12-31T22:28:22Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:28:22Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:28:22Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-105.0,-115.0
+2026-12-31T22:28:22Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-112.0,-105.0
+2026-12-31T22:28:22Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:28:22Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-108.0,-112.0
+2026-12-31T22:28:22Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:28:22Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-110.0,-106.0
+2026-12-31T22:28:22Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,9.5,-102.0,-118.0
+2026-12-31T22:28:22Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:28:22Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T22:28:22Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-108.0,-108.0
+2026-12-31T22:30:22Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T22:30:22Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-110.0
+2026-12-31T22:30:22Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:30:22Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:30:22Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:30:22Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:30:22Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-112.0,-105.0
+2026-12-31T22:30:22Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-103.0,-110.0
+2026-12-31T22:30:22Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,2.5,-106.0,-114.0
+2026-12-31T22:30:22Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:30:22Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-110.0,-110.0
+2026-12-31T22:30:22Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-113.0,-103.0
+2026-12-31T22:30:22Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:30:22Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:30:22Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:30:22Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-105.0,-111.0
+2026-12-31T22:30:22Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:30:22Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:30:22Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-105.0,-115.0
+2026-12-31T22:30:22Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-112.0,-105.0
+2026-12-31T22:30:22Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:30:22Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-108.0,-112.0
+2026-12-31T22:30:22Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:30:22Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-110.0,-106.0
+2026-12-31T22:30:22Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,9.5,-102.0,-118.0
+2026-12-31T22:30:22Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:30:22Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T22:30:22Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-108.0,-108.0
+2026-12-31T22:30:22Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,fanduel,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:30:22Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,draftkings,Gonzaga Bulldogs,-32.5,-108.0,-112.0
+2026-12-31T22:30:22Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,betmgm,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:30:22Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,pinnacle,Gonzaga Bulldogs,-33.0,-102.0,-114.0
+2026-12-31T22:30:22Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,fanduel,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:30:22Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,draftkings,Wichita St Shockers,-9.5,-109.0,-111.0
+2026-12-31T22:30:22Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,betmgm,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:30:22Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,pinnacle,Wichita St Shockers,-9.0,-108.0,-108.0
+2026-12-31T22:32:22Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T22:32:22Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-110.0
+2026-12-31T22:32:22Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:32:22Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:32:22Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:32:22Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:32:22Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-112.0,-105.0
+2026-12-31T22:32:22Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-103.0,-110.0
+2026-12-31T22:32:22Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,2.5,-106.0,-114.0
+2026-12-31T22:32:22Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:32:22Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-110.0,-110.0
+2026-12-31T22:32:22Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-113.0,-103.0
+2026-12-31T22:32:22Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:32:22Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:32:22Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:32:22Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-105.0,-111.0
+2026-12-31T22:32:22Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:32:22Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:32:22Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-105.0,-115.0
+2026-12-31T22:32:22Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-112.0,-105.0
+2026-12-31T22:32:22Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:32:22Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-108.0,-112.0
+2026-12-31T22:32:22Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:32:22Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-110.0,-106.0
+2026-12-31T22:32:22Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,9.5,-102.0,-118.0
+2026-12-31T22:32:22Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:32:22Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T22:32:22Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-108.0,-108.0
+2026-12-31T22:32:22Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,fanduel,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:32:22Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,draftkings,Gonzaga Bulldogs,-32.5,-108.0,-112.0
+2026-12-31T22:32:22Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,betmgm,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:32:22Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,pinnacle,Gonzaga Bulldogs,-33.0,-102.0,-114.0
+2026-12-31T22:32:22Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,fanduel,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:32:22Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,draftkings,Wichita St Shockers,-9.5,-109.0,-111.0
+2026-12-31T22:32:22Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,betmgm,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:32:22Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,pinnacle,Wichita St Shockers,-9.0,-108.0,-108.0
+2026-12-31T22:34:22Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T22:34:22Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-109.0
+2026-12-31T22:34:22Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:34:22Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:34:22Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:34:22Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:34:22Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-112.0,-105.0
+2026-12-31T22:34:22Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-103.0,-110.0
+2026-12-31T22:34:22Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,2.5,-106.0,-114.0
+2026-12-31T22:34:22Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:34:22Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-110.0,-110.0
+2026-12-31T22:34:22Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-113.0,-103.0
+2026-12-31T22:34:22Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:34:22Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:34:22Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:34:22Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-104.0,-113.0
+2026-12-31T22:34:22Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:34:22Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:34:22Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-105.0,-115.0
+2026-12-31T22:34:22Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-112.0,-105.0
+2026-12-31T22:34:22Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:34:22Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-108.0,-112.0
+2026-12-31T22:34:22Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:34:22Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-110.0,-106.0
+2026-12-31T22:34:22Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,10.5,-119.0,-102.0
+2026-12-31T22:34:22Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:34:22Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T22:34:22Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-102.0,-115.0
+2026-12-31T22:34:22Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,fanduel,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:34:22Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,draftkings,Gonzaga Bulldogs,-32.5,-108.0,-112.0
+2026-12-31T22:34:22Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,betmgm,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:34:22Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,pinnacle,Gonzaga Bulldogs,-33.0,-102.0,-114.0
+2026-12-31T22:34:22Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,fanduel,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:34:22Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,draftkings,Wichita St Shockers,-9.5,-109.0,-111.0
+2026-12-31T22:34:22Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,betmgm,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:34:22Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,pinnacle,Wichita St Shockers,-9.0,-108.0,-108.0
+2026-12-31T22:36:23Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T22:36:23Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-109.0
+2026-12-31T22:36:23Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:36:23Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:36:23Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:36:23Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:36:23Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-112.0,-105.0
+2026-12-31T22:36:23Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-103.0,-110.0
+2026-12-31T22:36:23Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,2.5,-106.0,-114.0
+2026-12-31T22:36:23Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:36:23Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-110.0,-110.0
+2026-12-31T22:36:23Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-113.0,-103.0
+2026-12-31T22:36:23Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:36:23Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:36:23Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:36:23Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-104.0,-113.0
+2026-12-31T22:36:23Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:36:23Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:36:23Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-105.0,-115.0
+2026-12-31T22:36:23Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-112.0,-105.0
+2026-12-31T22:36:23Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:36:23Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-108.0,-112.0
+2026-12-31T22:36:23Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:36:23Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-110.0,-106.0
+2026-12-31T22:36:23Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,10.5,-119.0,-102.0
+2026-12-31T22:36:23Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:36:23Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T22:36:23Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-102.0,-115.0
+2026-12-31T22:36:23Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,fanduel,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:36:23Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,draftkings,Gonzaga Bulldogs,-32.5,-108.0,-112.0
+2026-12-31T22:36:23Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,betmgm,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:36:23Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,pinnacle,Gonzaga Bulldogs,-33.0,-102.0,-114.0
+2026-12-31T22:36:23Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,fanduel,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:36:23Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,draftkings,Wichita St Shockers,-9.5,-109.0,-111.0
+2026-12-31T22:36:23Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,betmgm,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:36:23Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,pinnacle,Wichita St Shockers,-9.0,-108.0,-108.0
+2026-12-31T22:38:23Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T22:38:23Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-109.0
+2026-12-31T22:38:23Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:38:23Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:38:23Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:38:23Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:38:23Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-112.0,-105.0
+2026-12-31T22:38:23Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-103.0,-110.0
+2026-12-31T22:38:23Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,2.5,-106.0,-114.0
+2026-12-31T22:38:23Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:38:23Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-110.0,-110.0
+2026-12-31T22:38:23Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-113.0,-103.0
+2026-12-31T22:38:23Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:38:23Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:38:23Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:38:23Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-104.0,-113.0
+2026-12-31T22:38:23Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:38:23Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:38:23Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-105.0,-115.0
+2026-12-31T22:38:23Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-112.0,-105.0
+2026-12-31T22:38:23Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:38:23Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-108.0,-112.0
+2026-12-31T22:38:23Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:38:23Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-110.0,-106.0
+2026-12-31T22:38:23Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,10.5,-119.0,-102.0
+2026-12-31T22:38:23Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:38:23Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T22:38:23Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-102.0,-115.0
+2026-12-31T22:38:23Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,fanduel,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:38:23Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,draftkings,Gonzaga Bulldogs,-32.5,-108.0,-112.0
+2026-12-31T22:38:23Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,betmgm,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:38:23Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,pinnacle,Gonzaga Bulldogs,-33.0,-102.0,-114.0
+2026-12-31T22:38:23Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,fanduel,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:38:23Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,draftkings,Wichita St Shockers,-9.5,-109.0,-111.0
+2026-12-31T22:38:23Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,betmgm,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:38:23Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,pinnacle,Wichita St Shockers,-9.0,-108.0,-108.0
+2026-12-31T22:40:23Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T22:40:23Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-109.0
+2026-12-31T22:40:23Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:40:23Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:40:23Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:40:23Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:40:23Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-112.0,-105.0
+2026-12-31T22:40:23Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-103.0,-110.0
+2026-12-31T22:40:23Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,fanduel,New Orleans Pelicans,10.5,-105.0,-115.0
+2026-12-31T22:40:23Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,draftkings,New Orleans Pelicans,10.5,-106.0,-115.0
+2026-12-31T22:40:23Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,betmgm,New Orleans Pelicans,10.5,-105.0,-112.0
+2026-12-31T22:40:23Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,pinnacle,New Orleans Pelicans,10.5,101.0,-114.0
+2026-12-31T22:40:23Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,fanduel,Oklahoma City Thunder,-2.5,-108.0,-112.0
+2026-12-31T22:40:23Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,draftkings,Oklahoma City Thunder,-2.5,-106.0,-114.0
+2026-12-31T22:40:23Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,betmgm,Oklahoma City Thunder,-2.5,-105.0,-112.0
+2026-12-31T22:40:23Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,pinnacle,Oklahoma City Thunder,-2.5,-103.0,-107.0
+2026-12-31T22:40:23Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,2.5,-106.0,-114.0
+2026-12-31T22:40:23Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:40:23Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-110.0,-110.0
+2026-12-31T22:40:23Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-113.0,-103.0
+2026-12-31T22:40:23Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:40:23Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:40:23Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:40:23Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-104.0,-113.0
+2026-12-31T22:40:23Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:40:23Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:40:23Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-105.0,-115.0
+2026-12-31T22:40:23Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-112.0,-105.0
+2026-12-31T22:40:23Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:40:23Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-108.0,-112.0
+2026-12-31T22:40:23Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:40:23Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-110.0,-106.0
+2026-12-31T22:40:23Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,10.5,-119.0,-102.0
+2026-12-31T22:40:23Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:40:23Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T22:40:23Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-102.0,-115.0
+2026-12-31T22:40:23Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,fanduel,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:40:23Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,draftkings,Gonzaga Bulldogs,-32.5,-108.0,-112.0
+2026-12-31T22:40:23Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,betmgm,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:40:23Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,pinnacle,Gonzaga Bulldogs,-33.0,-102.0,-114.0
+2026-12-31T22:40:23Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,fanduel,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:40:23Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,draftkings,Wichita St Shockers,-9.5,-109.0,-111.0
+2026-12-31T22:40:23Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,betmgm,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:40:23Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,pinnacle,Wichita St Shockers,-9.0,-108.0,-108.0
+2026-12-31T22:42:23Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T22:42:23Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-109.0
+2026-12-31T22:42:23Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:42:23Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:42:24Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:42:24Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:42:24Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:42:24Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-103.0,-110.0
+2026-12-31T22:42:24Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,fanduel,New Orleans Pelicans,10.5,-105.0,-115.0
+2026-12-31T22:42:24Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,draftkings,New Orleans Pelicans,10.5,-106.0,-115.0
+2026-12-31T22:42:24Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,betmgm,New Orleans Pelicans,10.5,-105.0,-112.0
+2026-12-31T22:42:24Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,pinnacle,New Orleans Pelicans,10.5,101.0,-114.0
+2026-12-31T22:42:24Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,fanduel,Oklahoma City Thunder,-2.5,-108.0,-112.0
+2026-12-31T22:42:24Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,draftkings,Oklahoma City Thunder,-2.5,-106.0,-114.0
+2026-12-31T22:42:24Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,betmgm,Oklahoma City Thunder,-2.5,-105.0,-112.0
+2026-12-31T22:42:24Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,pinnacle,Oklahoma City Thunder,-2.5,-103.0,-107.0
+2026-12-31T22:42:24Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,2.5,-106.0,-114.0
+2026-12-31T22:42:24Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:42:24Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-110.0,-110.0
+2026-12-31T22:42:24Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-113.0,-103.0
+2026-12-31T22:42:24Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:42:24Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:42:24Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:42:24Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-104.0,-113.0
+2026-12-31T22:42:24Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:42:24Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:42:24Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-105.0,-115.0
+2026-12-31T22:42:24Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-112.0,-105.0
+2026-12-31T22:42:24Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:42:24Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-108.0,-112.0
+2026-12-31T22:42:24Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:42:24Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-110.0,-106.0
+2026-12-31T22:42:24Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,10.5,-119.0,-102.0
+2026-12-31T22:42:24Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:42:24Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T22:42:24Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-102.0,-115.0
+2026-12-31T22:42:24Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,fanduel,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:42:24Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,draftkings,Gonzaga Bulldogs,-32.5,-108.0,-112.0
+2026-12-31T22:42:24Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,betmgm,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:42:24Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,pinnacle,Gonzaga Bulldogs,-33.0,-102.0,-114.0
+2026-12-31T22:42:24Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,fanduel,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:42:24Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,draftkings,Wichita St Shockers,-9.5,-109.0,-111.0
+2026-12-31T22:42:24Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,betmgm,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:42:24Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,pinnacle,Wichita St Shockers,-9.0,-108.0,-108.0
+2026-12-31T22:44:24Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T22:44:24Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-109.0
+2026-12-31T22:44:24Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:44:24Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:44:24Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:44:24Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:44:24Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-112.0,-105.0
+2026-12-31T22:44:24Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-101.0,-111.0
+2026-12-31T22:44:24Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,fanduel,New Orleans Pelicans,10.5,-105.0,-115.0
+2026-12-31T22:44:24Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,draftkings,New Orleans Pelicans,10.5,-106.0,-115.0
+2026-12-31T22:44:24Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,betmgm,New Orleans Pelicans,10.5,-105.0,-112.0
+2026-12-31T22:44:24Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,pinnacle,New Orleans Pelicans,10.5,101.0,-114.0
+2026-12-31T22:44:24Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,fanduel,Oklahoma City Thunder,-2.5,-108.0,-112.0
+2026-12-31T22:44:24Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,draftkings,Oklahoma City Thunder,-2.5,-106.0,-114.0
+2026-12-31T22:44:24Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,betmgm,Oklahoma City Thunder,-2.5,-105.0,-112.0
+2026-12-31T22:44:24Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,pinnacle,Oklahoma City Thunder,-2.5,-103.0,-107.0
+2026-12-31T22:44:24Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,2.5,-106.0,-114.0
+2026-12-31T22:44:24Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:44:24Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-110.0,-110.0
+2026-12-31T22:44:24Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-113.0,-103.0
+2026-12-31T22:44:24Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:44:24Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:44:24Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:44:24Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-104.0,-113.0
+2026-12-31T22:44:24Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:44:24Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:44:24Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-110.0,-110.0
+2026-12-31T22:44:24Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-112.0,-105.0
+2026-12-31T22:44:24Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:44:24Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-108.0,-112.0
+2026-12-31T22:44:24Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:44:24Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-110.0,-106.0
+2026-12-31T22:44:24Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,10.5,-119.0,-102.0
+2026-12-31T22:44:24Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:44:24Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T22:44:24Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-102.0,-115.0
+2026-12-31T22:44:24Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,fanduel,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:44:24Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,draftkings,Gonzaga Bulldogs,-32.5,-108.0,-112.0
+2026-12-31T22:44:24Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,betmgm,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:44:24Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,pinnacle,Gonzaga Bulldogs,-33.0,-102.0,-114.0
+2026-12-31T22:44:24Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,fanduel,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:44:24Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,draftkings,Wichita St Shockers,-9.5,-109.0,-111.0
+2026-12-31T22:44:24Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,betmgm,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:44:24Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,pinnacle,Wichita St Shockers,-9.0,-108.0,-108.0
+2026-12-31T22:46:24Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,draftkings,Cincinnati Bengals,-10.5,-113.0,-106.0
+2026-12-31T22:46:24Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,fanduel,Cincinnati Bengals,-10.5,-116.0,-104.0
+2026-12-31T22:46:24Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,betmgm,Cincinnati Bengals,-11.0,-105.0,-105.0
+2026-12-31T22:46:24Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,pinnacle,Cincinnati Bengals,-11.5,104.0,-115.0
+2026-12-31T22:46:24Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T22:46:24Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-109.0
+2026-12-31T22:46:24Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:46:24Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:46:24Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:46:24Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:46:24Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-112.0,-105.0
+2026-12-31T22:46:24Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-101.0,-111.0
+2026-12-31T22:46:24Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,fanduel,New Orleans Pelicans,10.5,-105.0,-115.0
+2026-12-31T22:46:24Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,draftkings,New Orleans Pelicans,10.5,-106.0,-115.0
+2026-12-31T22:46:24Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,betmgm,New Orleans Pelicans,10.5,-105.0,-112.0
+2026-12-31T22:46:24Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,pinnacle,New Orleans Pelicans,10.5,101.0,-114.0
+2026-12-31T22:46:24Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,fanduel,Oklahoma City Thunder,-2.5,-108.0,-112.0
+2026-12-31T22:46:24Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,draftkings,Oklahoma City Thunder,-2.5,-106.0,-114.0
+2026-12-31T22:46:24Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,betmgm,Oklahoma City Thunder,-2.5,-105.0,-112.0
+2026-12-31T22:46:24Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,pinnacle,Oklahoma City Thunder,-2.5,-103.0,-107.0
+2026-12-31T22:46:24Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,2.5,-106.0,-114.0
+2026-12-31T22:46:24Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:46:24Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-110.0,-110.0
+2026-12-31T22:46:24Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-113.0,-103.0
+2026-12-31T22:46:24Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:46:24Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:46:24Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:46:24Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-104.0,-113.0
+2026-12-31T22:46:24Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:46:24Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:46:24Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-110.0,-110.0
+2026-12-31T22:46:24Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-112.0,-105.0
+2026-12-31T22:46:24Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:46:24Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-108.0,-112.0
+2026-12-31T22:46:24Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:46:24Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-110.0,-106.0
+2026-12-31T22:46:24Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,10.5,-119.0,-102.0
+2026-12-31T22:46:24Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:46:24Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T22:46:24Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-102.0,-115.0
+2026-12-31T22:46:24Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,fanduel,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:46:24Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,draftkings,Gonzaga Bulldogs,-32.5,-108.0,-112.0
+2026-12-31T22:46:24Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,betmgm,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:46:24Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,pinnacle,Gonzaga Bulldogs,-33.0,-102.0,-114.0
+2026-12-31T22:46:24Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,fanduel,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:46:24Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,draftkings,Wichita St Shockers,-9.5,-109.0,-111.0
+2026-12-31T22:46:24Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,betmgm,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:46:24Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,pinnacle,Wichita St Shockers,-9.0,-108.0,-108.0
+2026-12-31T22:48:24Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,draftkings,Cincinnati Bengals,-10.5,-113.0,-106.0
+2026-12-31T22:48:24Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,fanduel,Cincinnati Bengals,-10.5,-116.0,-104.0
+2026-12-31T22:48:24Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,betmgm,Cincinnati Bengals,-11.0,-105.0,-105.0
+2026-12-31T22:48:24Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,pinnacle,Cincinnati Bengals,-11.5,104.0,-115.0
+2026-12-31T22:48:24Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T22:48:24Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-109.0
+2026-12-31T22:48:24Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:48:24Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:48:24Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:48:24Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:48:24Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-112.0,-105.0
+2026-12-31T22:48:24Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-101.0,-111.0
+2026-12-31T22:48:24Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,fanduel,New Orleans Pelicans,10.5,-105.0,-115.0
+2026-12-31T22:48:24Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,draftkings,New Orleans Pelicans,10.5,-106.0,-115.0
+2026-12-31T22:48:24Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,betmgm,New Orleans Pelicans,10.5,-105.0,-112.0
+2026-12-31T22:48:24Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,pinnacle,New Orleans Pelicans,10.5,101.0,-114.0
+2026-12-31T22:48:24Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,fanduel,Oklahoma City Thunder,-2.5,-108.0,-112.0
+2026-12-31T22:48:24Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,draftkings,Oklahoma City Thunder,-2.5,-106.0,-114.0
+2026-12-31T22:48:24Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,betmgm,Oklahoma City Thunder,-2.5,-105.0,-112.0
+2026-12-31T22:48:24Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,pinnacle,Oklahoma City Thunder,-2.5,-103.0,-107.0
+2026-12-31T22:48:24Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,2.5,-106.0,-114.0
+2026-12-31T22:48:24Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:48:24Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-110.0,-110.0
+2026-12-31T22:48:24Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-113.0,-103.0
+2026-12-31T22:48:24Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:48:24Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:48:24Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:48:24Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-104.0,-113.0
+2026-12-31T22:48:24Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:48:24Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:48:24Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-110.0,-110.0
+2026-12-31T22:48:24Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-116.0,-101.0
+2026-12-31T22:48:24Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:48:24Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-108.0,-112.0
+2026-12-31T22:48:24Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:48:24Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-110.0,-106.0
+2026-12-31T22:48:24Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,10.5,-119.0,-102.0
+2026-12-31T22:48:24Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:48:24Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T22:48:24Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-102.0,-115.0
+2026-12-31T22:48:24Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,fanduel,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:48:24Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,draftkings,Gonzaga Bulldogs,-32.5,-108.0,-112.0
+2026-12-31T22:48:24Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,betmgm,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:48:24Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,pinnacle,Gonzaga Bulldogs,-33.0,-102.0,-114.0
+2026-12-31T22:48:24Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,fanduel,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:48:24Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,draftkings,Wichita St Shockers,-9.5,-109.0,-111.0
+2026-12-31T22:48:24Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,betmgm,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:48:24Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,pinnacle,Wichita St Shockers,-9.0,-108.0,-108.0
+2026-12-31T22:50:25Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,draftkings,Cincinnati Bengals,-10.5,-113.0,-106.0
+2026-12-31T22:50:25Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,fanduel,Cincinnati Bengals,-10.5,-116.0,-104.0
+2026-12-31T22:50:25Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,betmgm,Cincinnati Bengals,-11.0,-105.0,-105.0
+2026-12-31T22:50:25Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,pinnacle,Cincinnati Bengals,-11.5,104.0,-115.0
+2026-12-31T22:50:25Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T22:50:25Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-109.0
+2026-12-31T22:50:25Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:50:25Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:50:25Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:50:25Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:50:25Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-112.0,-105.0
+2026-12-31T22:50:25Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-101.0,-111.0
+2026-12-31T22:50:25Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,fanduel,New Orleans Pelicans,10.5,-105.0,-115.0
+2026-12-31T22:50:25Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,draftkings,New Orleans Pelicans,10.5,-106.0,-115.0
+2026-12-31T22:50:25Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,betmgm,New Orleans Pelicans,10.5,-105.0,-112.0
+2026-12-31T22:50:25Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,pinnacle,New Orleans Pelicans,10.5,101.0,-114.0
+2026-12-31T22:50:25Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,fanduel,Oklahoma City Thunder,-2.5,-108.0,-112.0
+2026-12-31T22:50:25Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,draftkings,Oklahoma City Thunder,-2.5,-106.0,-114.0
+2026-12-31T22:50:25Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,betmgm,Oklahoma City Thunder,-2.5,-105.0,-112.0
+2026-12-31T22:50:25Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,pinnacle,Oklahoma City Thunder,-2.5,-103.0,-107.0
+2026-12-31T22:50:25Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,3.5,-120.0,-102.0
+2026-12-31T22:50:25Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:50:25Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-110.0,-110.0
+2026-12-31T22:50:25Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-113.0,-103.0
+2026-12-31T22:50:25Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:50:25Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:50:25Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:50:25Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-104.0,-113.0
+2026-12-31T22:50:25Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:50:25Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:50:25Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-110.0,-110.0
+2026-12-31T22:50:25Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-116.0,-101.0
+2026-12-31T22:50:25Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:50:25Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-108.0,-112.0
+2026-12-31T22:50:25Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:50:25Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-110.0,-106.0
+2026-12-31T22:50:25Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,10.5,-119.0,-102.0
+2026-12-31T22:50:25Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:50:25Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T22:50:25Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-102.0,-115.0
+2026-12-31T22:50:25Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,fanduel,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:50:25Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,draftkings,Gonzaga Bulldogs,-32.5,-108.0,-112.0
+2026-12-31T22:50:25Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,betmgm,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:50:25Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,pinnacle,Gonzaga Bulldogs,-33.0,-102.0,-114.0
+2026-12-31T22:50:25Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,fanduel,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:50:25Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,draftkings,Wichita St Shockers,-9.5,-109.0,-111.0
+2026-12-31T22:50:25Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,betmgm,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:50:25Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,pinnacle,Wichita St Shockers,-9.0,-108.0,-108.0
+2026-12-31T22:52:25Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,draftkings,Cincinnati Bengals,-10.5,-113.0,-106.0
+2026-12-31T22:52:25Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,fanduel,Cincinnati Bengals,-10.5,-116.0,-104.0
+2026-12-31T22:52:25Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,betmgm,Cincinnati Bengals,-11.0,-105.0,-105.0
+2026-12-31T22:52:25Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,pinnacle,Cincinnati Bengals,-11.5,104.0,-115.0
+2026-12-31T22:52:25Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T22:52:25Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-109.0
+2026-12-31T22:52:25Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:52:25Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:52:25Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:52:25Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:52:25Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-112.0,-105.0
+2026-12-31T22:52:25Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-101.0,-111.0
+2026-12-31T22:52:25Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,fanduel,New Orleans Pelicans,10.5,-105.0,-115.0
+2026-12-31T22:52:25Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,draftkings,New Orleans Pelicans,10.5,-106.0,-115.0
+2026-12-31T22:52:25Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,betmgm,New Orleans Pelicans,10.5,-105.0,-112.0
+2026-12-31T22:52:25Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,pinnacle,New Orleans Pelicans,10.5,101.0,-114.0
+2026-12-31T22:52:25Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,fanduel,Oklahoma City Thunder,-2.5,-108.0,-112.0
+2026-12-31T22:52:25Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,draftkings,Oklahoma City Thunder,-2.5,-106.0,-114.0
+2026-12-31T22:52:25Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,betmgm,Oklahoma City Thunder,-2.5,-105.0,-115.0
+2026-12-31T22:52:25Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,pinnacle,Oklahoma City Thunder,-2.5,-103.0,-107.0
+2026-12-31T22:52:25Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,3.5,-120.0,-102.0
+2026-12-31T22:52:25Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:52:25Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-110.0,-110.0
+2026-12-31T22:52:25Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-113.0,-103.0
+2026-12-31T22:52:25Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:52:25Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:52:25Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:52:25Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-104.0,-113.0
+2026-12-31T22:52:25Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:52:25Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:52:25Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-110.0,-110.0
+2026-12-31T22:52:25Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-116.0,-101.0
+2026-12-31T22:52:25Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:52:25Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-108.0,-112.0
+2026-12-31T22:52:25Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:52:25Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-110.0,-106.0
+2026-12-31T22:52:25Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,10.5,-119.0,-102.0
+2026-12-31T22:52:25Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:52:25Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T22:52:25Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-102.0,-115.0
+2026-12-31T22:52:25Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,fanduel,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:52:25Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,draftkings,Gonzaga Bulldogs,-32.5,-108.0,-112.0
+2026-12-31T22:52:25Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,betmgm,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:52:25Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,pinnacle,Gonzaga Bulldogs,-33.0,-102.0,-114.0
+2026-12-31T22:52:25Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,fanduel,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:52:25Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,draftkings,Wichita St Shockers,-9.5,-109.0,-111.0
+2026-12-31T22:52:25Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,betmgm,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:52:25Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,pinnacle,Wichita St Shockers,-9.0,-108.0,-108.0
+2026-12-31T22:54:25Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,draftkings,Cincinnati Bengals,-10.5,-113.0,-106.0
+2026-12-31T22:54:25Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,fanduel,Cincinnati Bengals,-10.5,-116.0,-104.0
+2026-12-31T22:54:25Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,betmgm,Cincinnati Bengals,-11.0,-105.0,-105.0
+2026-12-31T22:54:25Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,pinnacle,Cincinnati Bengals,-11.5,104.0,-115.0
+2026-12-31T22:54:25Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T22:54:25Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-109.0
+2026-12-31T22:54:25Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:54:25Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:54:25Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:54:25Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:54:25Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-112.0,-105.0
+2026-12-31T22:54:25Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-101.0,-111.0
+2026-12-31T22:54:25Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,fanduel,New Orleans Pelicans,10.5,-105.0,-115.0
+2026-12-31T22:54:25Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,draftkings,New Orleans Pelicans,10.5,-106.0,-115.0
+2026-12-31T22:54:25Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,betmgm,New Orleans Pelicans,10.5,-105.0,-112.0
+2026-12-31T22:54:25Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,pinnacle,New Orleans Pelicans,10.5,101.0,-114.0
+2026-12-31T22:54:25Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,fanduel,Oklahoma City Thunder,-2.5,-108.0,-112.0
+2026-12-31T22:54:25Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,draftkings,Oklahoma City Thunder,-2.5,-106.0,-114.0
+2026-12-31T22:54:25Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,betmgm,Oklahoma City Thunder,-2.5,-105.0,-115.0
+2026-12-31T22:54:25Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,pinnacle,Oklahoma City Thunder,-2.5,-103.0,-107.0
+2026-12-31T22:54:25Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,3.5,-120.0,-102.0
+2026-12-31T22:54:25Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:54:25Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-105.0,-115.0
+2026-12-31T22:54:25Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-113.0,-103.0
+2026-12-31T22:54:25Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:54:25Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:54:25Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:54:25Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-104.0,-113.0
+2026-12-31T22:54:25Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:54:25Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:54:25Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-110.0,-110.0
+2026-12-31T22:54:25Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-116.0,-101.0
+2026-12-31T22:54:25Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:54:25Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-114.0,-107.0
+2026-12-31T22:54:25Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:54:25Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-110.0,-106.0
+2026-12-31T22:54:25Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,10.5,-119.0,-102.0
+2026-12-31T22:54:25Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:54:25Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T22:54:25Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-102.0,-115.0
+2026-12-31T22:54:25Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,fanduel,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:54:25Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,draftkings,Gonzaga Bulldogs,-32.5,-108.0,-112.0
+2026-12-31T22:54:25Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,betmgm,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:54:25Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,pinnacle,Gonzaga Bulldogs,-33.0,-102.0,-114.0
+2026-12-31T22:54:25Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,fanduel,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:54:25Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,draftkings,Wichita St Shockers,-9.5,-109.0,-111.0
+2026-12-31T22:54:25Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,betmgm,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:54:25Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,pinnacle,Wichita St Shockers,-9.0,-108.0,-108.0
+2026-12-31T22:56:26Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,draftkings,Cincinnati Bengals,-10.5,-113.0,-106.0
+2026-12-31T22:56:26Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,fanduel,Cincinnati Bengals,-10.5,-116.0,-104.0
+2026-12-31T22:56:26Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,betmgm,Cincinnati Bengals,-11.0,-105.0,-105.0
+2026-12-31T22:56:26Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,pinnacle,Cincinnati Bengals,-11.5,104.0,-115.0
+2026-12-31T22:56:26Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-108.0,-112.0
+2026-12-31T22:56:26Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-109.0
+2026-12-31T22:56:26Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:56:26Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:56:26Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:56:26Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:56:26Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:56:26Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-101.0,-111.0
+2026-12-31T22:56:26Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,fanduel,New Orleans Pelicans,10.5,-105.0,-115.0
+2026-12-31T22:56:26Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,draftkings,New Orleans Pelicans,10.5,-106.0,-115.0
+2026-12-31T22:56:26Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,betmgm,New Orleans Pelicans,10.5,-105.0,-112.0
+2026-12-31T22:56:26Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,pinnacle,New Orleans Pelicans,10.5,101.0,-114.0
+2026-12-31T22:56:26Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,fanduel,Oklahoma City Thunder,-2.5,-108.0,-112.0
+2026-12-31T22:56:26Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,draftkings,Oklahoma City Thunder,-2.5,-106.0,-114.0
+2026-12-31T22:56:26Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,betmgm,Oklahoma City Thunder,-2.5,-105.0,-115.0
+2026-12-31T22:56:26Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,pinnacle,Oklahoma City Thunder,-2.5,-103.0,-107.0
+2026-12-31T22:56:26Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,3.5,-114.0,-106.0
+2026-12-31T22:56:26Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:56:26Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-105.0,-115.0
+2026-12-31T22:56:26Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-113.0,-103.0
+2026-12-31T22:56:26Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:56:26Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:56:26Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:56:26Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-104.0,-113.0
+2026-12-31T22:56:26Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:56:26Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:56:26Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-110.0,-110.0
+2026-12-31T22:56:26Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-116.0,-101.0
+2026-12-31T22:56:26Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:56:26Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-114.0,-107.0
+2026-12-31T22:56:26Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:56:26Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-110.0,-106.0
+2026-12-31T22:56:26Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,10.5,-119.0,-102.0
+2026-12-31T22:56:26Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:56:26Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T22:56:26Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-102.0,-115.0
+2026-12-31T22:56:26Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,fanduel,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:56:26Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,draftkings,Gonzaga Bulldogs,-32.5,-108.0,-112.0
+2026-12-31T22:56:26Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,betmgm,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:56:26Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,pinnacle,Gonzaga Bulldogs,-33.0,-102.0,-114.0
+2026-12-31T22:56:26Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,fanduel,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:56:26Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,draftkings,Wichita St Shockers,-9.5,-109.0,-111.0
+2026-12-31T22:56:26Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,betmgm,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:56:26Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,pinnacle,Wichita St Shockers,-9.0,-108.0,-108.0
+2026-12-31T22:58:26Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,draftkings,Cincinnati Bengals,-10.5,-113.0,-106.0
+2026-12-31T22:58:26Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,fanduel,Cincinnati Bengals,-10.5,-116.0,-104.0
+2026-12-31T22:58:26Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,betmgm,Cincinnati Bengals,-11.0,-105.0,-105.0
+2026-12-31T22:58:26Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,pinnacle,Cincinnati Bengals,-11.5,104.0,-115.0
+2026-12-31T22:58:26Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-108.0,-112.0
+2026-12-31T22:58:26Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-109.0
+2026-12-31T22:58:26Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T22:58:26Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T22:58:26Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-110.0,-110.0
+2026-12-31T22:58:26Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T22:58:26Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T22:58:26Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-101.0,-111.0
+2026-12-31T22:58:26Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,fanduel,New Orleans Pelicans,10.5,-105.0,-115.0
+2026-12-31T22:58:26Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,draftkings,New Orleans Pelicans,10.5,-106.0,-115.0
+2026-12-31T22:58:26Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,betmgm,New Orleans Pelicans,10.5,-105.0,-112.0
+2026-12-31T22:58:26Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,pinnacle,New Orleans Pelicans,10.5,101.0,-114.0
+2026-12-31T22:58:26Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,fanduel,Oklahoma City Thunder,-2.5,-108.0,-112.0
+2026-12-31T22:58:26Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,draftkings,Oklahoma City Thunder,-2.5,-106.0,-114.0
+2026-12-31T22:58:26Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,betmgm,Oklahoma City Thunder,-2.5,-105.0,-115.0
+2026-12-31T22:58:26Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,pinnacle,Oklahoma City Thunder,-2.5,-103.0,-107.0
+2026-12-31T22:58:26Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,fanduel,Florida Atlantic Owls,3.5,-114.0,-106.0
+2026-12-31T22:58:26Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,draftkings,Florida Atlantic Owls,2.5,-107.0,-113.0
+2026-12-31T22:58:26Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,betmgm,Florida Atlantic Owls,2.5,-105.0,-115.0
+2026-12-31T22:58:26Z,basketball_ncaab,Charlotte 49ers @ Florida Atlantic Owls,2026-12-31T23:00:00Z,pinnacle,Florida Atlantic Owls,3.0,-113.0,-103.0
+2026-12-31T22:58:26Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,fanduel,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:58:26Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,draftkings,Kennesaw St Owls,1.5,-111.0,-109.0
+2026-12-31T22:58:26Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,betmgm,Kennesaw St Owls,1.5,-110.0,-110.0
+2026-12-31T22:58:26Z,basketball_ncaab,Western Kentucky Hilltoppers @ Kennesaw St Owls,2026-12-31T23:00:00Z,pinnacle,Kennesaw St Owls,1.0,-104.0,-113.0
+2026-12-31T22:58:26Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,fanduel,Long Beach St 49ers,10.5,-120.0,-102.0
+2026-12-31T22:58:26Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,draftkings,Long Beach St 49ers,9.5,-106.0,-114.0
+2026-12-31T22:58:26Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,betmgm,Long Beach St 49ers,9.5,-110.0,-110.0
+2026-12-31T22:58:26Z,basketball_ncaab,UC Irvine Anteaters @ Long Beach St 49ers,2026-12-31T23:00:00Z,pinnacle,Long Beach St 49ers,10.0,-116.0,-101.0
+2026-12-31T22:58:26Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,fanduel,Montana Grizzlies,-5.5,-105.0,-115.0
+2026-12-31T22:58:26Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,draftkings,Montana Grizzlies,-5.5,-114.0,-107.0
+2026-12-31T22:58:26Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,betmgm,Montana Grizzlies,-5.5,-110.0,-110.0
+2026-12-31T22:58:26Z,basketball_ncaab,N Colorado Bears @ Montana Grizzlies,2026-12-31T23:00:00Z,pinnacle,Montana Grizzlies,-5.5,-110.0,-106.0
+2026-12-31T22:58:26Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,10.5,-119.0,-102.0
+2026-12-31T22:58:26Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T22:58:26Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T22:58:26Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-102.0,-115.0
+2026-12-31T22:58:26Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,fanduel,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:58:26Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,draftkings,Gonzaga Bulldogs,-32.5,-108.0,-112.0
+2026-12-31T22:58:26Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,betmgm,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T22:58:26Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,pinnacle,Gonzaga Bulldogs,-33.0,-102.0,-114.0
+2026-12-31T22:58:26Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,fanduel,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:58:26Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,draftkings,Wichita St Shockers,-9.5,-109.0,-111.0
+2026-12-31T22:58:26Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,betmgm,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T22:58:26Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,pinnacle,Wichita St Shockers,-9.0,-108.0,-108.0
+2026-12-31T23:00:26Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,draftkings,Cincinnati Bengals,-10.5,-113.0,-106.0
+2026-12-31T23:00:26Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,fanduel,Cincinnati Bengals,-10.5,-116.0,-104.0
+2026-12-31T23:00:26Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,betmgm,Cincinnati Bengals,-11.0,-105.0,-105.0
+2026-12-31T23:00:26Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,pinnacle,Cincinnati Bengals,-11.5,104.0,-115.0
+2026-12-31T23:00:26Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-108.0,-112.0
+2026-12-31T23:00:26Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-109.0
+2026-12-31T23:00:26Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T23:00:26Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T23:00:26Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-110.0,-110.0
+2026-12-31T23:00:26Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T23:00:26Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T23:00:26Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-102.0,-110.0
+2026-12-31T23:00:26Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,fanduel,New Orleans Pelicans,10.5,-105.0,-115.0
+2026-12-31T23:00:26Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,draftkings,New Orleans Pelicans,10.5,-106.0,-115.0
+2026-12-31T23:00:26Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,betmgm,New Orleans Pelicans,10.5,-105.0,-112.0
+2026-12-31T23:00:26Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,pinnacle,New Orleans Pelicans,10.5,101.0,-114.0
+2026-12-31T23:00:26Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,fanduel,Oklahoma City Thunder,-2.5,-108.0,-112.0
+2026-12-31T23:00:26Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,draftkings,Oklahoma City Thunder,-2.5,-106.0,-114.0
+2026-12-31T23:00:26Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,betmgm,Oklahoma City Thunder,-2.5,-105.0,-115.0
+2026-12-31T23:00:26Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,pinnacle,Oklahoma City Thunder,-2.5,-103.0,-107.0
+2026-12-31T23:00:26Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,10.5,-119.0,-102.0
+2026-12-31T23:00:26Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T23:00:26Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T23:00:26Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-102.0,-115.0
+2026-12-31T23:00:26Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,fanduel,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T23:00:26Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,draftkings,Gonzaga Bulldogs,-32.5,-108.0,-112.0
+2026-12-31T23:00:26Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,betmgm,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T23:00:26Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,pinnacle,Gonzaga Bulldogs,-33.0,-102.0,-114.0
+2026-12-31T23:00:26Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,fanduel,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T23:00:26Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,draftkings,Wichita St Shockers,-9.5,-109.0,-111.0
+2026-12-31T23:00:26Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,betmgm,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T23:00:26Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,pinnacle,Wichita St Shockers,-9.0,-108.0,-108.0
+2026-12-31T23:00:26Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,fanduel,Southern Indiana Screaming Eagles,9.5,-120.0,-102.0
+2026-12-31T23:00:26Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,draftkings,Southern Indiana Screaming Eagles,8.5,-104.0,-116.0
+2026-12-31T23:00:26Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,betmgm,Southern Indiana Screaming Eagles,8.5,-105.0,-115.0
+2026-12-31T23:00:26Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,pinnacle,Southern Indiana Screaming Eagles,9.0,-111.0,-105.0
+2026-12-31T23:02:26Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,draftkings,Cincinnati Bengals,-10.5,-113.0,-106.0
+2026-12-31T23:02:26Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,fanduel,Cincinnati Bengals,-10.5,-116.0,-104.0
+2026-12-31T23:02:26Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,betmgm,Cincinnati Bengals,-11.0,-105.0,-105.0
+2026-12-31T23:02:26Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,pinnacle,Cincinnati Bengals,-11.5,104.0,-115.0
+2026-12-31T23:02:26Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T23:02:26Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-109.0
+2026-12-31T23:02:26Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T23:02:26Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T23:02:26Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-110.0,-110.0
+2026-12-31T23:02:26Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T23:02:26Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-112.0,-108.0
+2026-12-31T23:02:26Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-102.0,-110.0
+2026-12-31T23:02:26Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,fanduel,New Orleans Pelicans,10.5,-105.0,-115.0
+2026-12-31T23:02:26Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,draftkings,New Orleans Pelicans,10.5,-106.0,-115.0
+2026-12-31T23:02:26Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,betmgm,New Orleans Pelicans,10.5,-105.0,-112.0
+2026-12-31T23:02:26Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,pinnacle,New Orleans Pelicans,10.5,101.0,-114.0
+2026-12-31T23:02:26Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,fanduel,Oklahoma City Thunder,-2.5,-108.0,-112.0
+2026-12-31T23:02:26Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,draftkings,Oklahoma City Thunder,-2.5,-106.0,-114.0
+2026-12-31T23:02:26Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,betmgm,Oklahoma City Thunder,-2.5,-105.0,-115.0
+2026-12-31T23:02:26Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,pinnacle,Oklahoma City Thunder,-2.5,-103.0,-107.0
+2026-12-31T23:02:26Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,10.5,-119.0,-102.0
+2026-12-31T23:02:26Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T23:02:26Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T23:02:26Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-102.0,-115.0
+2026-12-31T23:02:26Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,fanduel,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T23:02:26Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,draftkings,Gonzaga Bulldogs,-32.5,-108.0,-112.0
+2026-12-31T23:02:26Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,betmgm,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T23:02:26Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,pinnacle,Gonzaga Bulldogs,-33.0,-102.0,-114.0
+2026-12-31T23:02:26Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,fanduel,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T23:02:26Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,draftkings,Wichita St Shockers,-9.5,-109.0,-111.0
+2026-12-31T23:02:26Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,betmgm,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T23:02:26Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,pinnacle,Wichita St Shockers,-9.0,-108.0,-108.0
+2026-12-31T23:02:26Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,fanduel,Southern Indiana Screaming Eagles,9.5,-120.0,-102.0
+2026-12-31T23:02:26Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,draftkings,Southern Indiana Screaming Eagles,8.5,-104.0,-116.0
+2026-12-31T23:02:26Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,betmgm,Southern Indiana Screaming Eagles,8.5,-105.0,-115.0
+2026-12-31T23:02:26Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,pinnacle,Southern Indiana Screaming Eagles,9.0,-111.0,-105.0
+2026-12-31T23:04:26Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,draftkings,Cincinnati Bengals,-10.5,-113.0,-106.0
+2026-12-31T23:04:26Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,fanduel,Cincinnati Bengals,-10.5,-116.0,-104.0
+2026-12-31T23:04:26Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,betmgm,Cincinnati Bengals,-11.0,-105.0,-105.0
+2026-12-31T23:04:26Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,pinnacle,Cincinnati Bengals,-11.5,104.0,-115.0
+2026-12-31T23:04:27Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T23:04:27Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-109.0
+2026-12-31T23:04:27Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T23:04:27Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T23:04:27Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-110.0,-110.0
+2026-12-31T23:04:27Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T23:04:27Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-110.0,-108.0
+2026-12-31T23:04:27Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-102.0,-110.0
+2026-12-31T23:04:27Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,fanduel,New Orleans Pelicans,10.5,-115.0,-105.0
+2026-12-31T23:04:27Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,draftkings,New Orleans Pelicans,10.5,-106.0,-115.0
+2026-12-31T23:04:27Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,betmgm,New Orleans Pelicans,10.5,-105.0,-112.0
+2026-12-31T23:04:27Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,pinnacle,New Orleans Pelicans,10.5,101.0,-114.0
+2026-12-31T23:04:27Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,fanduel,Oklahoma City Thunder,-2.5,-108.0,-112.0
+2026-12-31T23:04:27Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,draftkings,Oklahoma City Thunder,-2.5,-106.0,-114.0
+2026-12-31T23:04:27Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,betmgm,Oklahoma City Thunder,-2.5,-105.0,-115.0
+2026-12-31T23:04:27Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,pinnacle,Oklahoma City Thunder,-2.5,-103.0,-107.0
+2026-12-31T23:04:27Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,10.5,-119.0,-102.0
+2026-12-31T23:04:27Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T23:04:27Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T23:04:27Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-102.0,-115.0
+2026-12-31T23:04:27Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,fanduel,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T23:04:27Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,draftkings,Gonzaga Bulldogs,-32.5,-108.0,-112.0
+2026-12-31T23:04:27Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,betmgm,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T23:04:27Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,pinnacle,Gonzaga Bulldogs,-33.0,-102.0,-114.0
+2026-12-31T23:04:27Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,fanduel,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T23:04:27Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,draftkings,Wichita St Shockers,-9.5,-109.0,-111.0
+2026-12-31T23:04:27Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,betmgm,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T23:04:27Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,pinnacle,Wichita St Shockers,-9.0,-108.0,-108.0
+2026-12-31T23:04:27Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,fanduel,Southern Indiana Screaming Eagles,9.5,-120.0,-102.0
+2026-12-31T23:04:27Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,draftkings,Southern Indiana Screaming Eagles,8.5,-104.0,-116.0
+2026-12-31T23:04:27Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,betmgm,Southern Indiana Screaming Eagles,8.5,-105.0,-115.0
+2026-12-31T23:04:27Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,pinnacle,Southern Indiana Screaming Eagles,9.0,-111.0,-105.0
+2026-12-31T23:06:27Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,draftkings,Cincinnati Bengals,-10.5,-113.0,-106.0
+2026-12-31T23:06:27Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,fanduel,Cincinnati Bengals,-10.5,-116.0,-104.0
+2026-12-31T23:06:27Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,betmgm,Cincinnati Bengals,-11.0,-105.0,-105.0
+2026-12-31T23:06:27Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,pinnacle,Cincinnati Bengals,-11.5,104.0,-115.0
+2026-12-31T23:06:27Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T23:06:27Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-109.0
+2026-12-31T23:06:27Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T23:06:27Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T23:06:27Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-110.0,-110.0
+2026-12-31T23:06:27Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T23:06:27Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-112.0,-105.0
+2026-12-31T23:06:27Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-102.0,-110.0
+2026-12-31T23:06:27Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,fanduel,New Orleans Pelicans,10.5,-115.0,-105.0
+2026-12-31T23:06:27Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,draftkings,New Orleans Pelicans,10.5,-112.0,-108.0
+2026-12-31T23:06:27Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,betmgm,New Orleans Pelicans,10.5,-108.0,-110.0
+2026-12-31T23:06:27Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,pinnacle,New Orleans Pelicans,10.5,101.0,-114.0
+2026-12-31T23:06:27Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,fanduel,Oklahoma City Thunder,-2.5,-108.0,-112.0
+2026-12-31T23:06:27Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,draftkings,Oklahoma City Thunder,-2.5,-106.0,-114.0
+2026-12-31T23:06:27Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,betmgm,Oklahoma City Thunder,-2.5,-105.0,-115.0
+2026-12-31T23:06:27Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,pinnacle,Oklahoma City Thunder,-2.5,-103.0,-107.0
+2026-12-31T23:06:27Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,10.5,-119.0,-102.0
+2026-12-31T23:06:27Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T23:06:27Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T23:06:27Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-102.0,-115.0
+2026-12-31T23:06:27Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,fanduel,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T23:06:27Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,draftkings,Gonzaga Bulldogs,-32.5,-108.0,-112.0
+2026-12-31T23:06:27Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,betmgm,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T23:06:27Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,pinnacle,Gonzaga Bulldogs,-33.0,-102.0,-114.0
+2026-12-31T23:06:27Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,fanduel,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T23:06:27Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,draftkings,Wichita St Shockers,-9.5,-109.0,-111.0
+2026-12-31T23:06:27Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,betmgm,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T23:06:27Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,pinnacle,Wichita St Shockers,-9.0,-108.0,-108.0
+2026-12-31T23:06:27Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,fanduel,Southern Indiana Screaming Eagles,9.5,-120.0,-102.0
+2026-12-31T23:06:27Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,draftkings,Southern Indiana Screaming Eagles,8.5,-104.0,-116.0
+2026-12-31T23:06:27Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,betmgm,Southern Indiana Screaming Eagles,8.5,-105.0,-115.0
+2026-12-31T23:06:27Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,pinnacle,Southern Indiana Screaming Eagles,9.0,-111.0,-105.0
+2026-12-31T23:08:27Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,draftkings,Cincinnati Bengals,-10.5,-113.0,-106.0
+2026-12-31T23:08:27Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,fanduel,Cincinnati Bengals,-10.5,-116.0,-104.0
+2026-12-31T23:08:27Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,betmgm,Cincinnati Bengals,-11.0,-105.0,-105.0
+2026-12-31T23:08:27Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,pinnacle,Cincinnati Bengals,-11.5,104.0,-115.0
+2026-12-31T23:08:27Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T23:08:27Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-109.0
+2026-12-31T23:08:27Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T23:08:27Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T23:08:27Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,fanduel,Sacramento Kings,5.5,-110.0,-110.0
+2026-12-31T23:08:27Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T23:08:27Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,betmgm,Sacramento Kings,5.5,-115.0,-105.0
+2026-12-31T23:08:27Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:10:00Z,pinnacle,Sacramento Kings,5.0,-102.0,-110.0
+2026-12-31T23:08:27Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,fanduel,New Orleans Pelicans,10.5,-115.0,-105.0
+2026-12-31T23:08:27Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,draftkings,New Orleans Pelicans,10.5,-112.0,-108.0
+2026-12-31T23:08:27Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,betmgm,New Orleans Pelicans,10.5,-110.0,-108.0
+2026-12-31T23:08:27Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,pinnacle,New Orleans Pelicans,10.5,101.0,-114.0
+2026-12-31T23:08:27Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,fanduel,Oklahoma City Thunder,-2.5,-108.0,-112.0
+2026-12-31T23:08:27Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,draftkings,Oklahoma City Thunder,-2.5,-106.0,-114.0
+2026-12-31T23:08:27Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,betmgm,Oklahoma City Thunder,-2.5,-105.0,-115.0
+2026-12-31T23:08:27Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,pinnacle,Oklahoma City Thunder,-2.5,-103.0,-107.0
+2026-12-31T23:08:27Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,10.5,-119.0,-102.0
+2026-12-31T23:08:27Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,9.5,-110.0,-110.0
+2026-12-31T23:08:27Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T23:08:27Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-102.0,-115.0
+2026-12-31T23:08:27Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,fanduel,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T23:08:27Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,draftkings,Gonzaga Bulldogs,-32.5,-108.0,-112.0
+2026-12-31T23:08:27Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,betmgm,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T23:08:27Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,pinnacle,Gonzaga Bulldogs,-33.0,-102.0,-114.0
+2026-12-31T23:08:27Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,fanduel,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T23:08:27Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,draftkings,Wichita St Shockers,-9.5,-109.0,-111.0
+2026-12-31T23:08:27Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,betmgm,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T23:08:27Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,pinnacle,Wichita St Shockers,-9.0,-108.0,-108.0
+2026-12-31T23:08:27Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,fanduel,Southern Indiana Screaming Eagles,9.5,-120.0,-102.0
+2026-12-31T23:08:27Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,draftkings,Southern Indiana Screaming Eagles,8.5,-104.0,-116.0
+2026-12-31T23:08:27Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,betmgm,Southern Indiana Screaming Eagles,8.5,-105.0,-115.0
+2026-12-31T23:08:27Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,pinnacle,Southern Indiana Screaming Eagles,9.0,-111.0,-105.0
+2026-12-31T23:10:27Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,draftkings,Cincinnati Bengals,-10.5,-113.0,-106.0
+2026-12-31T23:10:27Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,fanduel,Cincinnati Bengals,-10.5,-116.0,-104.0
+2026-12-31T23:10:27Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,betmgm,Cincinnati Bengals,-11.0,-105.0,-105.0
+2026-12-31T23:10:27Z,americanfootball_nfl,Baltimore Ravens @ Cincinnati Bengals,2027-01-01T01:16:00Z,pinnacle,Cincinnati Bengals,-11.5,104.0,-115.0
+2026-12-31T23:10:27Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,fanduel,Missouri Tigers,-3.5,-110.0,-110.0
+2026-12-31T23:10:27Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,pinnacle,Missouri Tigers,-3.5,-103.0,-109.0
+2026-12-31T23:10:27Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,draftkings,Missouri Tigers,-3.5,-105.0,-115.0
+2026-12-31T23:10:27Z,americanfootball_ncaaf,Baylor Bears @ Missouri Tigers,2027-01-01T00:30:00Z,betmgm,Missouri Tigers,-3.5,-105.0,-112.0
+2026-12-31T23:10:27Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:11:00Z,fanduel,Sacramento Kings,5.5,-110.0,-110.0
+2026-12-31T23:10:27Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:11:00Z,draftkings,Sacramento Kings,5.5,-114.0,-106.0
+2026-12-31T23:10:27Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:11:00Z,betmgm,Sacramento Kings,5.5,-112.0,-105.0
+2026-12-31T23:10:27Z,basketball_nba,Brooklyn Nets @ Sacramento Kings,2026-12-31T23:11:00Z,pinnacle,Sacramento Kings,5.0,-102.0,-110.0
+2026-12-31T23:10:27Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,fanduel,New Orleans Pelicans,10.5,-115.0,-105.0
+2026-12-31T23:10:27Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,draftkings,New Orleans Pelicans,10.5,-112.0,-108.0
+2026-12-31T23:10:27Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,betmgm,New Orleans Pelicans,10.5,-112.0,-105.0
+2026-12-31T23:10:27Z,basketball_nba,Los Angeles Lakers @ New Orleans Pelicans,2027-01-01T01:10:00Z,pinnacle,New Orleans Pelicans,10.5,101.0,-114.0
+2026-12-31T23:10:27Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,fanduel,Oklahoma City Thunder,-2.5,-108.0,-112.0
+2026-12-31T23:10:27Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,draftkings,Oklahoma City Thunder,-2.5,-106.0,-114.0
+2026-12-31T23:10:27Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,betmgm,Oklahoma City Thunder,-2.5,-105.0,-115.0
+2026-12-31T23:10:27Z,basketball_nba,Miami Heat @ Oklahoma City Thunder,2027-01-01T01:10:00Z,pinnacle,Oklahoma City Thunder,-2.5,-103.0,-107.0
+2026-12-31T23:10:27Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,draftkings,Butler Bulldogs,10.5,-119.0,-102.0
+2026-12-31T23:10:27Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,fanduel,Butler Bulldogs,10.5,-120.0,-102.0
+2026-12-31T23:10:27Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,betmgm,Butler Bulldogs,9.5,-105.0,-115.0
+2026-12-31T23:10:27Z,basketball_ncaab,UConn Huskies @ Butler Bulldogs,2027-01-01T00:00:00Z,pinnacle,Butler Bulldogs,9.5,-102.0,-115.0
+2026-12-31T23:10:27Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,fanduel,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T23:10:27Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,draftkings,Gonzaga Bulldogs,-32.5,-108.0,-112.0
+2026-12-31T23:10:27Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,betmgm,Gonzaga Bulldogs,-32.5,-110.0,-110.0
+2026-12-31T23:10:27Z,basketball_ncaab,Cornell Big Red @ Gonzaga Bulldogs,2027-01-01T01:00:00Z,pinnacle,Gonzaga Bulldogs,-33.0,-102.0,-114.0
+2026-12-31T23:10:27Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,fanduel,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T23:10:27Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,draftkings,Wichita St Shockers,-9.5,-109.0,-111.0
+2026-12-31T23:10:27Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,betmgm,Wichita St Shockers,-9.5,-110.0,-110.0
+2026-12-31T23:10:27Z,basketball_ncaab,North Texas Mean Green @ Wichita St Shockers,2027-01-01T01:00:00Z,pinnacle,Wichita St Shockers,-9.0,-108.0,-108.0
+2026-12-31T23:10:27Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,fanduel,Southern Indiana Screaming Eagles,9.5,-120.0,-102.0
+2026-12-31T23:10:27Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,draftkings,Southern Indiana Screaming Eagles,8.5,-104.0,-116.0
+2026-12-31T23:10:27Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,betmgm,Southern Indiana Screaming Eagles,8.5,-105.0,-115.0
+2026-12-31T23:10:27Z,basketball_ncaab,Tennessee St Tigers @ Southern Indiana Screaming Eagles,2027-01-01T01:30:00Z,pinnacle,Southern Indiana Screaming Eagles,9.0,-111.0,-105.0
