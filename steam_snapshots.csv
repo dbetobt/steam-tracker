@@ -53359,3 +53359,1451 @@ timestamp,sport,game_id,commence_time,book,home_team,point,price,opp_price
 2027-01-01T22:07:54Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
 2027-01-01T22:07:54Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
 2027-01-01T22:07:54Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T22:26:23Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:26:23Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:26:23Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-105.0
+2027-01-01T22:26:23Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T22:26:23Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T22:26:23Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-112.0,-108.0
+2027-01-01T22:26:23Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T22:26:23Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-104.0,-108.0
+2027-01-01T22:26:24Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T22:26:24Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T22:26:24Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T22:26:24Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T22:28:24Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:28:24Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:28:24Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-105.0
+2027-01-01T22:28:24Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T22:28:24Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T22:28:24Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-112.0,-108.0
+2027-01-01T22:28:24Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T22:28:24Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-104.0,-108.0
+2027-01-01T22:28:24Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T22:28:24Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T22:28:24Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T22:28:24Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T22:30:25Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:30:25Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:30:25Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:30:25Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T22:30:25Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T22:30:25Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-112.0,-108.0
+2027-01-01T22:30:25Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T22:30:25Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-104.0,-108.0
+2027-01-01T22:30:25Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T22:30:25Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T22:30:25Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T22:30:25Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T22:32:25Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:32:25Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:32:25Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:32:25Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T22:32:25Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T22:32:25Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-112.0,-108.0
+2027-01-01T22:32:25Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T22:32:25Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-104.0,-108.0
+2027-01-01T22:32:25Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T22:32:25Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T22:32:25Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T22:32:25Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T22:34:26Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:34:26Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:34:26Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:34:26Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T22:34:26Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T22:34:26Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-112.0,-108.0
+2027-01-01T22:34:26Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T22:34:26Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-104.0,-108.0
+2027-01-01T22:34:26Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T22:34:26Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T22:34:26Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T22:34:26Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T22:36:26Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:36:26Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:36:26Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:36:26Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T22:36:26Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T22:36:26Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-112.0,-108.0
+2027-01-01T22:36:26Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T22:36:26Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-104.0,-108.0
+2027-01-01T22:36:26Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T22:36:26Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T22:36:26Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T22:36:26Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T22:38:27Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:38:27Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:38:27Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:38:27Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T22:38:27Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T22:38:27Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-112.0,-108.0
+2027-01-01T22:38:27Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T22:38:27Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-107.0,-105.0
+2027-01-01T22:38:27Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T22:38:27Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T22:38:27Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T22:38:27Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T22:40:27Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:40:27Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:40:27Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:40:27Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T22:40:27Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T22:40:27Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-112.0,-108.0
+2027-01-01T22:40:27Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T22:40:27Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-107.0,-105.0
+2027-01-01T22:40:27Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T22:40:27Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T22:40:27Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-01T22:40:27Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T22:40:27Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T22:40:27Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T22:40:27Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T22:40:27Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T22:42:28Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:42:28Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:42:28Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:42:28Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T22:42:28Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T22:42:28Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-112.0,-108.0
+2027-01-01T22:42:28Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T22:42:28Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-107.0,-105.0
+2027-01-01T22:42:28Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T22:42:28Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T22:42:28Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-01T22:42:28Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T22:42:28Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T22:42:28Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T22:42:28Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T22:42:28Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T22:44:28Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:44:28Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:44:28Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:44:28Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T22:44:28Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T22:44:28Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-112.0,-108.0
+2027-01-01T22:44:28Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T22:44:28Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-107.0,-105.0
+2027-01-01T22:44:28Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T22:44:28Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T22:44:28Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-01T22:44:28Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T22:44:29Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T22:44:29Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T22:44:29Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T22:44:29Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T22:46:29Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:46:29Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:46:29Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:46:29Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T22:46:29Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T22:46:29Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-112.0,-108.0
+2027-01-01T22:46:29Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T22:46:29Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-107.0,-105.0
+2027-01-01T22:46:29Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T22:46:29Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T22:46:29Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-01T22:46:29Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T22:46:29Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T22:46:29Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T22:46:29Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T22:46:29Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T22:48:30Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:48:30Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:48:30Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:48:30Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T22:48:30Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T22:48:30Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-114.0,-106.0
+2027-01-01T22:48:30Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T22:48:30Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-107.0,-105.0
+2027-01-01T22:48:30Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T22:48:30Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T22:48:30Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-01T22:48:30Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T22:48:30Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T22:48:30Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T22:48:30Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T22:48:30Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T22:50:30Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:50:30Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:50:30Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:50:30Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T22:50:30Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T22:50:30Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-114.0,-106.0
+2027-01-01T22:50:30Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-112.0,-105.0
+2027-01-01T22:50:30Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-107.0,-105.0
+2027-01-01T22:50:30Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T22:50:30Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T22:50:30Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-01T22:50:30Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T22:50:30Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T22:50:30Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T22:50:30Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T22:50:30Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T22:52:31Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:52:31Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:52:31Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:52:31Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T22:52:31Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T22:52:31Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-114.0,-106.0
+2027-01-01T22:52:31Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T22:52:31Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-112.0,-101.0
+2027-01-01T22:52:31Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T22:52:31Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T22:52:31Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-01T22:52:31Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T22:52:31Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T22:52:31Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T22:52:31Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T22:52:31Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T22:54:31Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:54:31Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:54:31Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-105.0
+2027-01-01T22:54:31Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T22:54:31Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T22:54:31Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-114.0,-106.0
+2027-01-01T22:54:31Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-112.0,-105.0
+2027-01-01T22:54:31Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-112.0,-101.0
+2027-01-01T22:54:31Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T22:54:31Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T22:54:31Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-01T22:54:31Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T22:54:31Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T22:54:31Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T22:54:31Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T22:54:31Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T22:56:32Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:56:32Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:56:32Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-01T22:56:32Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T22:56:32Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T22:56:32Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-114.0,-106.0
+2027-01-01T22:56:32Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T22:56:32Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-112.0,-101.0
+2027-01-01T22:56:32Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T22:56:32Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T22:56:32Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-01T22:56:32Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T22:56:32Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T22:56:32Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T22:56:32Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T22:56:32Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T22:58:33Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:58:33Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T22:58:33Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-01T22:58:33Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T22:58:33Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T22:58:33Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-114.0,-106.0
+2027-01-01T22:58:33Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T22:58:33Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-112.0,-101.0
+2027-01-01T22:58:33Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T22:58:33Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T22:58:33Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-01T22:58:33Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T22:58:33Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T22:58:33Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T22:58:33Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T22:58:33Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T23:00:33Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:00:33Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:00:33Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-01T23:00:33Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T23:00:33Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:00:33Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-114.0,-106.0
+2027-01-01T23:00:33Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T23:00:33Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-112.0,-101.0
+2027-01-01T23:00:33Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T23:00:33Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T23:00:33Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-01T23:00:33Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T23:00:33Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:00:33Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:00:33Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:00:33Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T23:02:34Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:02:34Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:02:34Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-01T23:02:34Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T23:02:34Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:02:34Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-114.0,-106.0
+2027-01-01T23:02:34Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T23:02:34Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-112.0,-101.0
+2027-01-01T23:02:34Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,12.5,-114.0,-106.0
+2027-01-01T23:02:34Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-105.0,-116.0
+2027-01-01T23:02:34Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-01T23:02:34Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T23:02:34Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:02:34Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:02:34Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:02:34Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T23:04:34Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:04:34Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:04:34Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-01T23:04:34Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T23:04:34Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:04:34Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-114.0,-106.0
+2027-01-01T23:04:34Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T23:04:34Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-112.0,-101.0
+2027-01-01T23:04:34Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,12.5,-114.0,-106.0
+2027-01-01T23:04:34Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-104.0,-116.0
+2027-01-01T23:04:34Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-01T23:04:34Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T23:04:34Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:04:34Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:04:34Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:04:34Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T23:06:35Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:06:35Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:06:35Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-01T23:06:35Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T23:06:35Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:06:35Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-114.0,-106.0
+2027-01-01T23:06:35Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T23:06:35Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-112.0,-101.0
+2027-01-01T23:06:35Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,12.5,-114.0,-106.0
+2027-01-01T23:06:35Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T23:06:35Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-01T23:06:35Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T23:06:35Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:06:35Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:06:35Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:06:35Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T23:08:35Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:08:35Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:08:35Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-01T23:08:35Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T23:08:35Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:08:35Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-114.0,-106.0
+2027-01-01T23:08:35Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T23:08:35Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-101.0,-109.0
+2027-01-01T23:08:35Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,12.5,-114.0,-106.0
+2027-01-01T23:08:35Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T23:08:35Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-108.0,-110.0
+2027-01-01T23:08:35Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T23:08:35Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:08:35Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:08:35Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:08:35Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T23:10:36Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:10:36Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:10:36Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-01T23:10:36Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T23:10:36Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:10:36Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:10:36Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T23:10:36Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-101.0,-109.0
+2027-01-01T23:10:36Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,12.5,-115.0,-105.0
+2027-01-01T23:10:36Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T23:10:36Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-01T23:10:36Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T23:10:36Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:10:36Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:10:36Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-105.0,-112.0
+2027-01-01T23:10:36Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:10:36Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:10:36Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:10:36Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:10:36Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T23:12:36Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:12:36Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:12:36Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-01T23:12:36Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T23:12:36Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:12:36Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:12:36Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T23:12:36Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-101.0,-109.0
+2027-01-01T23:12:36Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,12.5,-115.0,-105.0
+2027-01-01T23:12:36Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T23:12:36Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-01T23:12:36Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T23:12:36Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:12:36Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:12:36Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-105.0,-112.0
+2027-01-01T23:12:36Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:12:37Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:12:37Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:12:37Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:12:37Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T23:14:37Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:14:37Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:14:37Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-01T23:14:37Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T23:14:37Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:14:37Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:14:37Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T23:14:37Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-101.0,-109.0
+2027-01-01T23:14:37Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,12.5,-115.0,-105.0
+2027-01-01T23:14:37Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T23:14:37Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-01T23:14:37Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T23:14:37Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:14:37Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:14:37Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-105.0,-112.0
+2027-01-01T23:14:37Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:14:37Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:14:37Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:14:37Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:14:37Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T23:16:38Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:16:38Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:16:38Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-01T23:16:38Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T23:16:38Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:16:38Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:16:38Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T23:16:38Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-101.0,-109.0
+2027-01-01T23:16:38Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,12.5,-115.0,-105.0
+2027-01-01T23:16:38Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T23:16:38Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-01T23:16:38Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T23:16:38Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:16:38Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:16:38Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-105.0,-112.0
+2027-01-01T23:16:38Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:16:38Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:16:38Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:16:38Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:16:38Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T23:18:38Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:18:38Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:18:38Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-01T23:18:38Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T23:18:38Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:18:38Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:18:38Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T23:18:38Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-101.0,-109.0
+2027-01-01T23:18:38Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,12.5,-115.0,-105.0
+2027-01-01T23:18:38Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T23:18:38Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-01T23:18:38Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T23:18:38Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:18:38Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:18:38Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-105.0,-115.0
+2027-01-01T23:18:38Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:18:38Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:18:38Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:18:38Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:18:38Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T23:20:39Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:20:39Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:20:39Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-01T23:20:39Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-109.0,-101.0
+2027-01-01T23:20:39Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:20:39Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:20:39Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T23:20:39Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-101.0,-109.0
+2027-01-01T23:20:39Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,12.5,-115.0,-105.0
+2027-01-01T23:20:39Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T23:20:39Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T23:20:39Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T23:20:39Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:20:39Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:20:39Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-01T23:20:39Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:20:39Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:20:39Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:20:39Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:20:39Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T23:22:39Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:22:39Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:22:39Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-01T23:22:39Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-01T23:22:39Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:22:39Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:22:39Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T23:22:39Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-01T23:22:39Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,12.5,-115.0,-105.0
+2027-01-01T23:22:39Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T23:22:39Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T23:22:39Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T23:22:39Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:22:39Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:22:39Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-01T23:22:39Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:22:40Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:22:40Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:22:40Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:22:40Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T23:24:40Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:24:40Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:24:40Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-01T23:24:40Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-01T23:24:40Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:24:40Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:24:40Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T23:24:40Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-01T23:24:40Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,12.5,-115.0,-105.0
+2027-01-01T23:24:40Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T23:24:40Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T23:24:40Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T23:24:40Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:24:40Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:24:40Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-01T23:24:40Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:24:40Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:24:40Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:24:40Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:24:40Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-116.0
+2027-01-01T23:26:41Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:26:41Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:26:41Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-01T23:26:41Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-01T23:26:41Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:26:41Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:26:41Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T23:26:41Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-01T23:26:41Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,12.5,-115.0,-105.0
+2027-01-01T23:26:41Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T23:26:41Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T23:26:41Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T23:26:41Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:26:41Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:26:41Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-01T23:26:41Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:26:41Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:26:41Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:26:41Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:26:41Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-115.0
+2027-01-01T23:28:41Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:28:41Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:28:41Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-01T23:28:41Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-01T23:28:41Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:28:41Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:28:41Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T23:28:41Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-01T23:28:41Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,12.5,-115.0,-105.0
+2027-01-01T23:28:41Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T23:28:41Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T23:28:41Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T23:28:41Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:28:41Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:28:41Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-01T23:28:41Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:28:41Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:28:41Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:28:41Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:28:41Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-115.0
+2027-01-01T23:30:42Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:30:42Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:30:42Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-01T23:30:42Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-01T23:30:42Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:30:42Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:30:42Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-01T23:30:42Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-01T23:30:42Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,12.5,-115.0,-105.0
+2027-01-01T23:30:42Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T23:30:42Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T23:30:42Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T23:30:42Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:30:42Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:30:42Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-01T23:30:42Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:30:42Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:30:42Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:30:42Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:30:42Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-115.0
+2027-01-01T23:32:42Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:32:42Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:32:42Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-01T23:32:42Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-01T23:32:42Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:32:42Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:32:42Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-110.0
+2027-01-01T23:32:42Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-01T23:32:42Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-01T23:32:42Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-01T23:32:42Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T23:32:42Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T23:32:42Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:32:42Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:32:42Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-01T23:32:42Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:32:43Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:32:43Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:32:43Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:32:43Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-115.0
+2027-01-01T23:34:43Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:34:43Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:34:43Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-01T23:34:43Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-01T23:34:43Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:34:43Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:34:43Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-110.0
+2027-01-01T23:34:43Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-01T23:34:43Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-01T23:34:43Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-115.0,-105.0
+2027-01-01T23:34:43Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-112.0,-105.0
+2027-01-01T23:34:43Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T23:34:43Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:34:43Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:34:43Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-01T23:34:43Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:34:43Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:34:43Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:34:43Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:34:43Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-115.0
+2027-01-01T23:36:44Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:36:44Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:36:44Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-01T23:36:44Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-01T23:36:44Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:36:44Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:36:44Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-110.0
+2027-01-01T23:36:44Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-01T23:36:44Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-01T23:36:44Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-115.0,-105.0
+2027-01-01T23:36:44Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-112.0,-105.0
+2027-01-01T23:36:44Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-01T23:36:44Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:36:44Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:36:44Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-01T23:36:44Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:36:44Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:36:44Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:36:44Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:36:44Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-115.0
+2027-01-01T23:38:44Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:38:44Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:38:44Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-01T23:38:44Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-01T23:38:44Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:38:44Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:38:44Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-110.0
+2027-01-01T23:38:44Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-01T23:38:44Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-01T23:38:44Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-115.0,-105.0
+2027-01-01T23:38:44Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-110.0,-108.0
+2027-01-01T23:38:44Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-112.0,100.0
+2027-01-01T23:38:44Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:38:44Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:38:44Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-01T23:38:44Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:38:44Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:38:44Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:38:44Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:38:44Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-115.0
+2027-01-01T23:40:45Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:40:45Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:40:45Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-01T23:40:45Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-01T23:40:45Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:40:45Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:40:45Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-110.0
+2027-01-01T23:40:45Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-01T23:40:45Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-01T23:40:45Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-115.0,-105.0
+2027-01-01T23:40:45Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-110.0,-108.0
+2027-01-01T23:40:45Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-112.0,100.0
+2027-01-01T23:40:45Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:40:45Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:40:45Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-01T23:40:45Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:40:45Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:40:45Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:40:45Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:40:45Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-115.0
+2027-01-01T23:42:45Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:42:45Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:42:45Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-105.0
+2027-01-01T23:42:45Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-01T23:42:45Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:42:45Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:42:45Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-110.0
+2027-01-01T23:42:45Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-01T23:42:45Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-01T23:42:45Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-01T23:42:45Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-01T23:42:45Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-112.0,100.0
+2027-01-01T23:42:45Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:42:45Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:42:45Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-01T23:42:45Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:42:46Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:42:46Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:42:46Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:42:46Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-115.0
+2027-01-01T23:44:46Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:44:46Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:44:46Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-105.0
+2027-01-01T23:44:46Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-01T23:44:46Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:44:46Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:44:46Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-110.0
+2027-01-01T23:44:46Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-01T23:44:46Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-01T23:44:46Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-01T23:44:46Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T23:44:46Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-112.0,100.0
+2027-01-01T23:44:46Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:44:46Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:44:46Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-01T23:44:46Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:44:46Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:44:46Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:44:46Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:44:46Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-115.0
+2027-01-01T23:46:47Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:46:47Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:46:47Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-105.0
+2027-01-01T23:46:47Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-01T23:46:47Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:46:47Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:46:47Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-110.0
+2027-01-01T23:46:47Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-01T23:46:47Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-01T23:46:47Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-01T23:46:47Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-108.0,-110.0
+2027-01-01T23:46:47Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-112.0,100.0
+2027-01-01T23:46:47Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:46:47Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:46:47Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-01T23:46:47Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:46:47Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-110.0,-110.0
+2027-01-01T23:46:47Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:46:47Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:46:47Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-115.0
+2027-01-01T23:48:47Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:48:47Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:48:47Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-105.0
+2027-01-01T23:48:47Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-01T23:48:47Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:48:47Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:48:47Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-110.0
+2027-01-01T23:48:47Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-01T23:48:47Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-01T23:48:47Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-01T23:48:47Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T23:48:47Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-112.0,100.0
+2027-01-01T23:48:47Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:48:47Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:48:47Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-01T23:48:47Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:48:47Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:48:47Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:48:47Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:48:47Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-115.0
+2027-01-01T23:50:48Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:50:48Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:50:48Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-105.0
+2027-01-01T23:50:48Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-01T23:50:48Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:50:48Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:50:48Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-110.0
+2027-01-01T23:50:48Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-01T23:50:48Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-01T23:50:48Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-01T23:50:48Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T23:50:48Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-112.0,100.0
+2027-01-01T23:50:48Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:50:48Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:50:48Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-01T23:50:48Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:50:48Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:50:48Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:50:48Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:50:48Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-115.0
+2027-01-01T23:52:49Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:52:49Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:52:49Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-105.0
+2027-01-01T23:52:49Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-01T23:52:49Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:52:49Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:52:49Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-110.0
+2027-01-01T23:52:49Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-01T23:52:49Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-01T23:52:49Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-01T23:52:49Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T23:52:49Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-103.0,-109.0
+2027-01-01T23:52:49Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:52:49Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:52:49Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-01T23:52:49Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:52:49Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:52:49Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:52:49Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:52:49Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-115.0
+2027-01-01T23:54:49Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:54:49Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:54:49Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-105.0
+2027-01-01T23:54:49Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-01T23:54:49Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:54:49Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:54:49Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-110.0
+2027-01-01T23:54:49Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-01T23:54:49Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-01T23:54:49Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-01T23:54:49Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T23:54:49Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-103.0,-109.0
+2027-01-01T23:54:49Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:54:49Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:54:49Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-01T23:54:49Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:54:50Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:54:50Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:54:50Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:54:50Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-101.0,-115.0
+2027-01-01T23:56:50Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:56:50Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:56:50Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-105.0
+2027-01-01T23:56:50Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-01T23:56:50Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:56:50Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:56:50Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-110.0
+2027-01-01T23:56:50Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-01T23:56:50Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-01T23:56:50Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-01T23:56:50Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T23:56:50Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-103.0,-109.0
+2027-01-01T23:56:50Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:56:50Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:56:50Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-01T23:56:50Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:56:50Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:56:50Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:56:50Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:56:50Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-102.0,-114.0
+2027-01-01T23:58:51Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:58:51Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-01T23:58:51Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-105.0
+2027-01-01T23:58:51Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-01T23:58:51Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-01T23:58:51Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-01T23:58:51Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-110.0
+2027-01-01T23:58:51Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-01T23:58:51Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-01T23:58:51Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-01T23:58:51Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-01T23:58:51Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-103.0,-109.0
+2027-01-01T23:58:51Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-01T23:58:51Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-01T23:58:51Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-01T23:58:51Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-01T23:58:51Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,fanduel,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:58:51Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,draftkings,Rider Broncs,9.5,-116.0,-104.0
+2027-01-01T23:58:51Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,betmgm,Rider Broncs,9.5,-115.0,-105.0
+2027-01-01T23:58:51Z,basketball_ncaab,Fairfield Stags @ Rider Broncs,2027-01-02T00:00:00Z,pinnacle,Rider Broncs,9.0,-102.0,-114.0
+2027-01-02T00:00:52Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:00:52Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:00:52Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-105.0
+2027-01-02T00:00:52Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-02T00:00:52Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-02T00:00:52Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-02T00:00:52Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-110.0
+2027-01-02T00:00:52Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-02T00:00:52Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:00:52Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:00:52Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-02T00:00:52Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-103.0,-109.0
+2027-01-02T00:00:52Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:00:52Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:00:52Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-105.0,-112.0
+2027-01-02T00:00:52Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-02T00:02:52Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:02:52Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:02:52Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-105.0
+2027-01-02T00:02:52Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-02T00:02:52Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-02T00:02:52Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-02T00:02:52Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-02T00:02:52Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-02T00:02:52Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:02:52Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:02:52Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-02T00:02:52Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-103.0,-109.0
+2027-01-02T00:02:52Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:02:52Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:02:52Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:02:52Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-02T00:04:53Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:04:53Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:04:53Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-105.0
+2027-01-02T00:04:53Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-02T00:04:53Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-02T00:04:53Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-02T00:04:53Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-02T00:04:53Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-02T00:04:53Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:04:53Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:04:53Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-02T00:04:53Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-103.0,-109.0
+2027-01-02T00:04:53Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:04:53Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:04:53Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:04:53Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-02T00:06:54Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:06:54Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:06:54Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-105.0
+2027-01-02T00:06:54Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-02T00:06:54Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-02T00:06:54Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-02T00:06:54Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-108.0,-110.0
+2027-01-02T00:06:54Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-02T00:06:54Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:06:54Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:06:54Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-02T00:06:54Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-103.0,-109.0
+2027-01-02T00:06:54Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:06:54Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:06:54Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:06:54Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-02T00:08:54Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:08:54Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:08:54Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-105.0
+2027-01-02T00:08:54Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-02T00:08:54Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-02T00:08:54Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-02T00:08:54Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-108.0,-110.0
+2027-01-02T00:08:54Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-02T00:08:54Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:08:54Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:08:54Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-02T00:08:54Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,100.0,-112.0
+2027-01-02T00:08:54Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:08:54Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:08:54Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:08:54Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-02T00:10:55Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:10:55Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:10:55Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-105.0
+2027-01-02T00:10:55Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-02T00:10:55Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-02T00:10:55Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-02T00:10:55Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-108.0,-110.0
+2027-01-02T00:10:55Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-02T00:10:55Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:10:55Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:10:55Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-02T00:10:55Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,100.0,-112.0
+2027-01-02T00:10:55Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:10:55Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:10:55Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:10:55Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-02T00:10:55Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:10:55Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:10:55Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-108.0,-110.0
+2027-01-02T00:10:55Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,-102.0,-108.0
+2027-01-02T00:12:55Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:12:55Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:12:55Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-02T00:12:55Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-02T00:12:55Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-02T00:12:55Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-02T00:12:55Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-108.0,-110.0
+2027-01-02T00:12:55Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-02T00:12:55Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:12:55Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:12:55Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-02T00:12:55Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,100.0,-112.0
+2027-01-02T00:12:55Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:12:55Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:12:55Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:12:55Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-02T00:12:55Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:12:55Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:12:55Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-108.0,-110.0
+2027-01-02T00:12:55Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,-102.0,-108.0
+2027-01-02T00:14:56Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:14:56Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:14:56Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-02T00:14:56Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-02T00:14:56Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-02T00:14:56Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-02T00:14:56Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-108.0,-110.0
+2027-01-02T00:14:56Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-02T00:14:56Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:14:56Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:14:56Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-02T00:14:56Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,100.0,-112.0
+2027-01-02T00:14:56Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:14:56Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:14:56Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:14:56Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-02T00:14:56Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:14:56Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:14:56Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-108.0,-110.0
+2027-01-02T00:14:56Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,-102.0,-108.0
+2027-01-02T00:16:56Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:16:56Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:16:56Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-02T00:16:56Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-02T00:16:56Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-02T00:16:56Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-02T00:16:56Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-108.0,-110.0
+2027-01-02T00:16:56Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-02T00:16:56Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:16:56Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:16:56Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-02T00:16:56Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,100.0,-112.0
+2027-01-02T00:16:56Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:16:56Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:16:56Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:16:56Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-02T00:16:56Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:16:56Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:16:56Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-108.0,-110.0
+2027-01-02T00:16:56Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,-102.0,-108.0
+2027-01-02T00:18:57Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:18:57Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:18:57Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-02T00:18:57Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-02T00:18:57Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-02T00:18:57Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-02T00:18:57Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-108.0,-110.0
+2027-01-02T00:18:57Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-02T00:18:57Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:18:57Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:18:57Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-02T00:18:57Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,100.0,-112.0
+2027-01-02T00:18:57Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:18:57Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:18:57Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:18:57Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-02T00:18:57Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:18:57Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:18:57Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-110.0,-108.0
+2027-01-02T00:18:57Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,-102.0,-108.0
+2027-01-02T00:20:58Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:20:58Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:20:58Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-02T00:20:58Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-108.0,-102.0
+2027-01-02T00:20:58Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-02T00:20:58Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-02T00:20:58Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-108.0,-110.0
+2027-01-02T00:20:58Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-02T00:20:58Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:20:58Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:20:58Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-02T00:20:58Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,100.0,-112.0
+2027-01-02T00:20:58Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:20:58Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:20:58Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:20:58Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-105.0,-105.0
+2027-01-02T00:20:58Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:20:58Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:20:58Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-110.0,-108.0
+2027-01-02T00:20:58Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,-102.0,-108.0
+2027-01-02T00:22:58Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:22:58Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:22:58Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-02T00:22:58Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-113.0,102.0
+2027-01-02T00:22:58Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-02T00:22:58Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-02T00:22:58Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-108.0,-110.0
+2027-01-02T00:22:58Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,100.0,-110.0
+2027-01-02T00:22:58Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:22:58Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:22:58Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-02T00:22:58Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-102.0,-111.0
+2027-01-02T00:22:58Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:22:58Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:22:58Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-105.0,-112.0
+2027-01-02T00:22:58Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-109.0,-101.0
+2027-01-02T00:22:58Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:22:58Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:22:58Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-110.0,-108.0
+2027-01-02T00:22:58Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,-102.0,-108.0
+2027-01-02T00:24:59Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:24:59Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:24:59Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-02T00:24:59Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-113.0,102.0
+2027-01-02T00:24:59Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-02T00:24:59Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-02T00:24:59Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-108.0,-110.0
+2027-01-02T00:24:59Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,100.0,-110.0
+2027-01-02T00:24:59Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:24:59Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:24:59Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-02T00:24:59Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-102.0,-111.0
+2027-01-02T00:24:59Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:24:59Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:24:59Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:24:59Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-109.0,-101.0
+2027-01-02T00:24:59Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:24:59Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:24:59Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-110.0,-108.0
+2027-01-02T00:24:59Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,-102.0,-108.0
+2027-01-02T00:26:59Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:26:59Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:26:59Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-105.0
+2027-01-02T00:26:59Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-113.0,102.0
+2027-01-02T00:26:59Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-02T00:26:59Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-02T00:26:59Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-108.0,-110.0
+2027-01-02T00:26:59Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,100.0,-110.0
+2027-01-02T00:26:59Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:26:59Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:26:59Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-108.0,-110.0
+2027-01-02T00:26:59Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-102.0,-111.0
+2027-01-02T00:26:59Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:26:59Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:26:59Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:26:59Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-109.0,-101.0
+2027-01-02T00:26:59Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:26:59Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:26:59Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-110.0,-108.0
+2027-01-02T00:26:59Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,-102.0,-108.0
+2027-01-02T00:29:00Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:29:00Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:29:00Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-112.0,-105.0
+2027-01-02T00:29:00Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-113.0,102.0
+2027-01-02T00:29:00Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-02T00:29:00Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-02T00:29:00Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-108.0,-110.0
+2027-01-02T00:29:00Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,100.0,-110.0
+2027-01-02T00:29:00Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:29:00Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:29:00Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-108.0,-110.0
+2027-01-02T00:29:00Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-102.0,-111.0
+2027-01-02T00:29:00Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:29:00Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:29:00Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:29:00Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-109.0,-101.0
+2027-01-02T00:29:00Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:29:00Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:29:00Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-110.0,-108.0
+2027-01-02T00:29:00Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,-102.0,-108.0
+2027-01-02T00:31:00Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:31:00Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:31:00Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-02T00:31:00Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-113.0,102.0
+2027-01-02T00:31:00Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-02T00:31:00Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-02T00:31:00Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-108.0,-110.0
+2027-01-02T00:31:00Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,100.0,-110.0
+2027-01-02T00:31:00Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:31:00Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:31:00Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-02T00:31:00Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-102.0,-111.0
+2027-01-02T00:31:00Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:31:00Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:31:00Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:31:00Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-109.0,-101.0
+2027-01-02T00:31:00Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:31:00Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:31:00Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-110.0,-108.0
+2027-01-02T00:31:00Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,-102.0,-108.0
+2027-01-02T00:33:01Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:33:01Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:33:01Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-02T00:33:01Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-113.0,102.0
+2027-01-02T00:33:01Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-02T00:33:01Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-02T00:33:01Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-110.0
+2027-01-02T00:33:01Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,100.0,-110.0
+2027-01-02T00:33:01Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:33:01Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:33:01Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:33:01Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-102.0,-111.0
+2027-01-02T00:33:01Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:33:01Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:33:01Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:33:01Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-109.0,-101.0
+2027-01-02T00:33:01Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:33:01Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:33:01Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-110.0,-110.0
+2027-01-02T00:33:01Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,-102.0,-108.0
+2027-01-02T00:35:02Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:35:02Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:35:02Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-02T00:35:02Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-113.0,102.0
+2027-01-02T00:35:02Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-02T00:35:02Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-02T00:35:02Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-02T00:35:02Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,100.0,-110.0
+2027-01-02T00:35:02Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:35:02Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:35:02Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-108.0,-110.0
+2027-01-02T00:35:02Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-102.0,-111.0
+2027-01-02T00:35:02Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:35:02Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:35:02Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:35:02Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-109.0,-101.0
+2027-01-02T00:35:02Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:35:02Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:35:02Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-110.0,-110.0
+2027-01-02T00:35:02Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,-102.0,-108.0
+2027-01-02T00:37:02Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:37:02Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:37:02Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-02T00:37:02Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:40:00Z,pinnacle,Detroit Pistons,-6.5,-113.0,102.0
+2027-01-02T00:37:02Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-02T00:37:02Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-02T00:37:02Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-02T00:37:02Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:40:00Z,pinnacle,Toronto Raptors,-9.5,100.0,-110.0
+2027-01-02T00:37:02Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:37:02Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:37:02Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-02T00:37:02Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-102.0,-111.0
+2027-01-02T00:37:02Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:37:02Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:37:02Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:37:02Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-109.0,-101.0
+2027-01-02T00:37:02Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:37:02Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:37:02Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-112.0,-105.0
+2027-01-02T00:37:02Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,-102.0,-108.0
+2027-01-02T00:39:03Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:41:00Z,fanduel,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:39:03Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:41:00Z,draftkings,Detroit Pistons,-6.5,-112.0,-108.0
+2027-01-02T00:39:03Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:41:00Z,betmgm,Detroit Pistons,-6.5,-110.0,-108.0
+2027-01-02T00:39:03Z,basketball_nba,Orlando Magic @ Detroit Pistons,2027-01-02T00:41:00Z,pinnacle,Detroit Pistons,-6.5,-107.0,-103.0
+2027-01-02T00:39:03Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:41:00Z,fanduel,Toronto Raptors,-9.5,-115.0,-105.0
+2027-01-02T00:39:03Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:41:00Z,draftkings,Toronto Raptors,-9.5,-109.0,-111.0
+2027-01-02T00:39:03Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:41:00Z,betmgm,Toronto Raptors,-9.5,-110.0,-108.0
+2027-01-02T00:39:03Z,basketball_nba,Los Angeles Clippers @ Toronto Raptors,2027-01-02T00:41:00Z,pinnacle,Toronto Raptors,-9.5,-103.0,-107.0
+2027-01-02T00:39:03Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:39:03Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:39:03Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-108.0,-110.0
+2027-01-02T00:39:03Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-107.0,-105.0
+2027-01-02T00:39:03Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:39:03Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:39:03Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:39:03Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T00:39:03Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:39:03Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:39:03Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-110.0,-108.0
+2027-01-02T00:39:03Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,-105.0,-105.0
+2027-01-02T00:41:03Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:41:03Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:41:03Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-108.0,-110.0
+2027-01-02T00:41:03Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-107.0,-105.0
+2027-01-02T00:41:03Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:41:03Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:41:03Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:41:03Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T00:41:03Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:41:03Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:41:03Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-110.0,-108.0
+2027-01-02T00:41:03Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,-105.0,-105.0
+2027-01-02T00:43:04Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:43:04Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:43:04Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-108.0,-110.0
+2027-01-02T00:43:04Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-107.0,-105.0
+2027-01-02T00:43:04Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:43:04Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:43:04Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:43:04Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T00:43:04Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:43:04Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:43:04Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-110.0,-108.0
+2027-01-02T00:43:04Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,-105.0,-105.0
+2027-01-02T00:45:04Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:45:04Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:45:04Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-108.0,-110.0
+2027-01-02T00:45:04Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-107.0,-105.0
+2027-01-02T00:45:04Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:45:04Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:45:04Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:45:04Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T00:45:04Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:45:04Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:45:04Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-110.0,-108.0
+2027-01-02T00:45:04Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,-105.0,-105.0
+2027-01-02T00:47:05Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:47:05Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:47:05Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-110.0,-108.0
+2027-01-02T00:47:05Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-107.0,-105.0
+2027-01-02T00:47:05Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:47:05Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:47:05Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:47:05Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T00:47:05Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:47:05Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:47:05Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-110.0,-108.0
+2027-01-02T00:47:05Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,-105.0,-105.0
+2027-01-02T00:49:06Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:49:06Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:49:06Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-110.0,-108.0
+2027-01-02T00:49:06Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-107.0,-105.0
+2027-01-02T00:49:06Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:49:06Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:49:06Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:49:06Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T00:49:06Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:49:06Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:49:06Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-110.0,-108.0
+2027-01-02T00:49:06Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,-105.0,-105.0
+2027-01-02T00:51:06Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:51:06Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:51:06Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-110.0,-108.0
+2027-01-02T00:51:06Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-107.0,-105.0
+2027-01-02T00:51:06Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:51:06Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-108.0,-112.0
+2027-01-02T00:51:06Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:51:06Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T00:51:06Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:51:06Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:51:06Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-108.0,-110.0
+2027-01-02T00:51:06Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,-105.0,-105.0
+2027-01-02T00:53:07Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:53:07Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T00:53:07Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-110.0,-108.0
+2027-01-02T00:53:07Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-02T00:53:07Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:53:07Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-113.0,-107.0
+2027-01-02T00:53:07Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-108.0,-110.0
+2027-01-02T00:53:07Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T00:53:07Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:53:07Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:53:07Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-108.0,-110.0
+2027-01-02T00:53:07Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,100.0,-110.0
+2027-01-02T00:55:07Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:55:07Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-02T00:55:07Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-108.0,-110.0
+2027-01-02T00:55:07Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-02T00:55:07Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:55:07Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-113.0,-107.0
+2027-01-02T00:55:07Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-110.0,-108.0
+2027-01-02T00:55:07Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T00:55:07Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:55:07Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:55:07Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-108.0,-110.0
+2027-01-02T00:55:07Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,100.0,-110.0
+2027-01-02T00:57:08Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:57:08Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-02T00:57:08Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-110.0,-110.0
+2027-01-02T00:57:08Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-02T00:57:08Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:57:08Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-113.0,-107.0
+2027-01-02T00:57:08Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-110.0,-108.0
+2027-01-02T00:57:08Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T00:57:08Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:57:08Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:57:08Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-108.0,-110.0
+2027-01-02T00:57:08Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,100.0,-110.0
+2027-01-02T00:59:09Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-108.0,-112.0
+2027-01-02T00:59:09Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-02T00:59:09Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-108.0,-110.0
+2027-01-02T00:59:09Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-02T00:59:09Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T00:59:09Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-113.0,-107.0
+2027-01-02T00:59:09Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-110.0,-108.0
+2027-01-02T00:59:09Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T00:59:09Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T00:59:09Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T00:59:09Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-108.0,-110.0
+2027-01-02T00:59:09Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,100.0,-110.0
+2027-01-02T01:01:09Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T01:01:09Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-02T01:01:09Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-02T01:01:09Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-02T01:01:09Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T01:01:09Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-113.0,-107.0
+2027-01-02T01:01:09Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-110.0,-108.0
+2027-01-02T01:01:09Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T01:01:09Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T01:01:09Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T01:01:09Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-108.0,-110.0
+2027-01-02T01:01:09Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,100.0,-110.0
+2027-01-02T01:03:10Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T01:03:10Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-02T01:03:10Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-112.0
+2027-01-02T01:03:10Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-02T01:03:10Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T01:03:10Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-113.0,-107.0
+2027-01-02T01:03:10Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-110.0,-108.0
+2027-01-02T01:03:10Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T01:03:10Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T01:03:10Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T01:03:10Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-108.0,-110.0
+2027-01-02T01:03:10Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,100.0,-110.0
+2027-01-02T01:05:10Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T01:05:10Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-02T01:05:10Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-02T01:05:10Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-02T01:05:10Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T01:05:10Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-113.0,-107.0
+2027-01-02T01:05:10Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-110.0,-108.0
+2027-01-02T01:05:10Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T01:05:10Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T01:05:10Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T01:05:10Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-110.0,-108.0
+2027-01-02T01:05:10Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,100.0,-110.0
+2027-01-02T01:07:11Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T01:07:11Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-02T01:07:11Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-02T01:07:11Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,-105.0,-107.0
+2027-01-02T01:07:11Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T01:07:11Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-113.0,-107.0
+2027-01-02T01:07:11Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-110.0,-108.0
+2027-01-02T01:07:11Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T01:07:11Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T01:07:11Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T01:07:11Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-108.0,-110.0
+2027-01-02T01:07:11Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,100.0,-110.0
+2027-01-02T01:09:12Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,fanduel,Milwaukee Bucks,11.5,-106.0,-114.0
+2027-01-02T01:09:12Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,draftkings,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-02T01:09:12Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,betmgm,Milwaukee Bucks,11.5,-105.0,-115.0
+2027-01-02T01:09:12Z,basketball_nba,Philadelphia 76ers @ Milwaukee Bucks,2027-01-02T01:10:00Z,pinnacle,Milwaukee Bucks,11.5,101.0,-114.0
+2027-01-02T01:09:12Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T01:09:12Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-113.0,-107.0
+2027-01-02T01:09:12Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-110.0,-108.0
+2027-01-02T01:09:12Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T01:09:12Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T01:09:12Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T01:09:12Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-108.0,-110.0
+2027-01-02T01:09:12Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,100.0,-110.0
+2027-01-02T01:11:12Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T01:11:12Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-113.0,-107.0
+2027-01-02T01:11:12Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-110.0,-108.0
+2027-01-02T01:11:12Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T01:11:12Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T01:11:12Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T01:11:12Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-108.0,-110.0
+2027-01-02T01:11:12Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,100.0,-110.0
+2027-01-02T01:13:13Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-106.0,-114.0
+2027-01-02T01:13:13Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-113.0,-107.0
+2027-01-02T01:13:13Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-110.0,-108.0
+2027-01-02T01:13:13Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T01:13:13Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T01:13:13Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T01:13:13Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-108.0,-110.0
+2027-01-02T01:13:13Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,100.0,-110.0
+2027-01-02T01:15:13Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-110.0,-110.0
+2027-01-02T01:15:13Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-113.0,-107.0
+2027-01-02T01:15:13Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-110.0,-108.0
+2027-01-02T01:15:13Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T01:15:13Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T01:15:13Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T01:15:13Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-108.0,-110.0
+2027-01-02T01:15:13Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,100.0,-110.0
+2027-01-02T01:17:14Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-110.0,-110.0
+2027-01-02T01:17:14Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-113.0,-107.0
+2027-01-02T01:17:14Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-110.0,-108.0
+2027-01-02T01:17:14Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T01:17:14Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T01:17:14Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T01:17:14Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-108.0,-110.0
+2027-01-02T01:17:14Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,100.0,-110.0
+2027-01-02T01:19:14Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-110.0,-110.0
+2027-01-02T01:19:14Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-113.0,-107.0
+2027-01-02T01:19:14Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-110.0,-108.0
+2027-01-02T01:19:14Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T01:19:14Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T01:19:14Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T01:19:14Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-108.0,-110.0
+2027-01-02T01:19:14Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,100.0,-110.0
+2027-01-02T01:21:15Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-110.0,-110.0
+2027-01-02T01:21:15Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-113.0,-107.0
+2027-01-02T01:21:15Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-110.0,-108.0
+2027-01-02T01:21:15Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T01:21:15Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T01:21:15Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T01:21:15Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-108.0,-110.0
+2027-01-02T01:21:15Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,100.0,-110.0
+2027-01-02T01:23:16Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-110.0,-110.0
+2027-01-02T01:23:16Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-113.0,-107.0
+2027-01-02T01:23:16Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-110.0,-108.0
+2027-01-02T01:23:16Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T01:23:16Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T01:23:16Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T01:23:16Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-108.0,-110.0
+2027-01-02T01:23:16Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,100.0,-110.0
+2027-01-02T01:25:16Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,fanduel,Houston Rockets,-13.5,-110.0,-110.0
+2027-01-02T01:25:16Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,draftkings,Houston Rockets,-13.5,-113.0,-107.0
+2027-01-02T01:25:16Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,betmgm,Houston Rockets,-13.5,-110.0,-108.0
+2027-01-02T01:25:16Z,basketball_nba,Dallas Mavericks @ Houston Rockets,2027-01-02T01:40:00Z,pinnacle,Houston Rockets,-13.5,-112.0,102.0
+2027-01-02T01:25:16Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,fanduel,Utah Jazz,8.5,-115.0,-105.0
+2027-01-02T01:25:16Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,draftkings,Utah Jazz,8.5,-109.0,-111.0
+2027-01-02T01:25:16Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,betmgm,Utah Jazz,8.5,-108.0,-110.0
+2027-01-02T01:25:16Z,basketball_nba,Boston Celtics @ Utah Jazz,2027-01-02T02:40:00Z,pinnacle,Utah Jazz,8.5,100.0,-110.0
